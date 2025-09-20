@@ -1,0 +1,228 @@
+{
+  "document_name": "Atlas Renewable Energy Code of Conduct",
+  "extraction_date": "2025-09-20 10:35:47",
+  "total_characters": 59548,
+  "total_words": 15,
+  "total_sentences": 332,
+  "total_paragraphs": 138,
+  "most_common_words": {
+    "atlas": 128,
+    "employees": 90,
+    "information": 66,
+    "company": 59,
+    "may": 55,
+    "business": 53,
+    "employee": 47,
+    "policy": 39,
+    "code": 38,
+    "must": 28,
+    "general": 27,
+    "conduct": 26,
+    "use": 24,
+    "counsel": 20,
+    "employment": 20,
+    "personal": 20,
+    "work": 20,
+    "diversity": 20,
+    "resources": 19,
+    "reporting": 18
+  },
+  "key_terms_tfidf": [
+    {
+      "term": "atlas",
+      "tfidf_score": 0.05749548919001091
+    },
+    {
+      "term": "employees",
+      "tfidf_score": 0.04617558662860511
+    },
+    {
+      "term": "information",
+      "tfidf_score": 0.0400177943387734
+    },
+    {
+      "term": "policy",
+      "tfidf_score": 0.03858451505540136
+    },
+    {
+      "term": "code",
+      "tfidf_score": 0.03682146380897725
+    },
+    {
+      "term": "company",
+      "tfidf_score": 0.03383237042129426
+    },
+    {
+      "term": "employee",
+      "tfidf_score": 0.03262209399043737
+    },
+    {
+      "term": "business",
+      "tfidf_score": 0.030692155267957773
+    },
+    {
+      "term": "conduct",
+      "tfidf_score": 0.022378725843028968
+    },
+    {
+      "term": "general",
+      "tfidf_score": 0.02144477282335236
+    },
+    {
+      "term": "use",
+      "tfidf_score": 0.020910557691072702
+    },
+    {
+      "term": "diversity",
+      "tfidf_score": 0.01930819851396784
+    },
+    {
+      "term": "general counsel",
+      "tfidf_score": 0.017964260455411437
+    },
+    {
+      "term": "counsel",
+      "tfidf_score": 0.017964260455411437
+    },
+    {
+      "term": "employment",
+      "tfidf_score": 0.01694185430457003
+    },
+    {
+      "term": "work",
+      "tfidf_score": 0.016474704252943794
+    },
+    {
+      "term": "applicable",
+      "tfidf_score": 0.016422387625844845
+    },
+    {
+      "term": "resources",
+      "tfidf_score": 0.01627097438025514
+    },
+    {
+      "term": "laws",
+      "tfidf_score": 0.015800788090853116
+    },
+    {
+      "term": "personal",
+      "tfidf_score": 0.015497110746389426
+    }
+  ],
+  "policy_keywords_found": {
+    "policy": [
+      "This policy applies to all companies in  the Atlas Renewable  Energy platform  which  are majority  owned (collectively “Atlas”). All such companies must adopt this policy in its entirety if not  prohibited by contract, statute or business conditions in which case these companies should",
+      "This policy applies to all companies in  the Atlas Renewable  Energy platform  which  are majority  owned (collectively “Atlas”). All such companies must adopt this policy in its entirety if not  prohibited by contract, statute or business conditions in which case these companies should  align  their existing  policies  with this policy,  to the extent  applicable.  For companies  in which  Atlas",
+      "owned (collectively “Atlas”). All such companies must adopt this policy in its entirety if not  prohibited by contract, statute or business conditions in which case these companies should  align  their existing  policies  with this policy,  to the extent  applicable.  For companies  in which  Atlas  does  not have  control,  Atlas  representatives  on the boards  (or the equivalent)  of such  companies  should seek adoption of this policy and its principles."
+    ],
+    "code": [
+      "CODE  OF CONDUCT",
+      "▪ we build  for a sustainable  future     Underpinning these values, this Code of Conduct sets out the most important standards and  rules that Atlas and its directors, officers and employees (collectively, the “Employees”) are  expected to follow and the behavior that Atlas expects its Employees to  adopt.",
+      "Today’s competitive markets and the accompanying pressures to meet objectives must not be  used as excuses to avoid following our ethics, either on an individual or a corporate basis. Our  Employees are expected to follow the Code of Conduct, and to comply w ith both the spirit and  the letter of the law in all jurisdictions in which we operate."
+    ],
+    "conduct": [
+      "CODE  OF CONDUCT",
+      "▪ we build  for a sustainable  future     Underpinning these values, this Code of Conduct sets out the most important standards and  rules that Atlas and its directors, officers and employees (collectively, the “Employees”) are  expected to follow and the behavior that Atlas expects its Employees to  adopt.",
+      "Today’s competitive markets and the accompanying pressures to meet objectives must not be  used as excuses to avoid following our ethics, either on an individual or a corporate basis. Our  Employees are expected to follow the Code of Conduct, and to comply w ith both the spirit and  the letter of the law in all jurisdictions in which we operate."
+    ],
+    "ethics": [
+      "Today’s competitive markets and the accompanying pressures to meet objectives must not be  used as excuses to avoid following our ethics, either on an individual or a corporate basis. Our  Employees are expected to follow the Code of Conduct, and to comply w ith both the spirit and  the letter of the law in all jurisdictions in which we operate."
+    ],
+    "compliance": [
+      "communicated in a timely and appropriate manner.     Atlas monitors compliance with the Code and internal practice reviews and audits may be  conducted from time to time in this respect.",
+      "2.7 Consequences  of Violating  the Code     Atlas uses every reasonable effort to prevent the occurrence of conduct not in compliance with  the Code and to halt any such conduct that may occur as soon as reasonably possible after its  discovery. Violation of the Code subjects the Employee to disciplinary action, including, but not",
+      "III. COMMITMENT  TO THE COMPANY   3.1 Financial  Integrity  and Compliance  with the Applicable  Law    Every Atlas company and its Employees should make sure to act with financial integrity in all"
+    ],
+    "harassment": [
+      "No one will be subject to retaliation or reprisals because of a good faith report of suspected  misconduct (including a report made pursuant to the Atlas Whisteblower Policy). Atlas will not  tolerate any harassment or intimidation of anyone who makes a repo rt in good faith.     2.7 Consequences  of Violating  the Code",
+      "Atlas reserves the right to conduct random drug testing of Employees especially in light of the  nature of our operations.   17  4.8 Harassment     We strictly  prohibit  any form of harassment  in the workplace.",
+      "17  4.8 Harassment     We strictly  prohibit  any form of harassment  in the workplace.     Harassment includes, but is not limited to: epithets; slurs; negative stereotyping; threatening,"
+    ],
+    "discrimination": [
+      "immediately to the Legal group.     4.4 Equal  Employment  Opportunity  and Nondiscrimination     We are committed to  a cooperative and productive work environment that supports the  cultural",
+      "or veteran  status  in any personnel  practice,  including  recruitment,  hiring,  training,  promotion  and discipline.   • We take allegations  of discrimination  seriously  and enforce  our policies.     All concerns that are raised regarding the Code will be addressed and investigated by our",
+      "Human Resources group.     Incidents of discrimination should be promptly reported to the Human Resources group. Atlas  will take prompt and appropriate action to prevent and, where necessary, discipline behavior that   violates  the Code.  Any Employee,  who is found  responsible  of using  discriminatory  conduct, or"
+    ],
+    "workplace": [
+      "In our relationships  with each  other,  we strive  to be open,  honest,  and responsible  in sharing  our  ideas  and thoughts,  and in receiving  input.  We have  a special  responsibility  to foster  a workplace  that supports honesty, integrity, respect and trust.",
+      "disciplinary action, including possible discharge.     4.5 Workplace  Safety  & Health     We are committed to providing a safe and clean work environment for the wellbeing of all our",
+      "4.6 Weapons     NO weapons are to be brought into the workplace for any reason. Requests for specific  exceptions for the security and safety of the workplace should be directed to the Chief  Executive Officer. Atlas will not tolerate any level of violence in the workplace or in a work -"
+    ],
+    "employee": [
+      "Underpinning these values, this Code of Conduct sets out the most important standards and  rules that Atlas and its directors, officers and employees (collectively, the “Employees”) are  expected to follow and the behavior that Atlas expects its Employees to  adopt.",
+      "Underpinning these values, this Code of Conduct sets out the most important standards and  rules that Atlas and its directors, officers and employees (collectively, the “Employees”) are  expected to follow and the behavior that Atlas expects its Employees to  adopt.     Today’s competitive markets and the accompanying pressures to meet objectives must not be",
+      "Today’s competitive markets and the accompanying pressures to meet objectives must not be  used as excuses to avoid following our ethics, either on an individual or a corporate basis. Our  Employees are expected to follow the Code of Conduct, and to comply w ith both the spirit and  the letter of the law in all jurisdictions in which we operate."
+    ],
+    "rights": [
+      "organization, while taking into consideration the unique characteristics of a pa rticular situation.     2.8 No Rights  Created     The Code is a statement of the fundamental principles and key policies and procedures that",
+      "The Code is a statement of the fundamental principles and key policies and procedures that  govern the conduct of the company’s business. It is not intended to and does not create any  rights in favor of, or any obligations to, any director, employee, client , supplier, competitor,  stockholder or any other person or entity.   6"
+    ],
+    "responsibilities": [
+      "Employees  should:     • Be aware  of laws,  rules  and regulations  that affect  our daily job responsibilities;   • Attend  training  on those  laws,  rules  and regulations;  and  • Consult  with the appropriate  supervisor  or the Legal  group  on any questions  about  the",
+      "Atlas  prohibits  bribery  and corruption . All Employees  should  ensure  that they are aware  of  their obligations and responsibilities under our Anti -Bribery and Anti -Corruption Policy.  Compliance with our Anti -Bribery and Anti -Corruption Policy is mandatory.",
+      "III.A OUR COMMITMENT  ................................ ................................ ................................ ................................ ......................  4  III.B MANAGERS  RESPONSIBILITY  ................................ ................................ ................................ ................................ ........... 5  III.C EMPLOYEES  RESPONSIBILITIES ................................ ................................ ................................ ................................ ...... 5  IV. DIVERSITY  AND INCLUSION  COMMITTEE  ................................ ................................ ................................ ................................ .. 5  IV.A ELIGIBILITY  AND PARTICIPATION  ................................ ................................ ................................ ................................ ....... 6"
+    ],
+    "violation": [
+      "conducted from time to time in this respect.     2.3 Reporting  a Possible  Code  Violation     If an Employee is aware of a possible violation of the Code, improper accounting or financial",
+      "2.3 Reporting  a Possible  Code  Violation     If an Employee is aware of a possible violation of the Code, improper accounting or financial  reporting, or has a question as to whether a situation is a possible violation of the Code, he or  she should contact any of the following individuals:",
+      "If an Employee is aware of a possible violation of the Code, improper accounting or financial  reporting, or has a question as to whether a situation is a possible violation of the Code, he or  she should contact any of the following individuals:"
+    ],
+    "reporting": [
+      "conducted from time to time in this respect.     2.3 Reporting  a Possible  Code  Violation     If an Employee is aware of a possible violation of the Code, improper accounting or financial",
+      "If an Employee is aware of a possible violation of the Code, improper accounting or financial  reporting, or has a question as to whether a situation is a possible violation of the Code, he or  she should contact any of the following individuals:",
+      "Atlas has a separate Whisteblower Policy with respect to reports of corporate wrongdoing, or  concerns regarding malpractice. This process is separate and apart from the reporting processes  mentioned above. It is intended to be used where an employee has se rious and justifiable  doubts   about  the willingness  and ability  of his or her supervisor  to act appropriately  on such information."
+    ],
+    "investigation": [
+      "mentioned above. It is intended to be used where an employee has se rious and justifiable  doubts   about  the willingness  and ability  of his or her supervisor  to act appropriately  on such information.   5  2.4 Investigation  of a Possible  Code  or Accounting  Violation     All reports will be investigated; however, if a reporting person chooses to remain anonymous,",
+      "All reports will be investigated; however, if a reporting person chooses to remain anonymous,  the scope and outcome of the investigation may be impacted. It is important that reporting  persons not conduct their own investigations. Investigations of alleged  violations may involve  complex legal issues, and Employees acting on their own may compromise the integrity of the",
+      "All reports will be investigated; however, if a reporting person chooses to remain anonymous,  the scope and outcome of the investigation may be impacted. It is important that reporting  persons not conduct their own investigations. Investigations of alleged  violations may involve  complex legal issues, and Employees acting on their own may compromise the integrity of the  investigation."
+    ],
+    "disciplinary": [
+      "Atlas uses every reasonable effort to prevent the occurrence of conduct not in compliance with  the Code and to halt any such conduct that may occur as soon as reasonably possible after its  discovery. Violation of the Code subjects the Employee to disciplinary action, including, but not  limited to, possible suspension or termination of employment and such other action as Atlas  believes to be appropriate under the circumstances.",
+      "believes to be appropriate under the circumstances.   The Human Resources Department shall be involved in decisions regarding follow -up or  disciplinary actions to drive consistent administration of disciplinary actions across the  organization, while taking into consideration the unique characteristics of a pa rticular situation.",
+      "violates  the Code.  Any Employee,  who is found  responsible  of using  discriminatory  conduct, or  retaliating against any individual for reporting a claim of discrimination, will be subject to  disciplinary action, including possible discharge.     4.5 Workplace  Safety  & Health"
+    ]
+  },
+  "document_sections": [
+    [
+      13,
+      "CODE  OF CONDUCT"
+    ],
+    [
+      40,
+      "This policy applies to all companies in  the Atlas Renewable  Energy platform  which  are majority"
+    ],
+    [
+      41,
+      "owned (collectively “Atlas”). All such companies must adopt this policy in its entirety if not"
+    ],
+    [
+      45,
+      "should seek adoption of this policy and its principles."
+    ],
+    [
+      47,
+      "Prohibitions in adopting this policy in whole or in part should be reported to the Atlas General"
+    ],
+    [
+      50,
+      "Atlas companies may supplement the contents of this policy with additional material if the"
+    ],
+    [
+      51,
+      "additions do not override or conflict with this policy."
+    ],
+    [
+      54,
+      "I. A MESSAGE  FROM  OUR  CHIEF  EXECUTIVE  OFFICER"
+    ],
+    [
+      65,
+      "Underpinning these values, this Code of Conduct sets out the most important standards and"
+    ],
+    [
+      70,
+      "used as excuses to avoid following our ethics, either on an individual or a corporate basis. Our"
+    ]
+  ]
+}

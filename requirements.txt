@@ -5,3 +5,9 @@ beautifulsoup4
 PyPDF2
 requests
 faiss-cpu
+matplotlib
+seaborn
+wordcloud
+scikit-learn
+jupyter
+ipython
