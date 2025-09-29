@@ -7,7 +7,7 @@
 - Adarsh Kumar
 - Dhruvraj Singh Rathore
 - Prajnadipta Kundu
-- Raj Arjun Purohith
+- Raj Purohith Arjun 
 
 **Professor:** Dr. Hadi Salman
 
