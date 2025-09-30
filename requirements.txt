@@ -1,13 +1,54 @@
-pandas
-numpy
-nltk
-beautifulsoup4
+# Core ML / Deep Learning
+torch>=2.3.0
+torchvision>=0.18.0
+torchaudio>=2.3.0
+
+# Hugging Face ecosystem
+transformers>=4.42.0
+accelerate>=0.33.0
+datasets>=2.20.0
+huggingface-hub>=0.23.0
+
+# Embeddings & retrieval
+sentence-transformers>=2.7.0
+faiss-cpu>=1.8.0
+
+# RAG orchestration
+langchain>=0.2.11
+langchain-community>=0.2.10
+langchain-core>=0.2.11
+
+# Data / Utils
+numpy>=1.26.4
+pandas>=2.2.2
+tqdm>=4.66.4
+scikit-learn>=1.5.1
+
+# API & serving
+fastapi>=0.111.0
+uvicorn>=0.30.0
+pydantic>=2.8.0
+
+# Experimentation
+jupyter>=1.0.0
+ipykernel>=6.29.0
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.2
+wordcloud>=1.9.2
+
+# NLP
+nltk>=3.9.1
+beautifulsoup4>=4.12.2
 PyPDF2
-requests
-faiss-cpu
-matplotlib
-seaborn
-wordcloud
-scikit-learn
-jupyter
-ipython
+requests>=2.32.3
+
+# OpenAI and XAI clients
+openai
+
+# Logging
+loguru
+
+# Environment management
+python-dotenv>=1.0.0
