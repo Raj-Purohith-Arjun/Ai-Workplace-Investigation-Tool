@@ -105,19 +105,14 @@ mkdir -p logs
 
 ### Basic Usage
 
-1. **Generate Telematics Data**:
+1. **Preprocess PDFs**:
 ```bash
-python src/data_generator.py
+python -m src.data_pipeline.preprocess
 ```
 
-2. **Train Risk Scoring Models**:
-```bash
-python src/risk_prediction.py
+2. **Generate Vector Embeddings**:
 ```
-
-3. **Calculate Dynamic Pricing**:
-```bash
-python src/pricing_engine.py
+python -m src.data_pipeline.build_faiss
 ```
 
 ## Component Details
