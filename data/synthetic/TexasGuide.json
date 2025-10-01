@@ -1,0 +1,505 @@
+[
+  {
+    "id": "TX_SCENARIO_001",
+    "scenario_text": "A manufacturing supervisor reports that an employee, Maria, has been consistently missing deadlines and producing substandard work despite multiple verbal warnings. The supervisor wants to terminate Maria immediately. Maria has worked for the company for 3 years with no prior disciplinary issues documented in her file until the last 2 months. Other employees in similar positions have received written warnings and improvement plans before termination.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["Documentation of performance issues", "Comparison of treatment with similarly situated employees", "Review of company progressive discipline policy"],
+    "citations": [
+      { "text": "Either party may terminate the relationship at any time, with or without cause, and with or without notice", "page_number": 2, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_002", 
+    "scenario_text": "An accounting manager, David, was terminated one week after refusing his supervisor's request to alter financial records to hide budget overruns from the parent company. David had exemplary performance reviews and no disciplinary history. The supervisor told David that 'cooking the books a little' was normal practice and that he needed to be a 'team player.' David refused, citing legal concerns, and was terminated for 'not fitting company culture.'",
+    "alleged_issue": "Retaliation",
+    "label": "broken",
+    "evidence_needed": ["Documentation of the request to alter records", "Witness testimony", "Timeline of refusal and termination", "Performance history"],
+    "citations": [
+      { "text": "An employee cannot be terminated for the sole reason that the employee refused to perform an illegal act", "page_number": 2, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_003",
+    "scenario_text": "Construction worker James was called for jury duty on a high-profile criminal case expected to last 3 weeks. His foreman told him that if he serves on the jury instead of getting excused, he will be replaced because 'the project can't wait.' James served on the jury as required by law. Upon returning to work, he found his position filled and was told there was no work available for him, despite the company hiring 2 new workers during his absence.",
+    "alleged_issue": "Retaliation",
+    "label": "broken",
+    "evidence_needed": ["Jury summons documentation", "Record of threat from foreman", "Evidence of new hires during jury service", "Company staffing records"],
+    "citations": [
+      { "text": "It is unlawful for an employer to terminate or take any adverse action against a permanent employee because the employee is on jury duty", "page_number": 2, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_004",
+    "scenario_text": "A logistics company conducts random drug testing on 25% of employees quarterly as stated in their drug-free workplace policy. Employee Sarah was selected for random testing and tested positive for marijuana. She explained that she uses medical marijuana for chronic pain with a valid prescription, but the company terminated her employment per their zero-tolerance policy. Sarah had no performance issues and all employees signed acknowledgment of the drug policy upon hiring.",
+    "alleged_issue": "Other",
+    "label": "not_broken", 
+    "evidence_needed": ["Signed drug policy acknowledgment", "Random selection documentation", "Test results and confirmation", "Policy enforcement consistency"],
+    "citations": [
+      { "text": "Texas courts have upheld employer-mandated drug testing, including the use of random testing; therefore, employers are not expressly prohibited from discharging at-will employees who test positive", "page_number": 2, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_005",
+    "scenario_text": "Female engineer Lisa reports that her male supervisor consistently makes comments about women not belonging in engineering, assigns her administrative tasks while giving technical projects to less experienced male colleagues, and told her she should 'focus on finding a husband instead of trying to be an engineer.' Lisa has filed a formal complaint with HR. The supervisor denies making these statements and claims Lisa is not technically competent, though her performance reviews have been consistently positive.",
+    "alleged_issue": "Harassment",
+    "label": "uncertain",
+    "evidence_needed": ["Witness statements from coworkers", "Documentation of task assignments", "Performance review history", "Email communications", "Comparison of treatment with male colleagues"],
+    "citations": [
+      { "text": "Harassment is unwelcome behavior based on protected categories including sex, race, color, national origin, religion and disability", "page_number": 2, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_006",
+    "scenario_text": "A mid-sized private consulting firm has been asking new hires to complete E-Verify verification, believing it is required for all Texas employers. An HR manager discovered that E-Verify is only mandatory for public employers in Texas. The company has been using E-Verify for 2 years and has denied employment to 3 candidates who had work authorization issues that might not have appeared in standard I-9 verification. No complaints have been filed, but the HR manager is concerned about potential discrimination claims.",
+    "alleged_issue": "Discrimination",
+    "label": "uncertain",
+    "evidence_needed": ["Records of E-Verify use", "Documentation of denied applications", "Analysis of disparate impact", "Legal review of verification requirements"],
+    "citations": [
+      { "text": "Texas places no additional employment verification procedures on private employers beyond Federal I-9 compliance. There is a requirement to use E-Verify for public employers", "page_number": 2, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_007",
+    "scenario_text": "Long-term employee Robert, age 58, was terminated during a 'restructuring' just 18 months before his pension would fully vest. The company cited budget constraints, but Robert was replaced by a 28-year-old at a lower salary. Robert's supervisor mentioned in the termination meeting that the company was 'looking for fresh blood and new energy.' Three other employees over age 55 were also terminated in the same restructuring, while younger employees in similar positions were retained.",
+    "alleged_issue": "Discrimination", 
+    "label": "broken",
+    "evidence_needed": ["Documentation of pension vesting schedule", "Age comparison of terminated vs retained employees", "Supervisor's statements", "Replacement hire information", "Budget documentation"],
+    "citations": [
+      { "text": "There is an exception for an employee who demonstrates that the principal reason for discharge was the employer's desire to avoid contributing or paying benefits under the employer's pension fund", "page_number": 2, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_008",
+    "scenario_text": "A retail store implemented a new drug testing policy requiring pre-employment and reasonable suspicion testing. The policy was developed with legal counsel, communicated to all employees 30 days in advance, and includes provisions for medical review officer consultation. Employee Tom was terminated after testing positive for prescription opioids. He provided documentation of his valid prescription, but was still terminated because the medication affects his ability to operate machinery safely, which is an essential job function.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["Written drug policy", "Employee acknowledgments", "Medical documentation", "Job description safety requirements", "MRO review"],
+    "citations": [
+      { "text": "The State of Texas does not prohibit the drug testing of employees and has not codified any specific laws addressing such testing", "page_number": 2, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_009",
+    "scenario_text": "A warehouse supervisor terminated African American employee Marcus after 6 months, citing 'poor attitude and attendance issues.' However, Marcus's attendance record shows he missed fewer days than three Caucasian coworkers who were not disciplined. Marcus reports that his supervisor frequently made racially charged comments and assigned him the most physically demanding tasks. The supervisor maintains the termination was performance-based and denies making discriminatory comments.",
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "evidence_needed": ["Comparative attendance records", "Witness statements about discriminatory comments", "Task assignment documentation", "Performance evaluations", "Disciplinary action comparisons"],
+    "citations": [
+      { "text": "Texas discrimination statutes prohibit discharge based upon a person's race, color, religion, gender, age, national origin, or disability", "page_number": 2, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_010",
+    "scenario_text": "The employee handbook states that termination will only occur 'for just cause or after progressive discipline procedures are followed.' Manager Janet terminated employee Kevin immediately for insubordination after he questioned a new policy in a team meeting. Kevin had no prior disciplinary issues. The company argues that despite the handbook language, Texas is an at-will employment state. Kevin claims the handbook created an implied contract limiting the employer's right to terminate.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["Employee handbook language", "Documentation of handbook distribution", "Witness statements about the incident", "Prior disciplinary practices", "Legal analysis of handbook terms"],
+    "citations": [
+      { "text": "The terms and conditions of an employer's Employment Manual or Handbook may narrow and restrict the employment-at-will doctrine", "page_number": 2, "info_source": "Texas guide to labour and employment laws", "level": "Company Policy" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_011",
+    "scenario_text": "Administrative assistant Paula received a subpoena to testify in a civil lawsuit against a former employer. She informed her current supervisor about the court date, requesting time off. Her supervisor became angry, stating that Paula 'shouldn't get involved in other people's business' and that missing work for 'someone else's problems' showed poor judgment. The next day, Paula was terminated for 'lack of commitment to the company.' Paula had no performance issues and positive reviews.",
+    "alleged_issue": "Retaliation",
+    "label": "broken",
+    "evidence_needed": ["Copy of valid subpoena", "Documentation of supervisor's statements", "Witness testimony", "Performance review history", "Timeline of subpoena notification and termination"],
+    "citations": [
+      { "text": "An employer may not discharge, discipline, or penalize an employee because the employee complies with a valid subpoena to appear in a civil, criminal, legislative, or administrative proceeding", "page_number": 3, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_012",
+    "scenario_text": "On election day, retail employee Miguel requested time off to vote, explaining that his shift runs from 7 AM to 7 PM and the polls close at 7 PM, giving him no time to vote outside work hours. His manager denied the request, saying 'everyone has to work their scheduled shift regardless of elections.' Miguel was told he would face disciplinary action if he left early to vote. The company has no written policy about voting leave.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Work schedule documentation", "Polling hours verification", "Manager's denial of request", "Company voting leave policy review", "Documentation of threatened disciplinary action"],
+    "citations": [
+      { "text": "The State of Texas requires employers to allow employees to take paid time off for voting on election days unless the employee has at least two consecutive hours to vote outside of the employee's working hours", "page_number": 3, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_013",
+    "scenario_text": "State agency employee and Army Reserve member Carlos was ordered to attend mandatory training for 5 days. He submitted proper documentation to his supervisor 2 weeks in advance. His supervisor approved the leave but marked it as unpaid vacation time, reducing Carlos's accrued vacation balance. Carlos objected, stating that military leave should be paid according to state law. His supervisor disagreed, citing budget constraints and claiming military leave is unpaid like other types of leave.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Military training orders", "Leave request documentation", "Supervisor approval records", "Payroll records showing unpaid leave", "Employee status verification as public employee"],
+    "citations": [
+      { "text": "Public employees who are members of the Texas military forces, a reserve component of the armed forces, are entitled to a paid leave of absence from their duties on a day on which the person is engaged in training", "page_number": 3, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_014",
+    "scenario_text": "Private company employee Jessica, whose employer has 18 employees, requested unpaid military leave to attend National Guard training. The company has no written military leave policy. Her manager approved 3 days but denied the remaining 2 days of requested leave, stating that 5 days was 'too long' and would disrupt operations. Jessica provided proper military orders showing all 5 days were mandatory training. The manager suggested she 'find a way to get excused' from some of the training.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Employee count verification", "Military training orders", "Manager's partial denial documentation", "Company military leave policy review", "Documentation of suggested excusal from training"],
+    "citations": [
+      { "text": "Private employers with 15 or more employees are required to provide unpaid military leave to eligible employees", "page_number": 3, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_015",
+    "scenario_text": "Private sector employee Amanda, who has been with her company for 8 months, requested 12 weeks of unpaid parental leave following the birth of her child. She cited FMLA and Texas law in her request. Her employer, which has 75 employees, denied the request, stating that Texas law doesn't require private employers to provide parental leave and that she doesn't qualify for federal FMLA due to company size. Amanda insists she should receive the same leave that state employees get under Texas law.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["Employee count verification", "Request for parental leave", "Company's denial letter", "Review of applicable federal and state parental leave laws", "Employee tenure documentation"],
+    "citations": [
+      { "text": "The State of Texas does not require an employer to offer employees parental leave and does not have a state law equivalent to the FMLA. State employees who have been employed for fewer than 12 months are eligible to take unpaid parental leave", "page_number": 3, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_016",
+    "scenario_text": "Factory worker Tom received a subpoena to testify in a criminal case where he witnessed an assault. His employer initially granted him time off, but when the trial was delayed multiple times requiring Tom to appear on 4 separate days over 2 months, the company became frustrated. After Tom's fourth court appearance, he was terminated for 'excessive absenteeism.' The company stated they supported him initially but that repeated absences were affecting production and other employees had to cover his duties.",
+    "alleged_issue": "Retaliation",
+    "label": "uncertain",
+    "evidence_needed": ["Multiple subpoenas and court notices", "Documentation of company's initial support", "Record of production impacts", "Comparison with other attendance-related terminations", "Alternative accommodation discussions"],
+    "citations": [
+      { "text": "An employer may not discharge, discipline, or penalize an employee because the employee complies with a valid subpoena to appear in a civil, criminal, legislative, or administrative proceeding", "page_number": 3, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_017",
+    "scenario_text": "Small business owner with 8 employees, Mark, denied military leave to employee Jennifer, who is in the Air Force Reserves. Jennifer requested 10 days for annual training. Mark explained that his company is too small to be required to provide military leave under Texas law and that losing Jennifer for 10 days would severely impact his small operation. Jennifer argues that all employers must provide military leave regardless of size and threatens to file a complaint.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["Employee count verification", "Military training orders", "Company size documentation", "Business impact analysis", "Review of military leave requirements by employer size"],
+    "citations": [
+      { "text": "Private employers with 15 or more employees during each working day in each of 20 or more calendar weeks in the current or preceding year are required to provide unpaid military leave", "page_number": 3, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_018",
+    "scenario_text": "State employee Rachel had been working for the agency for 8 months when she adopted a 2-year-old child. She requested 12 weeks of unpaid parental leave as provided by state law. Her supervisor approved the leave but required her to use all 3 weeks of her accrued vacation time first, leaving her with only 9 weeks of truly unpaid leave. Rachel objects, wanting to save her vacation time for later use and argues that the parental leave should be separate from her vacation benefits.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["Employment start date verification", "Adoption documentation", "Vacation accrual records", "State parental leave policy", "Supervisor's leave approval with conditions"],
+    "citations": [
+      { "text": "State employees who have been employed for fewer than 12 months are eligible to take an unpaid parental leave of absence not to exceed 12 weeks. The employee must first use all available paid vacation and sick time while taking the leave", "page_number": 3, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_019",
+    "scenario_text": "Office manager Kelly was called to jury duty during a busy period. She notified her employer and arranged for coverage. However, when she returned after 3 days of jury service, she discovered her supervisor had docked her pay for the time missed, stating that 'jury duty is a civic obligation, not a company responsibility.' The employee handbook contains no specific jury duty policy. Kelly had received her full salary in previous years when called for jury duty, but this is a new supervisor.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["Jury duty documentation", "Payroll records showing docked pay", "Employee handbook review", "Past practice documentation", "Comparison with previous jury duty pay practices"],
+    "citations": [
+      { "text": "The State of Texas does not require paid leave for jury duty for private employees", "page_number": 2, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_020",
+    "scenario_text": "Customer service representative Diana works for a company with established vacation policies promising employees 2 weeks paid vacation after one year of employment. After 14 months with the company, Diana requested her earned vacation time for a family wedding. Her new manager denied the request, stating that 'vacation is a privilege, not a right' and that business needs take priority. Diana's employee handbook clearly outlines the vacation policy, and she has not used any vacation time in her 14 months of employment.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["Employee handbook vacation policy", "Employment start date verification", "Vacation request documentation", "Manager's denial reasoning", "Company's established vacation practices", "Business necessity justification"],
+    "citations": [
+      { "text": "Employers may be required to provide employees with vacation pay pursuant to established policy or agreement between employer and employee", "page_number": 3, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_031",
+    "scenario_text": "Restaurant manager Mike terminated employee Sandra on a Tuesday for violating the dress code. Sandra requested her final paycheck that day, but Mike said she would have to wait until the next scheduled payday in 10 days like everyone else. Sandra argues that Texas law requires immediate final payment for terminated employees. Mike insists that the company policy is to pay all final wages on regular paydays to maintain consistency and that Sandra's violation doesn't entitle her to special treatment.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Termination documentation and date", "Company final pay policy", "Texas final payment law requirements", "Payroll schedule records", "Employee's request for immediate payment"],
+    "citations": [
+      { "text": "If an employee is discharged or otherwise involuntarily separated, their final payment must be made within six calendar days of discharge", "page_number": 5, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_032",
+    "scenario_text": "Office worker Janet gave her two-week notice on Monday and her last day of work was Friday. She expected to receive her final paycheck on Friday, but her supervisor informed her that final pay for employees who quit will be included in the next regularly scheduled payday, which is in one week. Janet argues this is unreasonable and that she should receive her pay immediately since she completed her notice period professionally. The company maintains they are following proper procedures.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["Two-week notice documentation", "Last day worked confirmation", "Regular payroll schedule", "Texas final payment requirements for voluntary separation", "Company communication about final pay timing"],
+    "citations": [
+      { "text": "If the employee quits or otherwise leaves voluntarily, their final payment must be made on the next regularly scheduled payday following the effective date of separation", "page_number": 5, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_033",
+    "scenario_text": "Warehouse supervisor Tom discovered that 16-year-old part-time employee Kevin has been working 10-hour shifts on Saturdays during the school year to earn extra money for his car. Kevin's parents signed permission forms and Kevin is a good worker who volunteered for the extra hours. Tom is unsure if this violates child labor laws since Kevin is eager to work and his parents approved. The company has no specific policies about teenage employee hour restrictions.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["Employee age verification", "Work schedule documentation", "School attendance records", "Parental permission forms", "Texas child labor hour restrictions", "Company child labor policies"],
+    "citations": [
+      { "text": "A child who is 14 or 15 years old may not work more than eight hours in one day or 48 hours in one week. There are also certain hour restrictions for children who attend public or private school", "page_number": 5, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_034",
+    "scenario_text": "Manufacturing plant employee Carlos injured his back while operating machinery and filed a workers' compensation claim. His supervisor, Bob, has been making comments about Carlos being a 'liability' and has reduced his work hours significantly since the claim was filed. Carlos's coworkers report that Bob said he wants to 'get rid of problem employees who cost the company money.' Carlos was previously a reliable employee with good performance reviews before his injury.",
+    "alleged_issue": "Retaliation",
+    "label": "broken",
+    "evidence_needed": ["Workers' compensation claim documentation", "Supervisor's discriminatory statements", "Work schedule changes after claim filing", "Performance review history", "Witness testimony from coworkers"],
+    "citations": [
+      { "text": "It is unlawful to discriminate against an employee because they have filed a workers' compensation claim or testified in a proceeding under the Act", "page_number": 5, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_035",
+    "scenario_text": "Security officer Rebecca, who holds a valid concealed handgun license, keeps her legally owned firearm locked in her personal vehicle in the company parking lot. Her supervisor discovered this during a casual conversation and immediately suspended her, citing the company's 'zero tolerance weapon policy' that prohibits all firearms on company property. Rebecca argues that Texas law protects her right to store her legal firearm in her locked vehicle. The company maintains that safety requires absolute prohibition of weapons.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Valid handgun license documentation", "Company weapon policy", "Vehicle storage details and lock verification", "Suspension documentation", "Texas firearm storage law requirements"],
+    "citations": [
+      { "text": "A public or private employer may not prohibit an employee who holds a license to carry a handgun from transporting or storing a firearm the employee is authorized by law to possess in a locked, privately owned motor vehicle in a parking lot the employer provides", "page_number": 5, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_036",
+    "scenario_text": "Small business owner Lisa never posted official paydays for her 8 employees and has been paying wages on various dates throughout the month whenever cash flow permits. Sometimes employees are paid on the 3rd, sometimes on the 20th, and occasionally twice in one month if business is good. Employee Mark complains about the inconsistency, saying he can't budget or pay bills reliably. Lisa argues that as a small business owner, she has flexibility in when she pays employees as long as it's at least monthly.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Lack of posted payday notices", "Irregular payment history documentation", "Employee complaints about payment inconsistency", "Texas payday posting requirements", "Company size and payment practices"],
+    "citations": [
+      { "text": "Employers must designate set paydays and conspicuously post notices indicating the same; if they fail to do so, paydays will be the 1st and 15th of each month", "page_number": 5, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_037",
+    "scenario_text": "Factory worker Jim was laid off due to economic downturn and began collecting unemployment benefits. His former employer later offered him part-time work at reduced hours while Jim continues his job search for full-time employment. The employer questions whether Jim can continue receiving unemployment benefits while working part-time, and Jim is unsure about the interaction between part-time work and unemployment compensation. The situation is complicated by Jim's ongoing job search efforts.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["Layoff documentation", "Unemployment benefits approval", "Part-time work offer details", "Job search documentation", "Texas unemployment law regarding partial employment", "Benefits calculation methodology"],
+    "citations": [
+      { "text": "Unemployment insurance benefits provide income to individuals who have lost work through no fault of their own. The benefits are intended to partially offset the loss of wages while an unemployed worker searches for suitable work", "page_number": 5, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_038",
+    "scenario_text": "Retail store manager Patricia hired 13-year-old Emma to help with inventory and light cleaning after school. Emma's parents approved and she works 3 hours per day on weekdays. When a Texas Workforce Commission inspector visited the store for a routine inspection, they questioned Emma's employment. Patricia argues that Emma only does simple, safe tasks and works limited hours with parental permission. She claims the law is unclear about very young workers doing minimal tasks.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Employee age verification", "Work schedule and task documentation", "Parental permission documentation", "Texas minimum age employment requirements", "TWC inspection records"],
+    "citations": [
+      { "text": "Subject to certain exceptions, the minimum age for employment in Texas is 14", "page_number": 5, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_039",
+    "scenario_text": "Construction company employee Dave suffered a workplace injury but delayed reporting it to his employer for 2 weeks because he hoped it would heal on its own and he didn't want to be seen as a troublemaker. When the injury worsened, Dave finally reported it and filed a workers' compensation claim. The insurance company denied the claim, citing the delayed reporting. Dave argues that his fear of retaliation justified the delay and that his injury is clearly work-related.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["Medical documentation of workplace injury", "Timeline of injury occurrence vs reporting", "Workers' compensation claim denial letter", "Employee's explanation for delayed reporting", "Witness testimony about injury occurrence"],
+    "citations": [
+      { "text": "Under the Act, a workplace injury must be immediately reported to the employer; failing to promptly report an injury may result in a denial of benefits", "page_number": 5, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_040",
+    "scenario_text": "Technology company employee Sarah was terminated on Wednesday for poor performance. Her manager told her that her final paycheck would be processed 'within a few days' but didn't specify exactly when. By the following Tuesday (6 calendar days later), Sarah still hadn't received her final payment. When she contacted HR, they said the check would be ready Thursday (8 calendar days after termination). Sarah argues this violates Texas law, while the company claims business days should be counted, not calendar days.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["Termination date documentation", "Final payment timeline records", "HR communication about payment delay", "Texas final payment law interpretation", "Company payroll processing procedures"],
+    "citations": [
+      { "text": "If an employee is discharged or otherwise involuntarily separated, their final payment must be made within six calendar days of discharge", "page_number": 5, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_041",
+    "scenario_text": "Office building employee Mark, who has a concealed handgun license, keeps his legally owned firearm locked in his personal vehicle in the company parking garage. His supervisor discovered this and warned Mark that while he can store the weapon in his car, he absolutely cannot bring it inside the office building at any time. Mark argues that Texas law protects his firearm rights everywhere on company property. The supervisor maintains that the building interior is off-limits for weapons under company policy and state law.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["Concealed handgun license verification", "Company firearms policy", "Building vs parking area distinction", "Texas law on premises restrictions", "Employee acknowledgment of policies"],
+    "citations": [
+      { "text": "An employer may prohibit an employee from carrying or possession on the premises of the employer's business as defined as a building or portion of a building, not to include parking lot, parking garage, or other parking area", "page_number": 6, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_042",
+    "scenario_text": "Chemical plant worker Jennifer, who holds a valid handgun license, was terminated when security discovered her firearm locked in her personal vehicle in the employee parking lot. Jennifer argues that Texas law protects her right to store legal firearms in her car while at work. The plant manager explains that as a chemical manufacturing facility, they are specifically exempt from the firearm storage provisions and have a complete ban on weapons anywhere on the property for safety reasons.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["Chemical manufacturing facility classification", "Handgun license documentation", "Termination records", "Company firearms policy", "Texas law exemptions for chemical manufacturers"],
+    "citations": [
+      { "text": "This does not apply to property owned or leased by a chemical manufacturer or an oil or gas refiner", "page_number": 6, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_043",
+    "scenario_text": "Marketing director Lisa, who is pregnant, reports that her supervisor has made several comments about pregnant women being 'unreliable employees' and has excluded her from important client meetings since announcing her pregnancy. Her supervisor assigned her to administrative tasks instead of her usual strategic projects, stating that pregnancy 'affects decision-making ability.' Lisa's performance reviews have been consistently excellent prior to her pregnancy announcement. She believes this treatment violates Texas anti-discrimination laws.",
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "evidence_needed": ["Documentation of supervisor's discriminatory comments", "Work assignment changes after pregnancy announcement", "Performance review history", "Witness statements", "Comparison with non-pregnant colleagues' assignments"],
+    "citations": [
+      { "text": "The Act prohibits workplace discrimination because of race, color, disability, religion, sex (including pregnancy or a related medical condition), national origin, age, and genetic information", "page_number": 6, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_044",
+    "scenario_text": "Technology company implements a hiring policy that gives preference to military veterans for all open positions when qualifications are equal. Non-veteran candidate Robert was passed over for a promotion in favor of a veteran with similar qualifications and experience. Robert claims this policy discriminates against non-veterans and violates equal employment laws. The company maintains their written veteran preference policy is legal and applied fairly to support veterans' transition to civilian employment.",
+    "alleged_issue": "Discrimination",
+    "label": "not_broken",
+    "evidence_needed": ["Written veteran preference policy", "Qualification comparison between candidates", "Documentation of policy application", "Veteran status verification", "Equal qualifications analysis"],
+    "citations": [
+      { "text": "A private employer may adopt a policy that gives preferences in employment decisions regarding hiring, promotion, or retention to a veteran over another qualified applicant or employee. Granting a preference does not violate the Texas Commission on Human Rights Act", "page_number": 6, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_045",
+    "scenario_text": "Retail store manager Kevin scheduled employee Maria to work 10 consecutive days without a day off during the busy holiday season. Maria, who is religious, requested one day off to attend her weekly worship service, but Kevin denied the request, stating that 'retail work during holidays requires full availability' and that religious needs are 'personal choices that can't interfere with business needs.' The store sells clothing and accessories to the public.",
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "evidence_needed": ["Work schedule showing consecutive days", "Employee's request for religious accommodation", "Manager's denial and reasoning", "Business classification as retail merchandise", "Alternative scheduling options analysis"],
+    "citations": [
+      { "text": "A retail employer may not require an employee to work seven consecutive days in a business that sells merchandise at retail. The employer shall accommodate the religious beliefs and practices of an employee unless the employer can demonstrate that to do so would constitute an undue hardship", "page_number": 6, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_046",
+    "scenario_text": "After terminating employee David for poor performance, former supervisor Janet contacted three companies where David applied for jobs and told them that David was a 'problem employee who should never be hired again.' Janet maintained a list of former employees she considered problematic and routinely contacted their potential employers to 'warn them.' David discovered Janet's interference when a hiring manager mentioned receiving the negative reference and has been unable to secure employment for 6 months.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Documentation of blacklisting activity", "List of interfered job applications", "Witness testimony from hiring managers", "Former supervisor's admission of contact", "Evidence of prevented employment"],
+    "citations": [
+      { "text": "An employer cannot blacklist or cause an employee to be blacklisted or conspire to prevent an employee from procuring employment. 'Blacklist' means to place in a book or list, or publish the name of an employee intending to prevent the employee from engaging in or securing employment", "page_number": 6, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_047",
+    "scenario_text": "Warehouse employee Carlos filed a discrimination complaint with the Texas Workforce Commission's Civil Rights Division after being passed over for promotion based on his Hispanic national origin. His supervisor learned about the complaint and immediately began documenting minor performance issues and assigned Carlos to less desirable shifts. When Carlos questioned the treatment, the supervisor said that 'employees who file complaints bring unnecessary scrutiny to the company' and that Carlos should 'focus on work instead of causing problems.'",
+    "alleged_issue": "Retaliation",
+    "label": "broken",
+    "evidence_needed": ["Discrimination complaint filing documentation", "Work assignment changes after complaint", "Supervisor's retaliatory statements", "Performance documentation timeline", "Witness testimony about treatment changes"],
+    "citations": [
+      { "text": "The Act also prohibits retaliation against an individual who engages in protected activity under the Act", "page_number": 6, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_048",
+    "scenario_text": "Department store employee Sarah works in a retail establishment selling clothing and accessories. She has been scheduled to work 6 consecutive days per week for the past month. Sarah requests Sundays off to attend church services, but her manager explains that Sunday is their busiest day and all employees must be available. The manager offers Sarah the option to attend an early morning service and come to work afterward, or find a Saturday evening service instead. Sarah insists on having the full Sunday off.",
+    "alleged_issue": "Discrimination",
+    "label": "uncertain",
+    "evidence_needed": ["Work schedule documentation", "Religious accommodation request", "Manager's alternative proposals", "Business needs on Sundays", "Undue hardship analysis", "Other employees' scheduling"],
+    "citations": [
+      { "text": "The employer shall accommodate the religious beliefs and practices of an employee unless the employer can demonstrate that to do so would constitute an undue hardship on the conduct of the employer's business", "page_number": 6, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_049",
+    "scenario_text": "Oil refinery worker Tom keeps his licensed firearm in his personal vehicle in the company parking area. During a routine security check, the firearm was discovered and Tom was immediately suspended pending investigation. Tom argues that Texas law allows him to store his legal weapon in his locked vehicle. The refinery's security director explains that oil refineries are specifically exempt from firearm storage allowances due to safety and security concerns related to the hazardous nature of their operations.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["Oil refinery classification verification", "Firearm license documentation", "Company firearms policy", "Security policy documentation", "Texas law exemptions for oil refiners"],
+    "citations": [
+      { "text": "This does not apply to property owned or leased by a chemical manufacturer or an oil or gas refiner", "page_number": 6, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_050",
+    "scenario_text": "Retail chain store manager Paula requires all employees to work their assigned shifts without exception, including 8 consecutive days during inventory periods. Employee Ahmed, who practices Islam, requests Friday afternoons off for religious prayers but is denied because 'business needs come first.' Paula argues that retail operations require consistent staffing and that accommodating religious practices for multiple employees would create scheduling chaos. The store sells general merchandise and operates 7 days per week.",
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "evidence_needed": ["Work schedule requiring 8 consecutive days", "Religious accommodation request denial", "Business justification for denial", "Retail merchandise classification", "Scheduling alternatives analysis", "Multiple employees' accommodation needs"],
+    "citations": [
+      { "text": "A retail employer may not require an employee to work seven consecutive days in a business that sells merchandise at retail. The employer may not deny an employee at least one period of 24 consecutive hours of time off for rest or worship in each seven-day period", "page_number": 6, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_051",
+    "scenario_text": "HR manager Susan received a reference check call about former employee Mike, who was terminated for repeatedly arriving late and missing deadlines. Susan provided a written statement detailing Mike's attendance issues, performance problems, and termination reason. Mike later sued the company for defamation, claiming the reference damaged his reputation and prevented him from getting hired elsewhere. Susan insists she only provided truthful information about documented performance issues and believes the company is protected from liability.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["Written reference statement content", "Documentation supporting truthfulness of statements", "Performance records and attendance data", "Termination documentation", "Legal basis for disclosure immunity"],
+    "citations": [
+      { "text": "A corporation may provide a written, truthful statement of the reason for discharge. The statement may not be used as a cause of action for a civil or criminal action for libel against the person who furnishes the statement", "page_number": 7, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_052",
+    "scenario_text": "Restaurant employee Maria has a valid medical marijuana prescription for chronic pain but never uses it during work hours or brings it to the workplace. Her supervisor discovered her prescription during a casual conversation and immediately terminated her, citing the company's zero-tolerance drug policy. Maria argues that her legal medical use outside of work should be protected and that termination violates her rights as a patient. The company maintains they can prohibit all marijuana use by employees regardless of medical authorization.",
+    "alleged_issue": "Discrimination",
+    "label": "not_broken",
+    "evidence_needed": ["Valid medical marijuana prescription", "Company drug-free workplace policy", "Documentation of off-site use only", "Termination records", "Texas medical marijuana accommodation requirements"],
+    "citations": [
+      { "text": "Texas employers are not required to accommodate onsite medical marijuana use and may establish drug-free work policies. Employers can adopt a policy prohibiting the employment of an individual who currently uses or possesses a controlled substance, including marijuana", "page_number": 7, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_053",
+    "scenario_text": "Bank teller Jennifer wears her natural hair in protective braids, which have cultural significance in the African American community. Her supervisor told her that her hairstyle looks 'unprofessional' and 'unkempt' and ordered her to wear her hair in a 'more conservative style' or face disciplinary action. Jennifer argues that this policy discriminates against her race and violates her right to wear traditional protective hairstyles. The bank maintains they have professional appearance standards that apply equally to all employees.",
+    "alleged_issue": "Discrimination", 
+    "label": "broken",
+    "evidence_needed": ["Documentation of hairstyle requirements", "Supervisor's discriminatory comments", "Company appearance policy", "Cultural significance of protective hairstyles", "Comparison of policy enforcement across racial groups"],
+    "citations": [
+      { "text": "The Creating a Respectful and Open World for Natural Hair Act prohibits an employer from adopting or enforcing a dress or grooming policy that discriminates against a hair texture or protective hairstyle commonly or historically associated with race", "page_number": 7, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_054",
+    "scenario_text": "During a major hurricane warning, the governor issued a mandatory evacuation order for the coastal area where manufacturing plant employee Robert works. Robert left work immediately to evacuate his family to safety as ordered. When he returned after the storm, he was terminated for 'job abandonment' and leaving work without permission. Robert argues that he was following a legal government evacuation order. The company claims that essential manufacturing employees should have stayed to secure the facility.",
+    "alleged_issue": "Retaliation",
+    "label": "broken",
+    "evidence_needed": ["Official emergency evacuation order", "Employee's departure during evacuation", "Termination documentation citing job abandonment", "Essential personnel classification", "Company emergency procedures"],
+    "citations": [
+      { "text": "Texas law prohibits all employers from discharging or discriminating against an employee who leaves work to participate in a general public evacuation ordered under an emergency evacuation order", "page_number": 7, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_055",
+    "scenario_text": "Police department requires all officers to submit to polygraph testing as part of an internal investigation into evidence tampering. Officer Martinez refuses to take the polygraph test, citing concerns about the reliability of the technology and his constitutional rights. The department threatens suspension and termination for his refusal to cooperate with the investigation. Martinez argues that he cannot be disciplined for refusing the polygraph, while the department maintains that cooperation with internal investigations is mandatory.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["Internal investigation documentation", "Polygraph testing requirement", "Officer's refusal and reasoning", "Department policies on investigation cooperation", "Federal and state polygraph testing exceptions"],
+    "citations": [
+      { "text": "Although there is an exception for polygraph testing involving peace officers, a peace officer may not be suspended, discharged, or subjected to any other form of employment discrimination because the peace officer refuses to submit to a polygraph examination", "page_number": 7, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_056",
+    "scenario_text": "Technology company employee Lisa requested 5 days of sick leave to care for her 8-year-old foster child who was hospitalized. The company grants sick leave for employees to care for biological and adopted children but denied Lisa's request, stating that foster children are not covered under their family leave policy. Lisa argues that her foster child lives in her home under state conservatorship and should receive the same treatment as other children. HR maintains their policy specifically covers only biological and adopted children.",
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "evidence_needed": ["Foster child placement documentation", "Department of Family and Protective Services conservatorship records", "Company sick leave policy", "Denial of leave request", "Comparison with biological/adopted children leave"],
+    "citations": [
+      { "text": "If an employer provides leave for an employee to care for the employee's sick biological or adopted child, the employer must provide leave on the same terms for any foster child who resides in the same household as the employee and is under the conservatorship of the Department of Family and Protective Services", "page_number": 7, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_057",
+    "scenario_text": "HR director Karen received a reference request about former nurse employee Patricia, who was terminated after reporting unsafe patient care practices to state authorities. Karen wants to inform the prospective employer about Patricia's 'troublemaking behavior' and 'disloyalty to the organization.' Karen believes she should warn other employers that Patricia might file complaints against them too. Patricia was a licensed nurse whose termination occurred after her whistleblower activities were protected under nursing practice laws.",
+    "alleged_issue": "Retaliation",
+    "label": "uncertain",
+    "evidence_needed": ["Former employee's licensed nurse status", "Whistleblower activities documentation", "Reference request details", "Conduct protected under Section 301", "Truthfulness vs. retaliation in reference"],
+    "citations": [
+      { "text": "An employer may disclose information about a current or former employee at the request of the prospective employer. An employer may not disclose information about a licensed nurse or licensed vocational nurse that relates to conduct protected by Section 301", "page_number": 7, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_058",
+    "scenario_text": "Corporate office employee Michelle wears her hair in locs, a protective hairstyle with cultural significance. Her manager implemented a new 'professional appearance' policy requiring all employees to have 'neat, conventional hairstyles' and specifically prohibiting 'dreadlocks, braids longer than shoulder length, and other extreme styles.' Michelle was told to change her hairstyle or face termination. She argues this policy specifically targets hairstyles associated with Black culture and violates anti-discrimination laws.",
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "evidence_needed": ["New appearance policy language", "Specific prohibition of protective hairstyles", "Cultural association of targeted hairstyles", "Manager's enforcement communications", "Disparate impact on racial groups"],
+    "citations": [
+      { "text": "The CROWN Act defines 'discrimination because of race' to include discrimination because of an employee's hair texture or protective hairstyle commonly or historically associated with race. A 'protective hairstyle' includes braids, locks, and twists", "page_number": 7, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_059",
+    "scenario_text": "Hospital security supervisor David requires all security staff to work during a hurricane evacuation order, claiming that hospital security is essential personnel necessary for public safety. Employee James left work to evacuate his family despite being ordered to stay. David terminated James for abandoning his post during an emergency. James argues that the evacuation order overrides his work obligations, while David maintains that hospital security falls under the emergency services exception that requires employees to remain on duty.",
+    "alleged_issue": "Retaliation",
+    "label": "uncertain",
+    "evidence_needed": ["Emergency evacuation order details", "Hospital security classification", "Essential personnel designation", "Emergency services exception analysis", "Adequate emergency shelter provision"],
+    "citations": [
+      { "text": "This law covers all employees except emergency services personnel (if the employer provides them with adequate emergency shelter) and any person necessary to provide for the safety and well-being of the general public", "page_number": 7, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "TX_SCENARIO_060",
+    "scenario_text": "Manufacturing company HR manager Tom provided a reference for former employee Gary, stating that Gary was 'a decent worker but had some personality conflicts with supervisors.' Tom believed this was a balanced, truthful assessment. However, Tom had no documented evidence of personality conflicts and was basing his statement on informal hallway gossip and his personal impression. Gary later learned about the reference and claims it was false and damaged his job prospects. Tom argues he was providing good faith information he believed to be true.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["Reference statement content", "Documentation supporting claimed personality conflicts", "Source of information for reference", "Good faith belief analysis", "Impact on employment opportunities"],
+    "citations": [
+      { "text": "It is the intent of the legislature that an employer who makes a disclosure based on information obtained by that employer, that any employer would reasonably believe to be true, should be immune from civil liability for that disclosure", "page_number": 7, "info_source": "Texas guide to labour and employment laws", "level": "State Law" }
+    ]
+  }
+]
+
+
+
