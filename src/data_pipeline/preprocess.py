@@ -57,6 +57,7 @@ class Preprocessor:
             self.words_filtered = []
             self.stats = {}
             self.paragraphs = []
+            self.pages_data = []  # Store page-by-page data
             self.tfidf_df = pd.DataFrame()
             self.keyword_hits = {}
 
@@ -72,10 +73,8 @@ class Preprocessor:
             logger.error(f"Error initializing Preprocessor: {str(e)}")
             raise
 
-
-
     def extract_pdf_text(self):
-        """Extract text from PDF with comprehensive error handling"""
+        """Extract text from PDF WITH page numbers"""
         try:
             logger.info(f"Starting PDF text extraction from: {self.pdf_path}")
             
@@ -92,24 +91,30 @@ class Preprocessor:
                     if len(reader.pages) == 0:
                         raise ValueError(f"PDF has no pages: {self.pdf_path}")
                     
-                    extracted_text = []
-                    for page_num, page in enumerate(reader.pages):
+                    # Store text with page numbers
+                    self.pages_data = []
+                    
+                    for page_num, page in enumerate(reader.pages, start=1):
                         try:
                             page_text = page.extract_text()
                             if page_text:
-                                extracted_text.append(page_text)
+                                self.pages_data.append({
+                                    'page_number': page_num,
+                                    'text': page_text
+                                })
                             else:
-                                logger.warning(f"No text extracted from page {page_num + 1}")
+                                logger.warning(f"No text extracted from page {page_num}")
                         except Exception as e:
-                            logger.warning(f"Error extracting text from page {page_num + 1}: {str(e)}")
+                            logger.warning(f"Error extracting text from page {page_num}: {str(e)}")
                             continue
                     
-                    self.raw_text = "\n".join(extracted_text)
+                    # Also keep raw_text for compatibility
+                    self.raw_text = "\n".join([p['text'] for p in self.pages_data])
                     
                     if not self.raw_text.strip():
                         raise ValueError(f"No text could be extracted from PDF: {self.pdf_path}")
                     
-                    logger.info(f"Successfully extracted {len(self.raw_text)} characters from {len(reader.pages)} pages")
+                    logger.info(f"Successfully extracted {len(self.pages_data)} pages")
                     
                 except PyPDF2.PdfReadError as e:
                     logger.error(f"PDF read error: {str(e)}")
@@ -129,8 +134,6 @@ class Preprocessor:
             raise
         
         return self
-
-
 
     def clean(self):
         """Clean extracted text with error handling"""
@@ -164,8 +167,6 @@ class Preprocessor:
             raise
         
         return self
-
-    
 
     def tokenize(self):
         """Tokenize text and generate statistics with error handling"""
@@ -239,67 +240,69 @@ class Preprocessor:
         
         return self
 
-    
-    
     def chunk_paragraphs(self, min_len=50):
-        """Chunk text into paragraphs with error handling"""
+        """Chunk text into paragraphs with page tracking and error handling"""
         try:
-            logger.info("Starting paragraph chunking...")
+            logger.info("Starting paragraph chunking with page tracking...")
             
-            if not self.clean_text:
-                raise ValueError("No clean text available for chunking. Run clean() first.")
+            if not hasattr(self, 'pages_data') or not self.pages_data:
+                raise ValueError("No pages_data available. Run extract_pdf_text() first.")
             
             if min_len < 1:
                 logger.warning("min_len should be positive. Setting to default value of 50.")
                 min_len = 50
             
-            # Try paragraph splitting first
-            try:
-                paragraphs = [p.strip() for p in self.clean_text.split("\n\n") if len(p.strip()) > min_len]
-            except Exception as e:
-                logger.error(f"Error in paragraph splitting: {str(e)}")
-                paragraphs = []
+            self.paragraphs = []
             
-            # Fallback to sentence grouping if not enough paragraphs
-            if len(paragraphs) < 10:
-                logger.warning(f"Only {len(paragraphs)} paragraphs found. Using sentence grouping fallback.")
+            # Process each page separately to maintain page numbers
+            for page_data in self.pages_data:
+                page_num = page_data['page_number']
+                page_text = page_data['text']
                 
+                # Try paragraph splitting first
                 try:
-                    if not hasattr(self, 'sentences') or not self.sentences:
-                        raise ValueError("No sentences available for fallback chunking")
+                    page_paragraphs = [p.strip() for p in page_text.split("\n\n") if len(p.strip()) > min_len]
+                except Exception as e:
+                    logger.error(f"Error splitting paragraphs on page {page_num}: {str(e)}")
+                    page_paragraphs = []
+                
+                # Fallback to sentence grouping if not enough paragraphs on this page
+                if len(page_paragraphs) < 2:
+                    logger.debug(f"Page {page_num}: Only {len(page_paragraphs)} paragraphs found, using sentence grouping")
                     
-                    paragraphs = []
-                    current_group = []
-                    
-                    for i, s in enumerate(self.sentences):
-                        try:
+                    try:
+                        # Tokenize sentences for this page
+                        page_sentences = sent_tokenize(page_text)
+                        
+                        page_paragraphs = []
+                        current_group = []
+                        
+                        for i, s in enumerate(page_sentences):
                             current_group.append(s)
-                            if len(current_group) >= 3 or i == len(self.sentences) - 1:
+                            if len(current_group) >= 3 or i == len(page_sentences) - 1:
                                 para = " ".join(current_group)
                                 if len(para) > min_len:
-                                    paragraphs.append(para)
+                                    page_paragraphs.append(para)
                                 current_group = []
-                        except Exception as e:
-                            logger.warning(f"Error processing sentence {i}: {str(e)}")
-                            continue
-                            
-                except Exception as e:
-                    logger.error(f"Error in sentence grouping fallback: {str(e)}")
-                    # Last resort: split by character count
-                    text_length = len(self.clean_text)
-                    chunk_size = max(min_len * 10, 500)  # Reasonable chunk size
-                    paragraphs = [
-                        self.clean_text[i:i+chunk_size] 
-                        for i in range(0, text_length, chunk_size)
-                        if len(self.clean_text[i:i+chunk_size]) > min_len
-                    ]
-                    logger.warning("Using character-based chunking as last resort")
+                                
+                    except Exception as e:
+                        logger.error(f"Error in sentence grouping for page {page_num}: {str(e)}")
+                        # Last resort: use whole page if it's long enough
+                        if len(page_text) > min_len:
+                            page_paragraphs = [page_text]
+                
+                # Add paragraphs with page number metadata
+                for para_text in page_paragraphs:
+                    self.paragraphs.append({
+                        'text': para_text,
+                        'page_number': page_num,
+                        'source_file': os.path.basename(self.pdf_path)
+                    })
             
-            if not paragraphs:
+            if not self.paragraphs:
                 raise ValueError("No paragraphs could be created from the text")
             
-            self.paragraphs = paragraphs
-            logger.info(f"Successfully created {len(paragraphs)} paragraphs")
+            logger.info(f"Successfully created {len(self.paragraphs)} paragraphs across {len(self.pages_data)} pages")
             
         except ValueError as e:
             logger.error(f"Value error in paragraph chunking: {str(e)}")
@@ -310,8 +313,6 @@ class Preprocessor:
         
         return self
 
-    
-    
     def run_tfidf(self, min_df=2, max_df=0.8, max_features=1000):
         """Run TF-IDF analysis with error handling"""
         try:
@@ -320,8 +321,11 @@ class Preprocessor:
             if not self.paragraphs:
                 raise ValueError("No paragraphs available for TF-IDF. Run chunk_paragraphs() first.")
             
-            if len(self.paragraphs) < min_df:
-                logger.warning(f"Number of paragraphs ({len(self.paragraphs)}) is less than min_df ({min_df}). Adjusting min_df to 1.")
+            # Extract text from paragraph dictionaries
+            paragraph_texts = [p['text'] if isinstance(p, dict) else p for p in self.paragraphs]
+            
+            if len(paragraph_texts) < min_df:
+                logger.warning(f"Number of paragraphs ({len(paragraph_texts)}) is less than min_df ({min_df}). Adjusting min_df to 1.")
                 min_df = 1
             
             # Validate parameters
@@ -342,7 +346,7 @@ class Preprocessor:
                     max_df=max_df,
                 )
                 
-                tfidf_matrix = vectorizer.fit_transform(self.paragraphs)
+                tfidf_matrix = vectorizer.fit_transform(paragraph_texts)
                 feature_names = vectorizer.get_feature_names_out()
                 
                 if tfidf_matrix.shape[1] == 0:
@@ -384,8 +388,6 @@ class Preprocessor:
         
         return self
 
-    
-    
     def find_keywords(self):
         """Find keywords in text with error handling"""
         try:
@@ -455,32 +457,26 @@ class Preprocessor:
         
         return self
 
-    
-    
     def save_outputs(self):
-        """Save all outputs with comprehensive error handling"""
-        # Extract filename for prefix
+        """Save all outputs with page numbers included"""
         file_basename = os.path.splitext(os.path.basename(self.pdf_path))[0]
 
         try:
             logger.info("Starting to save outputs...")
             
-            if not os.path.exists(self.out_dir):
-                try:
-                    os.makedirs(self.out_dir, exist_ok=True)
-                except Exception as e:
-                    logger.error(f"Failed to create output directory {self.out_dir}: {str(e)}")
-                    raise
+            # Create subdirectories
+            for subdir in ['clean_text', 'paragraphs', 'tfidf_terms', 'keyword_hits', 'metadata']:
+                os.makedirs(os.path.join(self.out_dir, subdir), exist_ok=True)
             
             saved_files = []
             
             # Save clean text
             try:
                 if self.clean_text:
-                    clean_text_path = os.path.join(self.out_dir, f"clean_text/{file_basename}.txt")
+                    clean_text_path = os.path.join(self.out_dir, "clean_text", f"{file_basename}.txt")
                     with open(clean_text_path, "w", encoding='utf-8') as f:
                         f.write(self.clean_text)
-                    saved_files.append(f"clean_text/{file_basename}.txt")
+                    saved_files.append("clean_text")
                     logger.debug("Saved clean text")
             except Exception as e:
                 logger.error(f"Error saving clean text: {str(e)}")
@@ -488,57 +484,72 @@ class Preprocessor:
             # Save sentences
             try:
                 if self.sentences:
-                    sentences_path = os.path.join(self.out_dir, f"sentences/{file_basename}.csv")
+                    sentences_path = os.path.join(self.out_dir, "sentences", f"{file_basename}.csv")
                     sentences_df = pd.DataFrame({"sentence": self.sentences})
                     sentences_df.to_csv(sentences_path, index=False, encoding='utf-8')
-                    saved_files.append(f"sentences/{file_basename}.csv")
+                    saved_files.append("sentences")
                     logger.debug("Saved sentences")
             except Exception as e:
                 logger.error(f"Error saving sentences: {str(e)}")
             
-            # Save paragraphs
+            # Save paragraphs WITH PAGE NUMBERS
             try:
                 if self.paragraphs:
-                    paragraphs_path = os.path.join(self.out_dir, f"paragraphs/{file_basename}.csv")
-                    paragraphs_df = pd.DataFrame({"paragraph": self.paragraphs})
+                    paragraphs_path = os.path.join(self.out_dir, "paragraphs", f"{file_basename}.csv")
+                    
+                    # Handle both old format (list of strings) and new format (list of dicts)
+                    if isinstance(self.paragraphs[0], dict):
+                        # New format with page numbers
+                        paragraphs_df = pd.DataFrame([
+                            {
+                                'paragraph': p['text'],
+                                'page_number': p['page_number'],
+                                'source_file': p['source_file']
+                            }
+                            for p in self.paragraphs
+                        ])
+                    else:
+                        # Old format (backward compatibility)
+                        paragraphs_df = pd.DataFrame({"paragraph": self.paragraphs})
+                    
                     paragraphs_df.to_csv(paragraphs_path, index=False, encoding='utf-8')
-                    saved_files.append(f"paragraphs/{file_basename}.csv")
-                    logger.debug("Saved paragraphs")
+                    saved_files.append("paragraphs")
+                    logger.debug("Saved paragraphs with page numbers")
             except Exception as e:
                 logger.error(f"Error saving paragraphs: {str(e)}")
             
             # Save TF-IDF results
             try:
                 if not self.tfidf_df.empty:
-                    tfidf_path = os.path.join(self.out_dir, f"tfidf_terms/{file_basename}.csv")
+                    tfidf_path = os.path.join(self.out_dir, "tfidf_terms", f"{file_basename}.csv")
                     self.tfidf_df.to_csv(tfidf_path, index=False, encoding='utf-8')
-                    saved_files.append(f"tfidf_terms/{file_basename}.csv")
+                    saved_files.append("tfidf_terms")
                     logger.debug("Saved TF-IDF terms")
             except Exception as e:
                 logger.error(f"Error saving TF-IDF terms: {str(e)}")
             
             # Save keyword hits
             try:
-                keyword_hits_path = os.path.join(self.out_dir, f"keyword_hits/{file_basename}.json")
+                keyword_hits_path = os.path.join(self.out_dir, "keyword_hits", f"{file_basename}.json")
                 with open(keyword_hits_path, "w", encoding='utf-8') as f:
                     json.dump(self.keyword_hits, f, indent=2, ensure_ascii=False)
-                saved_files.append(f"keyword_hits/{file_basename}.json")
+                saved_files.append("keyword_hits")
                 logger.debug("Saved keyword hits")
             except Exception as e:
                 logger.error(f"Error saving keyword hits: {str(e)}")
             
             # Save processing statistics
             try:
-                stats_path = os.path.join(self.out_dir, f"metadata/{file_basename}.json")
+                stats_path = os.path.join(self.out_dir, "metadata", f"{file_basename}.json")
                 with open(stats_path, "w", encoding='utf-8') as f:
                     json.dump(self.stats, f, indent=2, ensure_ascii=False)
-                saved_files.append(f"metadata/{file_basename}.json")
+                saved_files.append("metadata")
                 logger.debug("Saved processing statistics")
             except Exception as e:
                 logger.error(f"Error saving processing statistics: {str(e)}")
             
             if saved_files:
-                logger.info(f"Successfully saved {len(saved_files)} files to {self.out_dir}/: {', '.join(saved_files)}")
+                logger.info(f"Successfully saved {len(saved_files)} outputs: {', '.join(saved_files)}")
             else:
                 logger.warning("No files were saved successfully")
                 
@@ -548,8 +559,6 @@ class Preprocessor:
         
         return self
 
-    
-    
     def preprocess(self):
         """Run the full preprocessing pipeline with comprehensive error handling"""
         try:
@@ -558,10 +567,10 @@ class Preprocessor:
             pipeline_steps = [
                 ("PDF Text Extraction", self.extract_pdf_text),
                 ("Text Cleaning", self.clean),
-                ("Tokenization", self.tokenize),
+                # ("Tokenization", self.tokenize),
                 ("Paragraph Chunking", self.chunk_paragraphs),
-                ("TF-IDF Analysis", self.run_tfidf),
-                ("Keyword Search", self.find_keywords),
+                # ("TF-IDF Analysis", self.run_tfidf),
+                # ("Keyword Search", self.find_keywords),
                 ("Save Outputs", self.save_outputs)
             ]
             
@@ -572,14 +581,14 @@ class Preprocessor:
                     logger.info(f"Executing step: {step_name}")
                     step_function()
                     completed_steps.append(step_name)
-                    logger.info(f" Completed step: {step_name}")
+                    logger.info(f"✓ Completed step: {step_name}")
                 except Exception as e:
-                    logger.error(f" Failed step: {step_name} - {str(e)}")
+                    logger.error(f"✗ Failed step: {step_name} - {str(e)}")
                     # Continue with next steps for partial processing
                     continue
             
             if len(completed_steps) == len(pipeline_steps):
-                logger.info(" Full preprocessing pipeline completed successfully!")
+                logger.info("✓ Full preprocessing pipeline completed successfully!")
             else:
                 logger.warning(f"Preprocessing completed with {len(completed_steps)}/{len(pipeline_steps)} successful steps")
                 logger.info(f"Completed steps: {', '.join(completed_steps)}")

@@ -1,0 +1,140 @@
+[
+  {
+    "id": "unique_id_0001",
+    "scenario_text": "One of our project managers in the Texas office has been making repeated jokes about a Hispanic employee's accent and cultural background during team meetings. The employee complained to HR, but the manager dismissed it as harmless fun. Now the employee feels uncomfortable and is considering leaving.",
+    "alleged_issue": "Harassment",
+    "label": "broken",
+    "evidence_needed": ["Witness statements from team meetings", "HR complaint records", "Employee's performance reviews before and after incidents"],
+    "citations": [
+      { "text": "We strictly prohibit any form of harassment in the workplace. Harassment includes, but is not limited to: epithets; slurs; negative stereotyping; threatening, intimidating or hostile acts; or conduct that degrades or shows hostility or hatred toward an individual because of race, color, national origin, religion, gender, sexual orientation, cultural difference, language, marital status, political opinion, age, disability, or veteran status.", "page_number": 17, "info_source": "Atlas.pdf", "level": "Company Policy" },
+      { "text": "Harassment is covered by the EEO laws only if it is based on an employee’s legally protected characteristics. The federal EEO laws prohibit workplace harassment if it is shown to be based on one or more of a complainant’s characteristics that are protected by these statutes.", "page_number": 54, "info_source": "Federal-EEOC-Guidelines.pdf", "level": "Federal Law" },
+      { "text": "An employer commits an unlawful employment practice if because of race, color, disability, religion, sex, national origin, or age the employer discriminates against an individual in terms, conditions, or privileges of employment.", "page_number": 12, "info_source": "Texas-State-Labor.pdf", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "unique_id_0002",
+    "scenario_text": "An engineer used the company laptop to check personal email during lunch break. No sensitive information was involved, and it didn't affect productivity. A colleague reported it, but it seems within reasonable personal use limits.",
+    "facts": ["Used company laptop for personal email", "During lunch break", "No impact on work or security"],
+    "alleged_issue": "Data Privacy",
+    "label": "not_broken",
+    "explanation": "The policy allows reasonable personal use of company resources as long as it doesn't affect productivity or involve inappropriate materials. This instance follows the guidelines.",
+    "evidence_needed": ["IT logs of usage", "Employee's productivity records", "Witness accounts of timing"],
+    "citations": [
+      { "text": "Use of company-provided access to the internet is intended to be primarily for the company’s business-related purposes. However, within reasonable limits, computer and communication resources may be used for personal reasons so long as: The user practices prudence and good judgment; It does not affect the user’s productivity or interfere with work duties;", "page_number": 7, "info_source": "Atlas.pdf", "level": "Company Policy" },
+      { "text": "The Privacy Act of 1974 established a 'Code of Fair Information Practice' that governs the collection, maintenance, use, and dissemination of personally identifiable information about individuals that is maintained in systems of records by federal agencies.", "page_number": 54, "info_source": "Federal-EEOC-Guidelines.pdf", "level": "Federal Law" },
+      { "text": "An employer, labor union, or employment agency commits an unlawful employment practice if the employer, labor union, or employment agency wilfully obstructs or prevents a person from complying with this chapter or a rule adopted or order issued under this chapter.", "page_number": 12, "info_source": "Texas-State-Labor.pdf", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "unique_id_0003",
+    "scenario_text": "A procurement specialist disclosed to the General Counsel that their spouse works for a potential supplier. They haven't been involved in any decisions regarding that supplier, but we're unsure if this creates a conflict.",
+    "facts": ["Spouse works for potential supplier", "Disclosure made to General Counsel", "No involvement in related decisions"],
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "explanation": "The policy requires disclosure of family relationships that could influence decisions, but since no involvement occurred, it's unclear if a conflict exists without further review.",
+    "evidence_needed": ["Documentation of disclosure", "Records of procurement decisions", "Statements from involved parties"],
+    "citations": [
+      { "text": "Conflicts of interest often arise when doing business with or competing with a company in which our family or friends have an investment or employment interest. Employees cannot influence Atlas to conduct business with a company in which they or their family member or friend has an interest.", "page_number": 10, "info_source": "Atlas.pdf", "level": "Company Policy" },
+      { "text": "Individuals rely on the statutory prohibitions against retaliation, also known as 'reprisal,' when they complain to an employer about an alleged equal employment opportunity (EEO) violation.", "page_number": 54, "info_source": "Federal-EEOC-Guidelines.pdf", "level": "Federal Law" },
+      { "text": "An employer commits an unlawful employment practice if because of race, color, disability, religion, sex, national origin, or age the employer fails or refuses to hire an individual, discharges an individual, or discriminates in any other manner against an individual in connection with compensation or the terms, conditions, or privileges of employment;", "page_number": 12, "info_source": "Texas-State-Labor.pdf", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "unique_id_0004",
+    "scenario_text": "After an employee reported discriminatory hiring practices to HR, their supervisor reduced their project responsibilities and excluded them from key meetings. The employee believes this is punishment for speaking up.",
+    "facts": ["Reported discrimination to HR", "Reduced responsibilities", "Excluded from meetings"],
+    "alleged_issue": "Retaliation",
+    "label": "broken",
+    "explanation": "Reducing responsibilities after a good faith report violates the company's no-retaliation policy. This action appears to be reprisal for the complaint.",
+    "evidence_needed": ["HR report details", "Performance evaluations pre and post-report", "Meeting attendance records"],
+    "citations": [
+      { "text": "No one will be subject to retaliation or reprisals because of a good faith report of suspected misconduct (including a report made pursuant to the Atlas Whistleblower Policy). Atlas will not tolerate any harassment or intimidation of anyone who makes a report in good faith.", "page_number": 5, "info_source": "Atlas.pdf", "level": "Company Policy" },
+      { "text": "Retaliation is the most frequently alleged basis of discrimination in the federal sector and the most common discrimination finding in federal sector cases.", "page_number": 54, "info_source": "Federal-EEOC-Guidelines.pdf", "level": "Federal Law" },
+      { "text": "An employer, labor union, or employment agency commits an unlawful employment practice if the employer, labor union, or employment agency retaliates or discriminates against a person who, under this chapter: opposes a discriminatory practice; makes or files a charge; files a complaint; or testifies, assists, or participates in any manner in an investigation, proceeding, or hearing.", "page_number": 12, "info_source": "Texas-State-Labor.pdf", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "unique_id_0005",
+    "scenario_text": "A female analyst was passed over for promotion in favor of a less experienced male colleague. She suspects gender bias, as similar patterns have occurred with other women in the department.",
+    "facts": ["Passed over for promotion", "Less experienced male selected", "Pattern with other women"],
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "explanation": "Promoting based on gender violates equal employment opportunity policies. The pattern suggests systemic discrimination.",
+    "evidence_needed": ["Promotion criteria documents", "Qualifications comparison", "Testimonies from other affected employees"],
+    "citations": [
+      { "text": "We provide equal employment opportunity to all qualified Employees and applicants. We do not discriminate on the basis of race, color, gender, sexual orientation, cultural difference, language, religion, national origin, marital status, political opinion, age, disability or veteran status in any personnel practice, including recruitment, hiring, training, promotion and discipline.", "page_number": 15, "info_source": "Atlas.pdf", "level": "Company Policy" },
+      { "text": "Title VII of the Civil Rights Act of 1964 protects individuals against employment discrimination on the basis of race and color as well as national origin, sex, or religion.", "page_number": 54, "info_source": "Federal-EEOC-Guidelines.pdf", "level": "Federal Law" },
+      { "text": "An employer commits an unlawful employment practice if because of race, color, disability, religion, sex, national origin, or age the employer discriminates against an individual in terms, conditions, or privileges of employment.", "page_number": 12, "info_source": "Texas-State-Labor.pdf", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "unique_id_0006",
+    "scenario_text": "A non-exempt technician worked 45 hours last week and received overtime pay for the extra 5 hours at time-and-a-half. No complaints from the employee.",
+    "facts": ["Worked 45 hours", "Paid overtime for 5 hours", "No employee complaint"],
+    "alleged_issue": "Overtime",
+    "label": "not_broken",
+    "explanation": "Payment complies with FLSA requirements for non-exempt employees. No violation occurred.",
+    "evidence_needed": ["Timesheets", "Payroll records", "Employee acknowledgment"],
+    "citations": [
+      { "text": "Every Atlas company and its Employees should make sure to act with financial integrity in all circumstances.", "page_number": 6, "info_source": "Atlas.pdf", "level": "Company Policy" },
+      { "text": "The FLSA requires that these employees be paid overtime at the premium (time-and-one-half) for actual time worked in excess of 40 hours per week.", "page_number": 54, "info_source": "Federal-EEOC-Guidelines.pdf", "level": "Federal Law" },
+      { "text": "An employer commits an unlawful employment practice if the employer, labor union, or employment agency wilfully obstructs or prevents a person from complying with this chapter.", "page_number": 12, "info_source": "Texas-State-Labor.pdf", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "unique_id_0007",
+    "scenario_text": "A field worker brought a personal firearm to the job site, claiming it was for self-protection in a remote area. No approval was sought, and it was discovered during a routine check.",
+    "facts": ["Brought firearm to site", "For self-protection", "No prior approval"],
+    "alleged_issue": "Safety",
+    "label": "uncertain",
+    "explanation": "Policy prohibits weapons without exception unless approved, but remote location might justify review. Needs investigation to determine if violation.",
+    "evidence_needed": ["Incident report", "Site safety assessment", "Employee statement"],
+    "citations": [
+      { "text": "NO weapons are to be brought into the workplace for any reason. Requests for specific exceptions for the security and safety of the workplace should be directed to the Chief Executive Officer.", "page_number": 16, "info_source": "Atlas.pdf", "level": "Company Policy" },
+      { "text": "One of the best protections employers can offer is a zero-tolerance policy toward workplace violence.", "page_number": 54, "info_source": "Federal-EEOC-Guidelines.pdf", "level": "Federal Law" },
+      { "text": "An employer commits an unlawful employment practice if the employer discriminates against an individual in terms, conditions, or privileges of employment.", "page_number": 12, "info_source": "Texas-State-Labor.pdf", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "unique_id_0008",
+    "scenario_text": "A former employee shared project financial details with a competitor after leaving the company. This was discovered when the competitor used similar bidding strategies.",
+    "facts": ["Shared financial details post-employment", "With competitor", "Affected bidding"],
+    "alleged_issue": "Data Privacy",
+    "label": "broken",
+    "explanation": "Obligation to protect confidential information continues after employment. Sharing with competitor violates policy.",
+    "evidence_needed": ["Communication evidence", "Competitor bid comparisons", "Non-disclosure agreements"],
+    "citations": [
+      { "text": "An Employee’s obligation to treat information as confidential does not end when they leave Atlas. Upon the termination of their relationship with Atlas, Employees must return everything that belongs to Atlas or to its suppliers, customers, business partners or employees, including all documents and other materials containing confidential or proprietary information.", "page_number": 9, "info_source": "Atlas.pdf", "level": "Company Policy" },
+      { "text": "The Privacy Act of 1974 prohibits sharing an employee’s information with other people or agencies except in rare circumstances.", "page_number": 54, "info_source": "Federal-EEOC-Guidelines.pdf", "level": "Federal Law" },
+      { "text": "An employer, labor union, or employment agency commits an unlawful employment practice if the employer, labor union, or employment agency wilfully interferes with the performance of a duty or the exercise of a power under this chapter.", "page_number": 12, "info_source": "Texas-State-Labor.pdf", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "unique_id_0009",
+    "scenario_text": "An employee was late three times in a month due to traffic but made up the time by staying late. No formal policy violation noted, and performance remained strong.",
+    "facts": ["Late three times", "Made up time", "Strong performance"],
+    "alleged_issue": "Attendance",
+    "label": "not_broken",
+    "explanation": "No specific attendance policy broken, and time was compensated. Aligns with fair treatment.",
+    "evidence_needed": ["Attendance logs", "Performance reviews", "Policy documents"],
+    "citations": [
+      { "text": "We must do the right thing in the right way. We must make all business decisions with strict integrity within the law and regulatory requirements.", "page_number": 4, "info_source": "Atlas.pdf", "level": "Company Policy" },
+      { "text": "Title VII of the Civil Rights Act of 1964 protects individuals against employment discrimination on the basis of race and color as well as national origin, sex, or religion.", "page_number": 54, "info_source": "Federal-EEOC-Guidelines.pdf", "level": "Federal Law" },
+      { "text": "An employer commits an unlawful employment practice if the employer discriminates in any other manner against an individual in connection with compensation or the terms, conditions, or privileges of employment.", "page_number": 12, "info_source": "Texas-State-Labor.pdf", "level": "State Law" }
+    ]
+  },
+  {
+    "id": "unique_id_0010",
+    "scenario_text": "A consultant moonlights for a non-competing firm on weekends. They disclosed it, but it's unclear if it diverts energy from Atlas duties, as performance has been average lately.",
+    "facts": ["Moonlighting on weekends", "Disclosed", "Average recent performance"],
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "explanation": "Policy allows outside employment if it doesn't interfere with duties, but recent performance dip needs checking for connection.",
+    "evidence_needed": ["Disclosure form", "Performance metrics", "Work hour logs"],
+    "citations": [
+      { "text": "Any outside employment, activity or service that an Employee performs must not harm or interfere with their job performance at Atlas. Therefore, Employees should not be involved in outside business interests that inappropriately divert time and energy from their duties for Atlas or that require work during the workday.", "page_number": 9, "info_source": "Atlas.pdf", "level": "Company Policy" },
+      { "text": "Title VII of the Civil Rights Act of 1964, as amended, protects applicants and employees from employment discrimination based on their race, color, religion, sex, national origin, opposition to practices made unlawful by Title VII, or participation in Title VII proceedings.", "page_number": 54, "info_source": "Federal-EEOC-Guidelines.pdf", "level": "Federal Law" },
+      { "text": "An employer commits an unlawful employment practice if the employer discriminates against an individual because of race, color, disability, religion, sex, national origin, or age.", "page_number": 12, "info_source": "Texas-State-Labor.pdf", "level": "State Law" }
+    ]
+  }
+]
