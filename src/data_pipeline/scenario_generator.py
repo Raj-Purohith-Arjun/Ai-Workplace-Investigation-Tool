@@ -41,11 +41,16 @@ Your output must be valid JSON with this exact structure:
 {
   "id": "unique_id_XXXX",
   "scenario_text": "Plain-language scenario a manager would enter (1-3 short paragraphs).",
-  "facts": ["fact 1", "fact 2", "fact 3"],
-  "alleged_issue": "Harassment / Safety / Overtime / Attendance / Data Privacy / Discrimination / Retaliation / etc.",
+  "alleged_issue": "Harassment / Safety / Overtime / Attendance / Data Privacy / Discrimination / Retaliation / Other",
   "label": "broken / not_broken / uncertain",
-  "explanation": "Short natural language explanation (1-3 sentences): which rule was broken/followed and why",
-  "evidence_needed": ["item 1", "item 2", "item 3"]
+  "evidence_needed": ["item 1", "item 2", "item 3"],
+  "citations": [
+    {   "text": "Relevant law or policy text excerpt", 
+        "source": "e.g. Texas Labor Code Section XYZ",
+        "page_number": 12  # page number where this citation is found,
+        "level": "federal / state / company"
+    }
+],
 }
 
 Balance your outputs to produce roughly equal numbers of broken/not_broken/uncertain labels.

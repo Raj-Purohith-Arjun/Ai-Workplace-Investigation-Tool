@@ -33,11 +33,12 @@ except:
 
 @dataclass
 class Chunk:
-    """Enhanced chunk structure for legal RAG"""
+    """Enhanced chunk structure for legal RAG with page numbers"""
     chunk_id: str
     content: str
     source_file: str
     chunk_index: int
+    page_number: int
     metadata: Dict
     
     def to_dict(self) -> Dict:
@@ -47,7 +48,8 @@ class Chunk:
             'content': self.content,
             'source_file': self.source_file,
             'chunk_index': self.chunk_index,
-            'metadata': self._serialize_metadata(self.metadata)
+            'page_number': self.page_number,
+            # 'metadata': self._serialize_metadata(self.metadata)
         }
     
     def _serialize_metadata(self, metadata: Dict) -> Dict:
@@ -130,7 +132,7 @@ class FAISSBuilder:
             raise
     
     def load_preprocessed_data(self) -> 'FAISSBuilder':
-        """Load preprocessed data"""
+        """Load preprocessed data with page numbers"""
         try:
             logger.info("Loading preprocessed legal documents...")
             
@@ -169,18 +171,20 @@ class FAISSBuilder:
         return self
     
     def _process_document(self, file_name: str) -> List[Chunk]:
-        """Process a single preprocessed document from flat structure"""
+        """Process a single preprocessed document with page numbers"""
         try:
             chunks = []
             
-            # Load paragraphs from flat structure
+            # Load paragraphs with page numbers
             paragraphs_file = os.path.join(self.processed_data_dir, "paragraphs", f"{file_name}.csv")
             
             if not os.path.exists(paragraphs_file):
                 raise FileNotFoundError(f"Paragraphs file not found: {paragraphs_file}")
             
             paragraphs_df = pd.read_csv(paragraphs_file)
-            paragraphs = paragraphs_df['paragraph'].tolist()
+            
+            # Check if page_number column exists
+            has_page_numbers = 'page_number' in paragraphs_df.columns
             
             # Load metadata if available
             metadata_file = os.path.join(self.processed_data_dir, "metadata", f"{file_name}.json")
@@ -189,57 +193,43 @@ class FAISSBuilder:
                 with open(metadata_file, 'r', encoding='utf-8') as f:
                     doc_metadata = json.load(f)
             
-            # Create smart chunks with overlap
-            smart_chunks = self._create_smart_chunks(paragraphs, file_name, doc_metadata)
-            chunks.extend(smart_chunks)
-            
-            return chunks
-            
-        except Exception as e:
-            logger.error(f"Error processing document {file_name}: {str(e)}")
-            return []
-    
-    def _create_smart_chunks(self, paragraphs: List[str], source_file: str, doc_metadata: Dict) -> List[Chunk]:
-        """Create smart chunks with legal-aware segmentation"""
-        try:
-            chunks = []
-            
-            for para_idx, paragraph in enumerate(paragraphs):
+            # Process each paragraph
+            for idx, row in paragraphs_df.iterrows():
+                paragraph = row['paragraph']
+                page_number = int(row['page_number']) if has_page_numbers and pd.notna(row.get('page_number')) else None
+                
                 # Skip very short paragraphs
-                if len(paragraph.split()) < 10:
+                if len(str(paragraph).split()) < 10:
                     continue
                 
-                # Extract legal metadata from paragraph
-                legal_metadata = self._extract_legal_metadata(paragraph)
+                # Extract legal metadata
+                legal_metadata = self._extract_legal_metadata(str(paragraph))
+                chunk_type = self._classify_chunk_type(str(paragraph))
                 
-                # Determine chunk type
-                chunk_type = self._classify_chunk_type(paragraph)
-                
-                # Create overlapping chunks if paragraph is too long
-                if len(paragraph.split()) > self.chunk_size:
+                # Create chunks (with or without splitting)
+                if len(str(paragraph).split()) > self.chunk_size:
                     sub_chunks = self._split_long_paragraph(
-                        paragraph, para_idx, source_file, legal_metadata, chunk_type, doc_metadata
+                        str(paragraph), idx, file_name, legal_metadata, 
+                        chunk_type, doc_metadata, page_number
                     )
                     chunks.extend(sub_chunks)
                 else:
-                    # Single chunk
-                    chunk_id = self._generate_chunk_id(source_file, para_idx, paragraph)
+                    chunk_id = self._generate_chunk_id(file_name, idx, str(paragraph))
                     
                     metadata = {
-                        'paragraph_index': para_idx,
+                        'paragraph_index': int(idx),
+                        'page_number': page_number,
                         'chunk_type': chunk_type,
-                        'word_count': len(paragraph.split()),
-                        'char_count': len(paragraph),
                         'legal_entities': legal_metadata,
-                        'document_metadata': doc_metadata,
                         'created_at': datetime.datetime.now().isoformat()
                     }
                     
                     chunk = Chunk(
                         chunk_id=chunk_id,
-                        content=paragraph,
-                        source_file=source_file,
+                        content=str(paragraph),
+                        source_file=file_name,
                         chunk_index=self._global_chunk_counter,
+                        page_number=page_number,
                         metadata=metadata
                     )
                     
@@ -249,12 +239,13 @@ class FAISSBuilder:
             return chunks
             
         except Exception as e:
-            logger.error(f"Error creating smart chunks: {str(e)}")
+            logger.error(f"Error processing document {file_name}: {str(e)}")
             return []
     
     def _split_long_paragraph(self, paragraph: str, para_idx: int, source_file: str, 
-                             legal_metadata: Dict, chunk_type: str, doc_metadata: Dict) -> List[Chunk]:
-        """Split long paragraphs into overlapping chunks based on token count"""
+                             legal_metadata: Dict, chunk_type: str, doc_metadata: Dict,
+                             page_number: Optional[int] = None) -> List[Chunk]:
+        """Split long paragraphs into overlapping chunks, preserving page number"""
         try:
             chunks = []
             
@@ -262,7 +253,6 @@ class FAISSBuilder:
             try:
                 sentences = sent_tokenize(paragraph)
             except:
-                # Fallback to simple split
                 sentences = paragraph.split('. ')
                 sentences = [s.strip() + '.' if not s.endswith('.') else s.strip() for s in sentences]
             
@@ -274,15 +264,15 @@ class FAISSBuilder:
                 sentence = sentence.strip()
                 sentence_tokens = len(sentence.split())
                 
-                # If adding this sentence exceeds chunk size and we have content
                 if current_token_count + sentence_tokens > self.chunk_size and current_chunk_sentences:
-                    # Create chunk from current sentences
+                    # Create chunk
                     chunk_content = ' '.join(current_chunk_sentences)
                     chunk_id = self._generate_chunk_id(source_file, para_idx, chunk_content, sub_chunk_idx)
                     
                     metadata = {
                         'paragraph_index': para_idx,
                         'sub_chunk_index': sub_chunk_idx,
+                        'page_number': page_number,
                         'chunk_type': chunk_type,
                         'word_count': current_token_count,
                         'char_count': len(chunk_content),
@@ -297,18 +287,18 @@ class FAISSBuilder:
                         content=chunk_content,
                         source_file=source_file,
                         chunk_index=self._global_chunk_counter,
+                        page_number=page_number,
                         metadata=metadata
                     )
                     
                     chunks.append(chunk)
                     self._global_chunk_counter += 1
                     
-                    # Create overlap based on TOKENS, not sentence count
+                    # Create overlap
                     if self.overlap > 0:
                         overlap_sentences = []
                         overlap_token_count = 0
                         
-                        # Take sentences from the end until we reach overlap tokens
                         for sent in reversed(current_chunk_sentences):
                             sent_tokens = len(sent.split())
                             if overlap_token_count + sent_tokens <= self.overlap:
@@ -325,7 +315,6 @@ class FAISSBuilder:
                     
                     sub_chunk_idx += 1
                 else:
-                    # Add sentence to current chunk
                     current_chunk_sentences.append(sentence)
                     current_token_count += sentence_tokens
             
@@ -337,6 +326,7 @@ class FAISSBuilder:
                 metadata = {
                     'paragraph_index': para_idx,
                     'sub_chunk_index': sub_chunk_idx,
+                    'page_number': page_number,
                     'chunk_type': chunk_type,
                     'word_count': current_token_count,
                     'char_count': len(chunk_content),
@@ -352,6 +342,7 @@ class FAISSBuilder:
                     content=chunk_content,
                     source_file=source_file,
                     chunk_index=self._global_chunk_counter,
+                    page_number=page_number,
                     metadata=metadata
                 )
                 
@@ -378,9 +369,8 @@ class FAISSBuilder:
             for entity_type, pattern in self.legal_patterns.items():
                 matches = re.findall(pattern, text, re.IGNORECASE | re.MULTILINE)
                 if matches:
-                    # Remove duplicates and clean
                     cleaned_matches = list(set([m.strip() for m in matches if m.strip()]))
-                    metadata[entity_type] = cleaned_matches[:10]  # Limit to 10 per type
+                    metadata[entity_type] = cleaned_matches[:10]
             
             return metadata
             
@@ -393,7 +383,6 @@ class FAISSBuilder:
         try:
             text_lower = text.lower()
             
-            # Check for specific patterns
             if any(term in text_lower for term in ['§', 'section', 'subsection', 'chapter']):
                 return 'statute'
             elif ' v. ' in text and any(term in text for term in ['S.W.', 'F.Supp.', 'F.2d', 'F.3d']):
@@ -416,11 +405,9 @@ class FAISSBuilder:
     def _generate_chunk_id(self, source_file: str, para_idx: int, content: str, sub_idx: int = 0) -> str:
         """Generate unique chunk ID"""
         try:
-            # Create unique identifier
             id_string = f"{source_file}_{para_idx}_{sub_idx}_{content[:50]}"
             chunk_id = hashlib.md5(id_string.encode()).hexdigest()[:16]
             return f"chunk_{chunk_id}"
-            
         except Exception as e:
             logger.error(f"Error generating chunk ID: {str(e)}")
             return f"chunk_error_{para_idx}_{sub_idx}"
@@ -433,20 +420,17 @@ class FAISSBuilder:
             if not self.chunks:
                 raise ValueError("No chunks available. Load data first.")
             
-            # Extract text content
             texts = [chunk.content for chunk in self.chunks]
             
-            # Generate embeddings in batches
             logger.info(f"Processing {len(texts)} chunks in batches of {batch_size}")
             embeddings = self.embedding_model.encode(
                 texts,
                 batch_size=batch_size,
                 show_progress_bar=True,
                 convert_to_numpy=True,
-                normalize_embeddings=True  # Normalize for cosine similarity
+                normalize_embeddings=True
             )
             
-            # Store embeddings only in numpy array (not in chunk objects)
             self.embeddings = embeddings.astype(np.float32)
             
             logger.info(f"Generated {embeddings.shape[0]} embeddings of dimension {embeddings.shape[1]}")
@@ -467,24 +451,19 @@ class FAISSBuilder:
             
             embeddings = self.embeddings
             
-            # Choose index type
             if index_type == "flat":
-                # Exact search with Inner Product (cosine similarity with normalized vectors)
                 index = faiss.IndexFlatIP(self.embedding_dim)
             elif index_type == "ivf":
-                # Approximate search with IVF
-                nlist = min(100, len(self.chunks) // 10)  # Number of clusters
+                nlist = min(100, len(self.chunks) // 10)
                 quantizer = faiss.IndexFlatIP(self.embedding_dim)
                 index = faiss.IndexIVFFlat(quantizer, self.embedding_dim, nlist)
                 index.train(embeddings)
             elif index_type == "hnsw":
-                # Hierarchical Navigable Small World
                 index = faiss.IndexHNSWFlat(self.embedding_dim, 32)
                 index.hnsw.efConstruction = 40
             else:
                 raise ValueError(f"Unsupported index type: {index_type}")
             
-            # Add vectors to index
             index.add(embeddings)
             
             self.faiss_index = index
@@ -497,7 +476,7 @@ class FAISSBuilder:
         return self
     
     def create_metadata_dataframe(self) -> 'FAISSBuilder':
-        """Create searchable metadata dataframe"""
+        """Create searchable metadata dataframe with page numbers"""
         try:
             logger.info("Creating metadata dataframe...")
             
@@ -507,9 +486,8 @@ class FAISSBuilder:
                     'chunk_id': chunk.chunk_id,
                     'source_file': chunk.source_file,
                     'chunk_index': chunk.chunk_index,
+                    'page_number': chunk.page_number,  # Added
                     'chunk_type': chunk.metadata.get('chunk_type', 'general'),
-                    'word_count': chunk.metadata.get('word_count', 0),
-                    'char_count': chunk.metadata.get('char_count', 0),
                     'has_statutes': len(chunk.metadata.get('legal_entities', {}).get('statutes', [])) > 0,
                     'has_cases': len(chunk.metadata.get('legal_entities', {}).get('case_citations', [])) > 0,
                     'has_monetary': len(chunk.metadata.get('legal_entities', {}).get('monetary_amounts', [])) > 0,
@@ -546,15 +524,15 @@ class FAISSBuilder:
             # Save chunks metadata
             chunks_data = {
                 'chunks': [chunk.to_dict() for chunk in self.chunks],
-                'metadata': {
-                    'total_chunks': len(self.chunks),
-                    'embedding_dimension': self.embedding_dim,
-                    'model_name': self.embedding_model_name,
-                    'chunk_size': self.chunk_size,
-                    'overlap': self.overlap,
-                    'created_at': datetime.datetime.now().isoformat(),
-                    'version': '1.0'
-                }
+                # 'metadata': {
+                    # 'total_chunks': len(self.chunks),
+                    # 'embedding_dimension': self.embedding_dim,
+                    # 'model_name': self.embedding_model_name,
+                    # 'chunk_size': self.chunk_size,
+                    # 'overlap': self.overlap,
+                    
+                # }
+                'created_at': datetime.datetime.now().isoformat(),
             }
             
             chunks_path = os.path.join(self.output_dir, "metadata", "chunks.json")
@@ -600,7 +578,6 @@ class FAISSBuilder:
             
             start_time = datetime.datetime.now()
             
-            # Build pipeline
             (self
              .load_preprocessed_data()
              .generate_embeddings(batch_size=batch_size)
@@ -611,7 +588,6 @@ class FAISSBuilder:
             end_time = datetime.datetime.now()
             duration = (end_time - start_time).total_seconds()
             
-            # Summary
             logger.info("="*60)
             logger.info("Vector Database Build Complete!")
             logger.info("="*60)
@@ -621,7 +597,6 @@ class FAISSBuilder:
             logger.info(f"Build time: {duration:.2f} seconds ({duration/60:.2f} minutes)")
             logger.info(f"Output directory: {self.output_dir}")
             
-            # Chunk type distribution
             if not self.chunk_metadata.empty:
                 type_counts = self.chunk_metadata['chunk_type'].value_counts()
                 logger.info("\nChunk Type Distribution:")
@@ -635,7 +610,6 @@ class FAISSBuilder:
         return self
 
 if __name__ == "__main__":
-
     try:
         logger.info("="*60)
         logger.info("FAISS Vector Database Builder")
