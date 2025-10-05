@@ -4,7 +4,7 @@ Main file for testing FAISS-based retrieval system
 
 import json
 from src.retrieval.ranker import create_ranker
-
+from src.model_script.llm_classifier import llm_predict_from_object
 
 def main():
     """Simple test of retrieval system with workplace violation scenario"""
@@ -43,11 +43,12 @@ def main():
         "query": query,
         "top_k_results": results
     }
-    
     with open("results/retrieval_results.json", "w") as f:
         json.dump(output_data, f, indent=2)
-    
     print("Results saved to: results/retrieval_results.json")
+
+    result = llm_predict_from_object(output_data, "results")
+    print("Results from LLM saved to: results/retrieval_results_llm.json")
 
 
 if __name__ == "__main__":
