@@ -2,3 +2,4 @@
 # src/__init__.py
 # src/utils/__init__.py
 # src/data_pipeline/__init__.py
+# src/model_script/__init__.py
