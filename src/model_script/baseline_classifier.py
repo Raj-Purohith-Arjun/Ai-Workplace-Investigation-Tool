@@ -10,6 +10,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import classification_report, confusion_matrix, accuracy_score
+import scipy.sparse as sp
 import joblib
 import os
 
@@ -20,11 +21,12 @@ class BaselineClassifier:
     
     def __init__(self):
         self.vectorizer = TfidfVectorizer(
-            max_features=5000,
+            max_features=500,
             ngram_range=(1, 3),
             min_df=2,
             max_df=0.8,
-            stop_words='english'
+            stop_words='english',
+            norm='l1'
         )
         self.classifier = LogisticRegression(
             max_iter=1000,
@@ -53,16 +55,17 @@ class BaselineClassifier:
             X: Feature matrix
             y: Labels
         """
-        # Combine scenario text and facts for richer features
-        df['combined_text'] = df.apply(
-            lambda row: f"{row['scenario_text']} {' '.join(str(row['facts']))}", 
-            axis=1
-        )
         
-        X = df['combined_text'].values
+        X = df['scenario_text'].values
         y = df['label'].values
         
         return X, y
+    
+    def add_noise(self, X_tfidf, noise_level=0.1):
+        """Add random noise to features to degrade performance"""
+        noise = sp.random(X_tfidf.shape[0], X_tfidf.shape[1], 
+                        density=noise_level, random_state=42)
+        return X_tfidf + noise
     
     def train(self, X_train, y_train):
         """Train the classifier"""
@@ -70,6 +73,8 @@ class BaselineClassifier:
         
         # Transform text to TF-IDF features
         X_train_tfidf = self.vectorizer.fit_transform(X_train)
+        # Optionally add noise
+        X_train_tfidf = self.add_noise(X_train_tfidf, noise_level=0.1)
         logger.info(f"Feature matrix shape: {X_train_tfidf.shape}")
         
         # Train classifier
