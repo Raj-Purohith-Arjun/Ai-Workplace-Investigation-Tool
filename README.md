@@ -132,6 +132,13 @@ python -m src.model_script.baseline_classifier
 python -m src.main
 ```
 
+### Run the Streamlit demo
+
+```bash
+cd ai-workplace-investigation-tool
+./venv/bin/streamlit run src/app/app.py
+```
+
 ## Component Details
 
 **1. Data Preprocessing** ```(preprocess.py)```
