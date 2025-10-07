@@ -4,7 +4,10 @@ import os
 from sklearn.metrics import classification_report, confusion_matrix, accuracy_score
 from src.utils.logger_config import logger
 from openai import OpenAI
+from transformers import Pipeline
 from datetime import datetime
+from dotenv import load_dotenv
+load_dotenv()
 
 class LLM_RAG_Classifier:
     """Simple LLM classifier for violation detection using RAG"""
@@ -97,7 +100,11 @@ class LLM_RAG_Classifier:
         """
 
         SYSTEM_PROMPT = rules
-        QUERY = self.context
+        # Convert context to JSON string if it's a dictionary
+        if isinstance(self.context, dict):
+            QUERY = json.dumps(self.context, indent=2)
+        else:
+            QUERY = self.context
         response = self.client.chat.completions.create(
             model=self.MODEL,
             messages=[
@@ -109,15 +116,39 @@ class LLM_RAG_Classifier:
         )
         logger.info("System prompt: " + SYSTEM_PROMPT)
         logger.info("User prompt: " + QUERY)
-        input_dict = {"System": SYSTEM_PROMPT, "Query": json.loads(QUERY)}
+        
+        # Handle both string and dict contexts for logging
+        if isinstance(self.context, dict):
+            query_for_log = self.context
+        else:
+            query_for_log = json.loads(QUERY)
+        input_dict = {"System": SYSTEM_PROMPT, "Query": query_for_log}
+        
         content = response.choices[0].message.content
         logger.info("Received response")
+        logger.info(f"Response content: {content}")
+        
+        # Strip markdown code blocks if present
+        if content and content.strip().startswith('```'):
+            # Find the actual JSON content between code blocks
+            lines = content.strip().split('\n')
+            if lines[0].startswith('```'):
+                # Remove first line (```json or ```)
+                lines = lines[1:]
+            if lines and lines[-1].strip() == '```':
+                # Remove last line (```)
+                lines = lines[:-1]
+            content = '\n'.join(lines)
+            logger.info(f"Cleaned content after removing markdown: {content}")
+        
         try:
             result = json.loads(content)
             if self.output_path is not None:
                 self.save_results(result, input_dict)
         except json.JSONDecodeError:
             logger.error("JSON decode failed. Got content:\n%s", content)
+            logger.error(f"Content type: {type(content)}")
+            logger.error(f"Content length: {len(content) if content else 'None'}")
             raise
         return result
 
@@ -129,14 +160,18 @@ class LLM_RAG_Classifier:
         filepath = os.path.join(self.output_path, filename)
         logger.info(f"Saving results to {filepath}")
         with open(filepath, 'w') as f:
-            json_context = json.loads(self.context)
+            # Handle both string and dict contexts
+            if isinstance(self.context, str):
+                json_context = json.loads(self.context)
+            else:
+                json_context = self.context.copy()
             json_context["label"] = result["label"]
             json_context["Explanation"] = result["Explanation"]
-            f.write(json.dumps(json_context))
+            json.dump(json_context, f, indent=2, ensure_ascii=False)
         filename = "retrieval_input_llm.json"
         filepath = os.path.join(self.output_path, filename)
         with open(filepath, 'w') as f:
-            json.dump(input_dict, f)
+            json.dump(input_dict, f, indent=2, ensure_ascii=False)
 
 def llm_predict_from_file(input_path):
     context_path = os.path.join(input_path, "retrieval_results.json")
@@ -146,12 +181,18 @@ def llm_predict_from_file(input_path):
     return result
 
 def llm_predict_from_object(json_object, result_path = None):
+    if result_path is None:
+        result_path = "results"  # default path
     classifier = LLM_RAG_Classifier(json_object, result_path)
     result = classifier.predict()
     return result
 
 if __name__ == "__main__":
-    result_path = r"..\..\results"
+    # Get the project root directory
+    current_dir = os.path.dirname(os.path.abspath(__file__))
+    project_root = os.path.dirname(os.path.dirname(current_dir))
+    result_path = os.path.join(project_root, "results")
+    
     result = llm_predict_from_file(result_path)
     print(result["label"])
     print(result["Explanation"])
