@@ -1,47 +1,103 @@
 {
-  "query": "An employee brings a small pocket knife into the workplace.",
+  "query": "An employee is organizing a local community charity fundraiser. He needs to print 200 flyers for the event. He submitted a formal request to his manager to use the office printer and a box of paper. The manager reviewed the request and provided express written authorization for this specific charitable endeavor.",
   "top_k_results": [
     {
-      "chunk_id": "chunk_e93e972d5477d05e",
-      "content": "This is an answer that each and every employer \nmust reach for their individual company after careful reflection and consideration. If an employer does allow its employees to carry weapons and handguns, that employer is opening itself up \nto all sorts of legal liability which didn’t exist before carrying a concealed handgun was permissible (e.g., an \nemployer could be held liable if one of their employees shoots and injures or kills someone within the scope 373",
+      "chunk_id": "chunk_9f5d6950240af677",
+      "content": "58\nstaff and send an annual e-mail, “read receipt \nrequested”, to all affected employees listing and \nidentifying the posters, complete with links to the \nposters on the web site,  reminding the employees \nthat the posters are there for their benefit and that \nthey should keep the e-mail archived so that they \ncan easily find the links to the posters if needed; \nalso include the posters as PDF attachments in the \ne-mail, and send printouts via regular mail. It would \nbe advisable to send annual reminders to employees \nof how to find poster links on the company’s intranet \nor website for staff. Work Schedules\n• Work schedules are up to an employer to set and \nenforce, i.e., scheduling of employees is entirely \nwithin the employer’s control, and it is up to the \nemployees to comply with the schedule that is \ngiven to them.",
       "source_file": "texas-guidebook-for-employers-2024",
-      "chunk_index": 3150,
-      "page_number": 386,
-      "similarity_score": 0.42317914962768555
+      "chunk_index": 695,
+      "page_number": 63,
+      "similarity_score": 0.45909345149993896
     },
     {
-      "chunk_id": "chunk_6d1efe32260cc265",
-      "content": "4.6 Weapons  \n \nNO weapons are to be brought into the workplace for any reason. Requests for specific \nexceptions for the security and safety of the workplace should be directed to the Chief \nExecutive Officer. Atlas will not tolerate any level of violence in the workplace or in a work - \nrelated setting.",
+      "chunk_id": "chunk_90966e71b4cae099",
+      "content": "• Discuss the policy in as much detail as is needed \nto get the ideas across. • Distribute copies of receipt acknowledgement \nforms to everyone there and ask everyone to \nsign them and leave them with a designated \nsupervisor at the end of the meeting. • Collect the receipt acknowledgement forms.",
+      "source_file": "texas-guidebook-for-employers-2024",
+      "chunk_index": 901,
+      "page_number": 87,
+      "similarity_score": 0.4283638894557953
+    },
+    {
+      "chunk_id": "chunk_b438a741cc4e8bcf",
+      "content": "• Posters should be displayed in such a way that \neach employee can readily see them (generally, the \nrequirements have language such as “conspicuously \nplaced” and “readily accessible” to employees). That would mean that employees who do not \nnormally get to certain offices would not be served \nby posters displayed at those offices. The offices, \nor sub-offices, where those employees normally \ncongregate would need to have the posters \ndisplayed for the benefit of the employees who are \nserved by each such location.",
+      "source_file": "texas-guidebook-for-employers-2024",
+      "chunk_index": 691,
+      "page_number": 62,
+      "similarity_score": 0.41789931058883667
+    },
+    {
+      "chunk_id": "chunk_2f5bda561fba13d2",
+      "content": "J. Solicitation  and Distribution of  Materials  \n \nEmployees should be careful before soliciting contributions or other support from coworkers, \nsuppliers or service providers to be certain that they are not improperly or unfairly pressuring \nsuch individuals. K. Corporate  Opportunities  \n \nEmployees  owe a duty to Atlas  to advance  its legitimate  business  interests  when  the opportunity \nto do so arises.",
       "source_file": "Atlas-Renewable-Energy-Code-of-Conduct",
-      "chunk_index": 260,
-      "page_number": 16,
-      "similarity_score": 0.409915953874588
+      "chunk_index": 242,
+      "page_number": 12,
+      "similarity_score": 0.41015806794166565
     },
     {
-      "chunk_id": "chunk_dac73d82dc1e779d",
-      "content": "• Another employee was found to have posted \npictures on his social media page of himself and \nsome non-employee buddies having a drunken \ngood time in the employer’s office, after hours, \nwhen the store was supposed to be completely \nclosed. • The general principle here would be a restatement \nof the old wisdom that “your business ends where \nmy nose begins”, i.e., while it is true that a person’s \noff-duty activities are a person’s own affair, that \nworks only as long as the person does not interfere \nwith the rights of others. In an employment context, \nemployees are free to do what they will in their \nown free time, as long as what they do does not \nadversely affect coworkers, the employer, or the \nemployer’s clients or customers.",
+      "chunk_id": "chunk_8296fb83a514ce17",
+      "content": "__________________________________\nSignature of Employee   \n_________________\nDate\n__________________________________\nEmployee’s Name - Printed\n__________________________________  \nCompany Representative\n__________________\nDateACKNOWLEDGMENT OF RECEIPT OF EMPLOYEE HANDBOOK",
       "source_file": "texas-guidebook-for-employers-2024",
-      "chunk_index": 909,
-      "page_number": 88,
-      "similarity_score": 0.3825816810131073
+      "chunk_index": 2763,
+      "page_number": 318,
+      "similarity_score": 0.40441498160362244
     },
     {
-      "chunk_id": "chunk_08e398075ba32468",
-      "content": "In general, \nemployees should assume that what they do while \non duty or on the company premises is not private. All employees and all of the areas listed above are \nsubject to search at any time; if an employee uses \na locker or other storage area at work, including a \nlocking desk drawer or locking cabinet, the Company \nwill either furnish the lock and keep a copy of the \nkey or combination, or else allow the employee to \nfurnish a personal lock, but the employee must give \nthe company a copy of the key or combination. The \nareas in question may be searched at any time, with \nor without the employee being present.",
+      "chunk_id": "chunk_84f39e212c2893f2",
+      "content": "Printing, downloading, using, or reproducing this \nform in any manner constitutes your agreement that \nyou understand this disclaimer and that you will not \nuse the form for your company or individual situation \nwithout first having it approved and, if necessary, \nmodified by an employment law attorney of your \nchoice. Other Ways to Obtain Usable Reference or \nBackground Information\nIf you are an employer that is considering hiring an \napplicant, sometimes you have to be like an investigator \nand try other techniques. In addition to using the \nform shown above, you can ask the applicant to give \nyou the contact information for his or her immediate \nsupervisor and try to talk with that person.",
       "source_file": "texas-guidebook-for-employers-2024",
-      "chunk_index": 2903,
-      "page_number": 346,
-      "similarity_score": 0.37366628646850586
+      "chunk_index": 655,
+      "page_number": 52,
+      "similarity_score": 0.3926909565925598
     },
     {
-      "chunk_id": "chunk_fb02fe777ea30391",
-      "content": "80\nhelp prevent needless workplace tragedies from \naccidents, but also help minimize the number of \ninjury-related employee absences, keep workers’ \ncompensation and other insurance costs to a \nminimum, and promote higher productivity from \nemployees who can feel secure that the company is \nlooking out for their safety and can thus concentrate \non doing their jobs well. • The key to understanding OSHA regulations is \nto remember that almost all of them are based \non common sense, best practices, and what \nexperienced and prudent employees would do in \ntheir jobs anyway. For example, the regulations \nrequire such things as wearing seat belts when \ndriving vehicles or operating machines with seats, \nensuring that safe scaffolding and fall protection \nare in place for employees working at heights, \nwearing goggles or other face protection during \nwelding or while working with abrasive materials, \nusing cave-in protection when working in trenches, \nusing guards on any tools with moving blades, using \nguards and other protective barriers on machines \nwith large moving parts, providing kill switches on \nmachinery for immediate shut-off if anything goes \nwrong, providing adequate ventilation for workers in \nenclosed areas where fumes are present, protecting \nhealth-care workers from accidental pricks from \nneedles and other sharp medical instruments, \navoiding sparks near flammable materials, and so \non.",
+      "chunk_id": "chunk_ea5cdc282925707a",
+      "content": "By the same token, if the clients do not \nhave the notices posted, the staffing firm would \nbe co-liable with them for non-compliance with \nthe laws. Bottom line: the staffing firm needs \nto determine whether the appropriate notices \nare posted in the clients’ locations, and if they  \nare not posted, cooperate with its clients to get the  \nposters displayed. • In a virtual office situation, where the company does \nnot maintain a physical location where employees \nnormally congregate, assemble, or show up for \nwork-related purposes, post copies of the posters \non the company’s web site section restricted to",
       "source_file": "texas-guidebook-for-employers-2024",
-      "chunk_index": 884,
-      "page_number": 85,
-      "similarity_score": 0.37296485900878906
+      "chunk_index": 694,
+      "page_number": 62,
+      "similarity_score": 0.39073795080184937
+    },
+    {
+      "chunk_id": "chunk_85260f3daecf1842",
+      "content": "6. Give every employee a copy of the policy hand -\nbook and have each employee sign and date a \nform acknowledging receipt. The acknowledg -\nment of receipt form should have each employee THE A TO Z OF PERSONNEL POLICIES",
+      "source_file": "texas-guidebook-for-employers-2024",
+      "chunk_index": 2746,
+      "page_number": 315,
+      "similarity_score": 0.39060187339782715
+    },
+    {
+      "chunk_id": "chunk_97afecab5efa55e0",
+      "content": "• Ownership and custody of personnel records \ngenerally pass from a predecessor to the successor \nin a situation involving the sale of a business. Required Posters\n• Comprehensive information and links to required \nposters (all free of charge) are found at https://twc. texas.gov/businesses/posters-workplace.",
+      "source_file": "texas-guidebook-for-employers-2024",
+      "chunk_index": 690,
+      "page_number": 62,
+      "similarity_score": 0.37684202194213867
+    },
+    {
+      "chunk_id": "chunk_a9692bcb463acd6d",
+      "content": "321\noffice bulletin board with your signature. It is a violation of Company policy for any employee, \nincluding system administrators and supervisors, to \naccess electronic mail and computer systems files to \nsatisfy curiosity about the affairs of others, unless such \naccess is directly related to that employee’s job duties. Employees found to have engaged in such activities \nwill be subject to disciplinary action.",
+      "source_file": "texas-guidebook-for-employers-2024",
+      "chunk_index": 2824,
+      "page_number": 332,
+      "similarity_score": 0.3714636266231537
+    },
+    {
+      "chunk_id": "chunk_3110f0ca047f4999",
+      "content": "(d) Delivery of newspapers and wreathmaking \nThe provisions of sections 206, 207 and 212 of this title shall not apply with respect \nto any employee engaged in the delivery of newspapers to the consumer or to any \nhomeworker engaged in the making of wreaths composed principally of natural holly, \npine, cedar, or other evergreens (including the harvesting of the evergreens or other \nforest prod ucts used in making such wreaths). (e) Maximum hour requirements and minimum wage employees \nThe provisions of section 207 of this title shall not apply with respect to employees \nfor whom the Secretary of Labor is authorized to establish minimum wage rates as \nprovided in section 206(a)(3) of this title, except with respect to employees for \nwhom such rates are in effect; and with respect to such employees the Secretary \nmay make rules and regulations providing reasonable limitations and allowing \nreasonable variations, tolerances, and exemptions to and from any or all of the \nprovisions of section 207 of this title if he shall find, after a public hearing on the \nmatter, and taking into account the factors set forth in section 206(a)(3) of this title, \nthat economic conditions warrant such action. (f) Employment in foreign countries and certain United States territories \nThe provisions of sections 206, 207, 211, and 212 of this title shall not apply with \nrespect to any employee whose services during the workweek are performed in a \n38",
+      "source_file": "FairLaborStandAct",
+      "chunk_index": 110,
+      "page_number": 42,
+      "similarity_score": 0.36661529541015625
+    },
+    {
+      "chunk_id": "chunk_e9588a4db15ab662",
+      "content": "Does he advertise his services in \nnewspapers, the Yellow Pages, or specialized journals? If a person holds herself out to the public as self-\nemployed and available for work for any customer with \nwhom she can negotiate an acceptable price, she is \nlikely to be held an independent contractor. The more \nthe worker advertises, the more it is apparent that \nshe is in business for herself, since an independent \nbusiness stands or falls based upon its business \ndevelopment efforts.",
+      "source_file": "texas-guidebook-for-employers-2024",
+      "chunk_index": 525,
+      "page_number": 37,
+      "similarity_score": 0.3624081611633301
     }
   ],
-  "label": "Broken",
-  "Explanation": "The context from the 'Atlas-Renewable-Energy-Code-of-Conduct' clearly states that 'NO weapons are to be brought into the workplace for any reason.' A pocket knife is considered a weapon, and therefore, bringing it into the workplace would be a violation of this policy."
+  "label": "Not Broken",
+  "Explanation": "The scenario describes an employee organizing a charity fundraiser and seeking permission to use office resources for printing flyers. The manager reviewed the request and provided express written authorization for this specific charitable endeavor. There is no indication in the provided context that this action violates any company policy. The context does not mention any restrictions or prohibitions related to using office resources for charitable activities, especially when authorized by a manager."
 }
