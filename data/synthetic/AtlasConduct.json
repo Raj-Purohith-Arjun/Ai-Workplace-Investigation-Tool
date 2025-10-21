@@ -1,0 +1,1127 @@
+[
+  {
+    "id": "TX_ATLAS_001",
+    "scenario_text": "During a team meeting, a new hire asked their supervisor where they could find a copy of the Code of Conduct. The supervisor responded, 'Don't worry about that document, it's not something we actively use. Just follow my lead and you'll be fine.' The new hire is now unsure if they are expected to follow the written policy or their supervisor's verbal direction.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Statements from employees present at the meeting", "Interview with the supervisor", "Review of new hire onboarding documentation"],
+    "citations": [
+      {
+        "text": "Atlas and all of its Employees are expected to abide by the Code strictly and at all times. All Employees must familiarize themselves with it.",
+        "page_number": 4,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_002",
+    "scenario_text": "An employee, Sarah, observed what she believed to be a violation of the Code by a coworker. Unsure of the best course of action, she consulted the Code of Conduct and then scheduled a private meeting with her supervisor to report her concerns. The supervisor thanked her for bringing the matter to their attention and assured her they would look into it promptly.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["Sarah's written statement or meeting summary", "Supervisor's documentation of the report", "Any follow-up actions taken by the supervisor"],
+    "citations": [
+      {
+        "text": "If an Employee is aware of a possible violation of the Code... he or she should contact any of the following individuals: Their Supervisor; General Counsel; Head of Human Resources; or CEO.",
+        "page_number": 4,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_003",
+    "scenario_text": "A manager is overseeing a project that heavily relies on a third-party consultant. An employee reports that the consultant is engaging in practices that would violate the Atlas Code of Conduct. The manager is unsure whether Atlas's Code applies to the consultant, as the consultant is not a direct employee and their contract doesn't explicitly mention adherence to the Atlas Code.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["The consultant's contract", "Specific details of the alleged misconduct", "Review of Atlas's policies regarding third-party vendors"],
+    "citations": [
+      {
+        "text": "As far as the nature of each relationship permits, all principles and rules set out in the Code shall apply to the relationships Atlas has with subcontractors, agents, consultants, interns and trainees.",
+        "page_number": 4,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_004",
+    "scenario_text": "An employee witnessed their own supervisor engaging in what they believe is improper financial reporting. The employee is concerned that reporting this to their supervisor directly would lead to retaliation or that the issue would be ignored. They decided to bypass their supervisor and reported the concern directly to the Head of Human Resources, citing the company's separate Whistleblower Policy.",
+    "alleged_issue": "Retaliation",
+    "label": "not_broken",
+    "evidence_needed": ["Documentation of the report made to Human Resources", "The specific financial reports in question", "Any evidence supporting the claim of improper reporting"],
+    "citations": [
+      {
+        "text": "It is intended to be used where an employee has serious and justifiable doubts about the willingness and ability of his or her supervisor to act appropriately on such information.",
+        "page_number": 4,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_005",
+    "scenario_text": "An employee approaches their manager with a question about a complex ethical situation not explicitly covered in the Code of Conduct. The manager tells the employee, 'The Code doesn't cover everything, so just make your best guess.' The manager does not suggest escalating the question to the Legal group or Human Resources, leaving the employee to navigate the ambiguous situation alone.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Statement from the employee", "Interview with the manager", "Documentation of the ethical question raised"],
+    "citations": [
+      {
+        "text": "As is repeated throughout the Code, when in doubt about any issue, Employees should contact their supervisor, the Legal group or the Head of Human Resources.",
+        "page_number": 4,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_006",
+    "scenario_text": "An employee, David, reported a potential Code violation to his supervisor. The next day, he noticed his colleague, who was the subject of the report, glaring at him during meetings. Later that week, David was excluded from team emails and social lunches, which had never happened before. David feels he is being intimidated for making a good faith report.",
+    "alleged_issue": "Retaliation",
+    "label": "broken",
+    "evidence_needed": ["Documentation of David's initial report", "Emails showing David's exclusion", "Witness statements from other team members", "Interview with the supervisor"],
+    "citations": [
+      {
+        "text": "Atlas will not tolerate any harassment or intimidation of anyone who makes a report in good faith.",
+        "page_number": 5,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_007",
+    "scenario_text": "After reporting a concern about a coworker to HR, an employee decided to help the investigation by trying to access the coworker's computer after hours to find more evidence. They also began asking other team members pointed questions about the coworker's activities. When HR learned of this, they advised the employee to stop immediately.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The employee's initial report", "Statements from other team members who were questioned", "Any digital logs of computer access"],
+    "citations": [
+      {
+        "text": "It is important that reporting persons not conduct their own investigations. Investigations of alleged violations may involve complex legal issues, and Employees acting on their own may compromise the integrity of the investigation.",
+        "page_number": 5,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_008",
+    "scenario_text": "HR receives an anonymous tip through the company portal stating that a manager is violating the Code of Conduct. The report is very vague, providing no names, dates, or specific examples of the alleged violation. HR attempts to begin an investigation but finds it difficult to proceed or substantiate the claims due to the lack of information and inability to ask follow-up questions.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["The anonymous report submission", "Documentation of preliminary investigation attempts", "Review of the manager's general team records"],
+    "citations": [
+      {
+        "text": "All reports will be investigated; however, if a reporting person chooses to remain anonymous, the scope and outcome of the investigation may be impacted.",
+        "page_number": 5,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_009",
+    "scenario_text": "A manager is preparing to enter into a new vendor contract and is unsure about the ethical implications of a specific clause requested by the vendor. Remembering the policy, the manager drafts an email to the General Counsel, attaching the relevant documents and asking for guidance on whether the clause complies with the Code before proceeding.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The manager's email to the General Counsel", "The proposed vendor contract", "Any written response or guidance from the General Counsel"],
+    "citations": [
+      {
+        "text": "If an Employee has questions about the Code or the issues covered by the Code or if he or she needs guidance regarding a business practice, he or she should contact any of the following: Their Supervisor; General Counsel; or Head of Human Resources.",
+        "page_number": 5,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_010",
+    "scenario_text": "An internal audit confirms that an employee violated the Code of Conduct. The employee's manager wants to proceed directly to termination. However, following policy, the manager first schedules a meeting with the Human Resources Department to review the case details and ensure the disciplinary action is consistent with how similar violations have been handled across the company.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The final internal audit report", "Meeting records between the manager and HR", "Documentation of the final disciplinary action taken"],
+    "citations": [
+      {
+        "text": "The Human Resources Department shall be involved in decisions regarding follow-up or disciplinary actions to drive consistent administration of disciplinary actions across the organization, while taking into consideration the unique characteristics of a particular situation.",
+        "page_number": 5,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_011",
+    "scenario_text": "A department manager instructed an employee to record the expense for a new equipment purchase under a different budget code, specifically for 'Consulting Fees.' The manager explained this was to avoid showing a capital expenditure overrun for the quarter. The employee is concerned this action would result in inaccurate financial records.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The employee's written statement", "Copies of the purchase order and the expense report", "Email or other communication containing the manager's instruction"],
+    "citations": [
+      {
+        "text": "Misrepresentation, false statements, forgery, backdating or other deliberate acts resulting in inaccurate records or financials are not permitted and will not be tolerated.",
+        "page_number": 6,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_012",
+    "scenario_text": "An employee, Sarah, runs a small weekend photography business. She has been using her company-issued laptop and the company's licensed professional editing software to process photos for her personal clients. She did not ask for permission, assuming that since she sometimes uses the laptop after hours for work, this type of use was acceptable.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Audit of software usage on the laptop", "Review of files stored on the laptop", "Statement from Sarah", "Evidence of her photography business"],
+    "citations": [
+      {
+        "text": "The use of Atlas’ assets for personal gain or illegal purposes is prohibited.",
+        "page_number": 6,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_013",
+    "scenario_text": "An employee is organizing a local community charity fundraiser. He needs to print 200 flyers for the event. He submitted a formal request to his manager to use the office printer and a box of paper. The manager reviewed the request and provided express written authorization for this specific charitable endeavor.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The employee's written request", "The manager's written authorization", "A copy of the event flyer"],
+    "citations": [
+      {
+        "text": "Any use of these assets other than for Atlas’ business (e.g. personal use, community or charitable endeavours) should be avoided and requires express authorisation by local management.",
+        "page_number": 6,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_014",
+    "scenario_text": "An employee gives her friend, who is job searching, a blank sheet of official company letterhead. The employee's friend intends to use it for her cover letter, believing it will make her application stand out to other potential employers. A coworker overheard the conversation and is concerned about the misuse of company materials.",
+    "alleged_issue": "Data Privacy",
+    "label": "broken",
+    "evidence_needed": ["Statement from the reporting coworker", "Interview with the employee who provided the letterhead", "Confirmation from the friend if possible"],
+    "citations": [
+      {
+        "text": "Headed paper and forms, bearing the logo of Atlas Renewable Energy are to be used solely for business purposes and may not be handed out blank to clients or third parties.",
+        "page_number": 6,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_015",
+    "scenario_text": "An IT administrator, during a routine server maintenance, notices that an employee's network drive contains a large number of personal files, including family photos and non-work-related videos, taking up significant server space. The administrator is unsure whether he should simply delete the files or if this constitutes a violation that needs to be reported, as the employee is not using the files for personal gain.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["Log of the files on the employee's network drive", "Review of the company's specific policy on incidental personal use of computer resources", "Interview with the employee"],
+    "citations": [
+      {
+        "text": "All data created, received, or sent with the company’s systems is the property of Atlas. ... Users should expect files that are not relevant to Atlas’ business to be deleted without chance of restoration.",
+        "page_number": 6,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_016",
+    "scenario_text": "An employee, who is friends with their manager, asks the manager for their password to approve a time-sensitive expense report while the manager is in a long meeting. The manager provides the password. Another team member overhears the exchange and is concerned that this practice violates the company's security policies.",
+    "alleged_issue": "Data Privacy",
+    "label": "broken",
+    "evidence_needed": ["Statement from the reporting employee", "Interviews with the manager and the employee who used the password", "System logs for the expense report approval"],
+    "citations": [
+      {
+        "text": "Users are solely responsible for the protection of their passwords. Passwords are not to be shared by two or more people.",
+        "page_number": 7,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_017",
+    "scenario_text": "An employee is frustrated with the company's standard video editing software. They download and install a different, personally-owned software program onto their company laptop to complete a work project, believing it will produce a better result. The installation was not approved by IT.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["IT audit log of the employee's laptop", "The employee's statement", "A copy of the project file created with the unauthorized software"],
+    "citations": [
+      {
+        "text": "Employees may not install any personal software on the company’s computers.",
+        "page_number": 7,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_018",
+    "scenario_text": "A manager observes that an employee spends their lunch break at their desk, using their work computer to stream videos and browse social media. The employee's work is consistently high-quality and completed on schedule. The manager is unsure if this personal use, although it does not seem to affect productivity, is considered acceptable.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["Browser history logs for the employee's computer", "The employee's performance reviews and project completion records", "Clarification on company standards for 'reasonable limits'"],
+    "citations": [
+      {
+        "text": "However, within reasonable limits, computer and communication resources may be used for personal reasons so long as: It does not affect the user’s productivity or interfere with work duties;",
+        "page_number": 7,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_019",
+    "scenario_text": "During a routine audit of network traffic, the IT department discovers that an employee's computer has been accessing websites that contain offensive jokes and cartoons. While not illegal, the content is inappropriate for a professional environment. The employee claims they were not aware this was a violation as they only visited the sites during their lunch break.",
+    "alleged_issue": "Harassment",
+    "label": "broken",
+    "evidence_needed": ["IT network traffic logs", "Screenshots or copies of the accessed material", "Interview with the employee"],
+    "citations": [
+      {
+        "text": "It is expressly prohibited to access or store illegal, offensive or inappropriate materials of any kind on an Atlas computer.",
+        "page_number": 7,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_020",
+    "scenario_text": "An employee receives an email with an attachment that their email security filter flags as potentially malicious. Instead of deleting it or ignoring it, the employee does not open the attachment and immediately forwards the email to the IT helpdesk, as per training, to let them analyze the potential threat.",
+    "alleged_issue": "Safety",
+    "label": "not_broken",
+    "evidence_needed": ["A copy of the employee's forwarded email to IT", "The IT helpdesk ticket number and resolution report", "Confirmation that the employee followed the correct procedure"],
+    "citations": [
+      {
+        "text": "If an Employee believes that they have received a virus, they should immediately notify the IT representatives in Atlas to remove the virus...",
+        "page_number": 7,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_021",
+    "scenario_text": "Two employees are discussing sensitive financial details about a potential upcoming merger while riding a public train during their commute home. They mention specific company names and figures. A passenger sitting nearby recognizes the Atlas company name and reports the conversation to a contact within the company, concerned that proprietary information was being discussed openly.",
+    "alleged_issue": "Data Privacy",
+    "label": "broken",
+    "evidence_needed": ["Statement from the person who reported the incident", "Interviews with the two employees", "Confirmation of the confidential nature of the merger talks"],
+    "citations": [
+      {
+        "text": "Trade secrets and confidential or proprietary information should never be discussed in public places, disclosed to Employees (or others) who do not have a need to know, or used in an unlawful or unauthorized manner.",
+        "page_number": 8,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_022",
+    "scenario_text": "During an internal investigation, an employee's work email account is reviewed by IT and HR. The employee complains that their privacy was violated because the review included several personal emails unrelated to work. The company points to the policy stating that employees should have no expectation of privacy when using company resources.",
+    "alleged_issue": "Data Privacy",
+    "label": "not_broken",
+    "evidence_needed": ["Documentation of the investigation's scope", "The employee's formal complaint", "A copy of the IT policy acknowledgement signed by the employee"],
+    "citations": [
+      {
+        "text": "If an Employee wishes to keep personal information private, it should not be created, transmitted or stored on the company’s systems.",
+        "page_number": 8,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_023",
+    "scenario_text": "A manager is trying to explain a scheduling decision to an employee named Tom. To justify the decision, the manager says, 'I had to give the shift to Jane because, as you know, she has a lot of personal appointments on her calendar.' This disclosed information about Jane's personal schedule to Tom, who had no business need to know it.",
+    "alleged_issue": "Data Privacy",
+    "label": "broken",
+    "evidence_needed": ["Statement from Tom", "Interview with the manager", "Confirmation from Jane that she considered her appointment schedule confidential"],
+    "citations": [
+      {
+        "text": "Confidential and Proprietary Information may include: Employee information and records.",
+        "page_number": 8,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_024",
+    "scenario_text": "A data analyst develops a unique script to automate a reporting process, significantly improving efficiency. The script was created during work hours on a company computer. The analyst leaves the company and later uses a recreated version of that same script for a project with a new employer. Atlas is questioning whether the logic and structure of that script is proprietary information owned by the company.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["A copy of the original script", "The analyst's employment and exit agreements", "A technical comparison of the original and new scripts", "Documentation of when and how the script was developed"],
+    "citations": [
+      {
+        "text": "Atlas is and remains the owner of all information created by its Employees during their employment by Atlas that relates to the business, goods, or services of the company, irrespective of where such information is stored or maintained...",
+        "page_number": 8,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_025",
+    "scenario_text": "An employee in the engineering department shares a detailed technical blueprint of a new component with a colleague in the sales department. The sales employee was curious about new products, but they are not involved in the component's development or sales strategy and had no 'need to know' the specific, proprietary technical details.",
+    "alleged_issue": "Data Privacy",
+    "label": "broken",
+    "evidence_needed": ["Email or chat logs showing the blueprint being shared", "Interviews with both employees", "Confirmation from the engineering manager that the blueprint is confidential"],
+    "citations": [
+      {
+        "text": "Technical, business, financial or other information that might be of use to competitors... or harmful to Atlas... if disclosed;",
+        "page_number": 8,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_026",
+    "scenario_text": "A manager is responsible for selecting a new contractor for a construction project. His spouse runs a small electrical subcontracting firm that has submitted a bid. The manager believes his spouse's firm is the most qualified but has not disclosed the personal relationship to anyone at Atlas, believing he can make an objective decision.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Documentation of the bidding process", "Evidence of the manager's marital relationship to the bidder", "Interview with the manager about the lack of disclosure"],
+    "citations": [
+      {
+        "text": "A conflict of interest arises when an Employee has a personal or business interest that interferes with or influences their independent judgment and objectivity in the best interest of Atlas.",
+        "page_number": 9,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_027",
+    "scenario_text": "An employee is preparing to leave Atlas for a new job. Before her last day, she uses a USB drive to copy several internal training manuals and project templates that she helped create. She believes that since she created them, she is entitled to keep a copy for her personal portfolio and future reference.",
+    "alleged_issue": "Data Privacy",
+    "label": "broken",
+    "evidence_needed": ["IT logs showing data transfer to a USB device", "The employee's exit interview paperwork", "A copy of the materials that were taken"],
+    "citations": [
+      {
+        "text": "Upon the termination of their relationship with Atlas, Employees must return everything that belongs to Atlas or to its suppliers, customers, business partners or employees, including all documents and other materials containing confidential or proprietary information.",
+        "page_number": 9,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_028",
+    "scenario_text": "An engineer at Atlas has a side job tutoring university students in advanced physics on evenings and weekends. The work is unrelated to any specific Atlas projects, does not use company resources, and is performed entirely outside of her normal work hours. Her manager has noticed her performance at Atlas has remained consistently excellent.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The employee's performance reviews", "A description of the outside employment", "Confirmation that no work is being done during Atlas's workday"],
+    "citations": [
+      {
+        "text": "Any outside employment, activity or service that an Employee performs must not harm or interfere with their job performance at Atlas.",
+        "page_number": 9,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_029",
+    "scenario_text": "A newly hired employee, in an attempt to demonstrate value, presents his new manager with a confidential product development roadmap from his previous employer, a direct competitor. The manager is unsure how to proceed, as the information could provide a significant competitive advantage but was clearly not meant to be shared.",
+    "alleged_issue": "Data Privacy",
+    "label": "broken",
+    "evidence_needed": ["A copy of the competitor's roadmap", "A statement from the manager regarding the disclosure", "An interview with the new employee"],
+    "citations": [
+      {
+        "text": "Likewise, Employees may not disclose a previous employer’s confidential information to Atlas, although they may use general skills and knowledge acquired during their previous employment.",
+        "page_number": 9,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_030",
+    "scenario_text": "An employee learns that their cousin has applied for a job in a different department at Atlas. The employee is not involved in the hiring process for that role in any way. However, they are concerned that if their cousin is hired, their family relationship could be perceived as a conflict of interest by others. They approach their supervisor to ask if this situation needs to be formally disclosed.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["Documentation of the employee's inquiry to their supervisor", "Confirmation of the cousin's job application", "Review of the reporting relationship and interaction between the two departments"],
+    "citations": [
+      {
+        "text": "When in doubt regarding a situation that may be, or may appear to be, a conflict, it is best to disclose and seek guidance.",
+        "page_number": 9,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_031",
+    "scenario_text": "A project manager's son owns a local printing company. When the manager's department needed to print a large batch of marketing brochures, he directed his team to use his son's company without going through the standard vendor bidding process. He did not disclose the family relationship to his supervisor, HR, or the General Counsel.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Invoices from the printing company", "Interviews with the manager's team members", "Evidence of the family relationship", "Absence of a formal disclosure"],
+    "citations": [
+      {
+        "text": "In the event such a relationship exits, it must be disclosed to the supervisor, HR Director and General Counsel, and they may not participate in the company’s decision to do business with the related entity...",
+        "page_number": 10,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_032",
+    "scenario_text": "An employee in the finance department has a part-time weekend job doing bookkeeping for a local manufacturing firm that is a key supplier for Atlas. The employee did not think it was a conflict since the work was on her own time and in an unrelated department. She did not seek prior written approval from the General Counsel.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Pay stubs or employment verification from the supplier", "The employee's statement", "A check of records for any approval request to the General Counsel"],
+    "citations": [
+      {
+        "text": "Without prior written approval from the General Counsel, we cannot be employed by, serve as a director of, or represent a supplier or service provider of the company or a customer of the company.",
+        "page_number": 10,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_033",
+    "scenario_text": "An engineer at Atlas owns 2% of the stock in a publicly-traded competitor company as part of a diversified retirement fund. The holding is well below the 5% threshold for assumed influence mentioned in the Code. The engineer did not disclose this investment, believing it was too small to constitute a conflict of interest. Her manager recently found out and is questioning if the policy was followed.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["Brokerage statements confirming the percentage of ownership", "A review of the competitor's corporate structure", "An assessment of the engineer's role and access to sensitive information at Atlas"],
+    "citations": [
+      {
+        "text": "It can be assumed, as a general rule, that the possibility of exerting influence on the management exists when the stake exceeds 5% of a competitor company’s total capital.",
+        "page_number": 10,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_034",
+    "scenario_text": "An employee is part of a team evaluating bids from several potential new suppliers. He realizes one of the companies is a firm where his best friend is a senior partner. Recognizing the potential for a perceived conflict of interest, he immediately notifies his supervisor and the General Counsel in writing and asks to be removed from the evaluation team for that specific bid.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The employee's written disclosure", "Documentation showing he was removed from the evaluation process", "Statements from his supervisor confirming the proactive disclosure"],
+    "citations": [
+      {
+        "text": "Conflicts of interest often arise when doing business with or competing with a company in which our family or friends have an investment or employment interest.",
+        "page_number": 10,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_035",
+    "scenario_text": "An employee works a second job on Saturdays as a sales associate at a large home improvement store. One of Atlas's direct competitors is a regular customer at this store, buying common supplies. The employee has interacted with employees from the competitor during these transactions but has never discussed Atlas's business. Her manager is concerned this constitutes 'representing' a competitor.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Pay stubs from the retail store", "Employee's statement describing the job duties", "Confirmation that a competitor is a regular customer of the store"],
+    "citations": [
+      {
+        "text": "Employees may never be employed by, serve as a director of, or represent a competitor of Atlas.",
+        "page_number": 10,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_036",
+    "scenario_text": "A manager hires his daughter for a summer internship position on his team. She reports directly to him, and he is responsible for assigning her tasks and approving her timesheets. He informed HR that she was his daughter, but believed it was acceptable since it was only a temporary internship.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Hiring paperwork for the intern", "The company organizational chart", "Timesheet approval logs", "Evidence of the family relationship"],
+    "citations": [
+      {
+        "text": "Employees who are in a management or supervisory position may not supervise or have control over one of their relatives or someone with whom they are in a relationship.",
+        "page_number": 11,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_037",
+    "scenario_text": "A sales director is negotiating a contract with a new, important client. To build goodwill, the client offers the director two courtside tickets to a professional basketball game, with an estimated value of $600 per ticket. The sales director, knowing the gift's high value, immediately contacts the CEO's office to request formal approval before accepting the tickets.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The employee's email or memo requesting approval", "Written approval from the CEO", "Documentation of the gift on the Atlas Gift List"],
+    "citations": [
+      {
+        "text": "Gifts, meals, services or entertainment with a value of over US$500 per person should not be accepted until approved by the Chief Executive Officer...",
+        "page_number": 11,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_038",
+    "scenario_text": "At a holiday lunch, a vendor gives an employee a greeting card. Inside the card is a $100 bill. The employee accepts the card and the cash, considering it a personal holiday bonus from a friendly business partner. He does not report it to anyone.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Statement from the employee", "Witness statements from others at the lunch", "Statement from the vendor if possible"],
+    "citations": [
+      {
+        "text": "Employees should never give or receive cash as a gift.",
+        "page_number": 11,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_039",
+    "scenario_text": "An account manager receives a high-quality leather briefcase from a supplier, with an estimated value of $350. The manager accepts the gift but fails to report it to the General Counsel to have it included on the Atlas Gift List. He mentions the new briefcase to a colleague, who questions whether the proper procedure was followed.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["A photo or description of the gift", "The colleague's statement", "A check of records with the General Counsel for any report of the gift"],
+    "citations": [
+      {
+        "text": "Gifts, meals, services or entertainment, either given or received, with a value between US $200 and US $500 per person should be reported to the General Counsel and be included on the Atlas Gift List.",
+        "page_number": 11,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_040",
+    "scenario_text": "Two employees in the same department who are not in a reporting relationship begin a romantic relationship. They proactively disclose their relationship to their shared supervisor and to Human Resources. There is no direct control of assets between them, but they occasionally collaborate on projects. HR acknowledges the disclosure and is now reviewing their roles to ensure no future violation of the 'control or audit' policy can occur.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["The employees' written disclosure", "The current organizational chart", "A detailed review of their job responsibilities and project assignments"],
+    "citations": [
+      {
+        "text": "In addition, related Employees will not share responsibility for control or audit of the same assets or audit the work of one another.",
+        "page_number": 11,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_041",
+    "scenario_text": "An employee on the mergers and acquisitions team is aware that Atlas is in final negotiations to acquire a smaller, publicly-traded company. Before this information is made public, he tells his brother to buy stock in the target company. The brother purchases a significant number of shares, which increase in value after the acquisition is officially announced.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The brother's stock trading records", "Phone or text message logs between the employee and his brother", "The timeline of the acquisition announcement"],
+    "citations": [
+      {
+        "text": "In addition, Employees may not disclose such information to others who might trade securities based on that information (“Tipping”).",
+        "page_number": 12,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_042",
+    "scenario_text": "While conducting due diligence on a potential project site, an employee learns that the current landowner is also selling a small, adjacent plot of land. The employee knows Atlas is not interested in the smaller plot. Using this information, the employee contacts the landowner and makes a personal offer to buy the adjacent plot for himself, without ever disclosing this opportunity or his actions to the General Counsel.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The employee's due diligence report", "Land purchase records for the adjacent plot", "A check of records to see if a disclosure was made to the General Counsel"],
+    "citations": [
+      {
+        "text": "Employees may not use corporate property, information or position for their personal gain.",
+        "page_number": 12,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_043",
+    "scenario_text": "A manager is responsible for awarding a large contract to a new supplier. One of the suppliers offers the manager a 'personal consulting fee' that would be paid directly to him if they are selected. The manager reports this offer to the Legal department immediately, viewing it as a potential bribe.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The manager's report to the Legal department", "Any emails or written communication from the supplier making the offer", "The final contract award documentation"],
+    "citations": [
+      {
+        "text": "Giving or receiving any payment or gift in the nature of a bribe or kickback is strictly and absolutely prohibited and is subject to criminal prosecution under the applicable law.",
+        "page_number": 12,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_044",
+    "scenario_text": "An employee is heavily involved in her child's school fundraising drive. She sends an email from her work account to several key company suppliers that she has a good relationship with, asking them to consider becoming a corporate sponsor for the school's upcoming event. One of the suppliers felt obligated to donate to maintain their good business relationship with the employee and the company.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["A copy of the solicitation email", "Statements from the suppliers who were contacted", "The employee's statement about her intent"],
+    "citations": [
+      {
+        "text": "Employees should be careful before soliciting contributions or other support from coworkers, suppliers or service providers to be certain that they are not improperly or unfairly pressuring such individuals.",
+        "page_number": 12,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_045",
+    "scenario_text": "An administrative assistant overhears a conversation between two senior executives about an unexpected negative financial result that has not yet been announced. The assistant owns a few shares of Atlas stock in her personal retirement account. Worried about losing money, she immediately sells all of her shares before the information becomes public.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The employee's stock trading records", "The timeline of when the financial results were known internally versus publicly", "Statements from the executives about their conversation"],
+    "citations": [
+      {
+        "text": "Employees are not permitted to trade any securities while in possession of material non-public information they have learned in the course of their duties with Atlas (“Insider Trading”).",
+        "page_number": 12,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_046",
+    "scenario_text": "An employee's department receives a legal hold notice from the General Counsel, instructing them to preserve all records related to a specific supplier. The employee, believing some of his old emails contain unprofessional comments that could make the company look bad, proceeds to permanently delete those emails from his account.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["A copy of the legal hold notice", "IT server logs showing email deletions after the notice was received", "Interview with the employee"],
+    "citations": [
+      {
+        "text": "Destroying or altering a document with the intent to impair the document’s integrity or availability for use in any potential official proceeding is a crime.",
+        "page_number": 13,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_047",
+    "scenario_text": "An employee in the R&D department is part of a team that just achieved a major breakthrough on a new product. Before the information is announced, he has dinner with a friend and says, 'I can't give you details, but you should really consider buying Atlas stock right now.' The friend takes the advice and buys shares the next day.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The friend's stock trading records", "The timeline of the R&D breakthrough and any public announcement", "Statements from the employee and the friend"],
+    "citations": [
+      {
+        "text": "recommending or suggesting that anyone else buy, sell, retain or otherwise trade in shares or other securities of any company while having insider information about the company...",
+        "page_number": 13,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_048",
+    "scenario_text": "A project manager is served with a subpoena at the office, requesting documents related to a project that was completed two years ago. Following company policy, she immediately ceases any other work, makes a copy of the subpoena, and contacts the General Counsel's office to inform them of the situation and await instructions.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["A copy of the subpoena", "The project manager's email or phone log showing immediate contact with the General Counsel", "Any written instructions provided by the Legal group"],
+    "citations": [
+      {
+        "text": "If an Employee learns of a subpoena, or a pending or contemplated litigation or government investigation, they should immediately contact the General Counsel.",
+        "page_number": 13,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_049",
+    "scenario_text": "To clear out old files, a department manager instructs his team to shred all project documents that are more than five years old. The company's Record Retention Policy, however, specifies that financial documents related to projects must be kept for seven years. The manager did not consult the policy before giving the instruction.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["A copy of the Record Retention Policy", "The manager's directive to the team (email or witness statements)", "Records of the documents that were destroyed"],
+    "citations": [
+      {
+        "text": "Compliance with our Records Retention Policy is mandatory. Under no circumstances are records of Atlas to be destroyed selectively or to be unilaterally maintained outside the company’s premises or designated storage facilities.",
+        "page_number": 13,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_050",
+    "scenario_text": "An employee knows that her team's quarterly sales results are far below expectations, but this information has not yet been released to the public. Her spouse asks her how work is going and wants to know if he should sell the Atlas shares in their joint retirement account. The employee is unsure how to respond without either disclosing inside information or failing to act in her family's financial interest.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["The date of the conversation", "The date of the public sales results announcement", "Trading records for the joint account", "The employee's statement"],
+    "citations": [
+      {
+        "text": "disclosing insider information about a company to any other person, including family members, friends or colleagues, where that information may be used by the other person to trade in the company’s securities",
+        "page_number": 13,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_051",
+    "scenario_text": "An administrative assistant walks past a manager's office late one evening and sees him altering dates on a series of signed contracts related to a project she knows is under a financial audit. The situation seems suspicious, but she feels it's not her place to question a manager and decides to say nothing.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Statement from the administrative assistant", "Interview with the manager", "Forensic analysis of the contracts in question"],
+    "citations": [
+      {
+        "text": "suspicion that Atlas’ Records are being improperly altered or destroyed should be reported to the General Counsel immediately.",
+        "page_number": 14,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_052",
+    "scenario_text": "An employee is cleaning out old files and finds a box of handwritten notes from a project that was involved in litigation years ago. The case is closed, but she is unsure if there is still a requirement to keep the notes. Rather than throwing them out, she contacts the Legal group, describes the records, and asks if it is permissible to destroy them.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["A copy of the employee's email to the Legal group", "A description or photo of the records in question", "The formal response and advice from the Legal group"],
+    "citations": [
+      {
+        "text": "If an Employee has questions regarding whether a particular Record pertains to an investigation or litigation... they should preserve the Records in question and ask the Legal group for advice.",
+        "page_number": 14,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_053",
+    "scenario_text": "During a legal hold, an employee is reviewing his emails for relevant documents. He finds a number of draft documents and informal chat messages that he believes are not relevant to the case. Instead of preserving them and asking for guidance, he makes his own determination and permanently deletes the files he deems 'unimportant'.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The legal hold notification", "IT logs showing file deletion after the hold was issued", "The employee's statement"],
+    "citations": [
+      {
+        "text": "If an Employee has questions regarding whether a particular Record pertains to an investigation or litigation... they should preserve the Records in question and ask the Legal group for advice.",
+        "page_number": 14,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_054",
+    "scenario_text": "An employee's computer crashes, and the hard drive is corrupted, resulting in the loss of all local files. The employee realizes that some of the lost files were subject to a governmental investigation hold. The destruction of the records was entirely inadvertent. As soon as IT confirms the data is unrecoverable, the employee reports the situation to the General Counsel.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["The IT department's report on the hard drive failure", "The employee's report to the General Counsel", "A copy of the investigation hold notice"],
+    "citations": [
+      {
+        "text": "Destruction of such Records, even if inadvertent, could seriously prejudice the Employee and/or Atlas.",
+        "page_number": 14,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_055",
+    "scenario_text": "An employee is aware that his former manager, who recently left the company, had a habit of keeping incomplete or inaccurate project records. Suspecting this might constitute improper record alteration by omission, he contacts the General Counsel to share his concerns so the records for that manager's projects can be reviewed for accuracy.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The employee's written report to the General Counsel", "Examples of the records in question", "An audit of the former manager's project files"],
+    "citations": [
+      {
+        "text": "suspicion that Atlas’ Records are being improperly altered or destroyed should be reported to the General Counsel immediately.",
+        "page_number": 14,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_061",
+    "scenario_text": "A manager is interviewing candidates for a promotion. One highly qualified internal candidate is 58 years old. During the interview feedback session, the manager states a preference for a younger candidate who 'has a longer runway' with the company. The promotion is ultimately given to a less-experienced employee in their early 30s.",
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "evidence_needed": ["Interview notes", "Statements from the interview panel", "The candidates' qualifications and performance records", "The final promotion decision documentation"],
+    "citations": [
+      {
+        "text": "We do not discriminate on the basis of... age... in any personnel practice, including... promotion and discipline.",
+        "page_number": 16,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_062",
+    "scenario_text": "An employee who has a state-issued license to carry a concealed weapon brings his firearm to work. He keeps the unloaded weapon locked securely in his briefcase, which he stores under his desk. He believes he is acting responsibly and within his legal rights, and did not request an exception from the CEO.",
+    "alleged_issue": "Safety",
+    "label": "broken",
+    "evidence_needed": ["A photograph or visual confirmation of the weapon", "The employee's statement", "A copy of his concealed carry license", "A check of records for any CEO exception request"],
+    "citations": [
+      {
+        "text": "NO weapons are to be brought into the workplace for any reason.",
+        "page_number": 16,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_063",
+    "scenario_text": "During a team lunch off-site, a manager consumes two beers. Upon returning to the office, he participates in a team meeting. A coworker notices that the manager's speech is slightly slurred and smells alcohol on his breath, and is concerned that he is under the influence while on company property.",
+    "alleged_issue": "Safety",
+    "label": "broken",
+    "evidence_needed": ["Statements from coworkers in the meeting", "A receipt from the off-site lunch", "An interview with the manager"],
+    "citations": [
+      {
+        "text": "Employees may not be under the influence of alcohol or drugs while on Atlas property.",
+        "page_number": 16,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_064",
+    "scenario_text": "An employee overhears a coworker making disparaging jokes about another employee's religious beliefs. Recognizing this as a violation of company policy, the employee documents the date, time, and specific comments made, and promptly reports the incident to the Human Resources group.",
+    "alleged_issue": "Discrimination",
+    "label": "not_broken",
+    "evidence_needed": ["The employee's written or verbal report to HR", "Statements from any other witnesses", "An interview with the employee who allegedly made the comments"],
+    "citations": [
+      {
+        "text": "Incidents of discrimination should be promptly reported to the Human Resources group.",
+        "page_number": 16,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_065",
+    "scenario_text": "An employee at a project site reports to his supervisor that he believes a piece of heavy machinery is not operating correctly and might be unsafe, though it has passed all recent official inspections. The supervisor notes the concern but is unsure if it constitutes a true safety violation or just the employee being overly cautious.",
+    "alleged_issue": "Safety",
+    "label": "uncertain",
+    "evidence_needed": ["The employee's report", "Recent inspection and maintenance logs for the machinery", "The supervisor's report of the incident", "An independent assessment of the machine's condition"],
+    "citations": [
+      {
+        "text": "It is the responsibility of our Employees to perform their work and to conduct our operations in a safe manner.",
+        "page_number": 16,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_066",
+    "scenario_text": "A manager frequently tells jokes in team meetings that rely on negative stereotypes about a particular race. When one employee tells the manager the jokes are inappropriate, the manager says to 'lighten up' and that it's 'just a joke.' The employee feels the work environment is hostile and reports the manager's behavior.",
+    "alleged_issue": "Harassment",
+    "label": "broken",
+    "evidence_needed": ["Statements from the reporting employee", "Interviews with other team members present during the meetings", "A record of the complaint made to the manager"],
+    "citations": [
+      {
+        "text": "Harassment includes, but is not limited to: epithets; slurs; negative stereotyping; threatening, intimidating or hostile acts...",
+        "page_number": 17,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_067",
+    "scenario_text": "An employee regularly displays cartoons on his computer monitor that are sexually suggestive and derogatory towards women. A coworker in the adjacent cubicle finds the images offensive and has repeatedly asked him to take them down. He has refused, stating it's his personal workspace. The coworker reports the visual display to HR.",
+    "alleged_issue": "Harassment",
+    "label": "broken",
+    "evidence_needed": ["Photographs of the displayed cartoons", "Statements from the reporting coworker and any other witnesses", "An interview with the employee displaying the material"],
+    "citations": [
+      {
+        "text": "Examples of harassment include: ... Visual: Derogatory or offensive posters, cards, cartoons, graffiti, drawings, emails or gestures.",
+        "page_number": 17,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_068",
+    "scenario_text": "During maintenance at a remote facility, a small chemical spill occurs. The site supervisor believes the spill is minor and will evaporate quickly without harming the environment. To avoid the hassle of regulatory paperwork, the supervisor decides not to report the release to either company management or environmental authorities.",
+    "alleged_issue": "Safety",
+    "label": "broken",
+    "evidence_needed": ["Photos of the spill site", "Statements from any crew members present", "Maintenance and environmental logs for the facility", "An interview with the supervisor"],
+    "citations": [
+      {
+        "text": "Promptly report releases and spills that may harm the environment or public health or that meet company or regulatory reporting requirements;",
+        "page_number": 17,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_069",
+    "scenario_text": "An employee notices a recurring unsafe work condition on a project site. Recalling his training, he immediately documents the issue with his phone's camera and reports the unsafe condition to his direct manager, asking for the situation to be resolved before work continues in that area.",
+    "alleged_issue": "Safety",
+    "label": "not_broken",
+    "evidence_needed": ["The employee's written report or email", "Photographs of the unsafe condition", "The manager's response and any corrective action taken"],
+    "citations": [
+      {
+        "text": "Report unsafe or unhealthy work conditions to management;",
+        "page_number": 17,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_070",
+    "scenario_text": "An employee reports that his supervisor is creating a hostile environment by being overly critical of his work in team meetings. The employee feels intimidated, but the supervisor's comments are always about work product and do not involve any protected characteristics like race, gender, or religion. HR needs to determine if this behavior, while poor management, meets the specific definition of harassment under the Code.",
+    "alleged_issue": "Harassment",
+    "label": "uncertain",
+    "evidence_needed": ["Specific examples of the supervisor's comments", "Statements from other team members", "The employee's performance reviews", "The supervisor's response to the allegations"],
+    "citations": [
+      {
+        "text": "Harassment includes... conduct that degrades or shows hostility or hatred toward an individual because of race, color, national origin, religion, gender, sexual orientation... age, disability, or veteran status.",
+        "page_number": 17,
+        "info_source": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_081",
+    "scenario_text": "A hiring manager is reviewing applications for an engineering role. He sets aside the resume of a highly qualified female candidate, telling a colleague, 'I'm not sure a woman would be a good fit for the demanding culture on this particular project team.' The role is later offered to a male candidate with similar qualifications.",
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "evidence_needed": ["Resumes of all top candidates", "The hiring manager's interview notes", "Statements from the colleague who heard the comment", "The company's historical hiring data for the team"],
+    "citations": [
+      {
+        "text": "...not only we do not discriminate on grounds of gender (including gender identity and/or gender expression), ethnicity, race... but also, that we are actively against any form of discrimination...",
+        "page_number": 3,
+        "info_source": "Atlas diversity and inclusion Policy",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_082",
+    "scenario_text": "During a team meeting, an employee makes a derogatory joke about a specific political party. The manager leading the meeting overhears the comment, looks uncomfortable, but says nothing and quickly moves on to the next agenda item. Another employee is concerned that the manager's failure to act violates the company's active anti-discrimination stance.",
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "evidence_needed": ["Statements from employees who attended the meeting", "An interview with the manager who led the meeting", "The employee's history of similar comments"],
+    "citations": [
+      {
+        "text": "...we are actively against any form of discrimination – silence is not an option for Atlas.",
+        "page_number": 3,
+        "info_source": "Atlas diversity and inclusion Policy",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_083",
+    "scenario_text": "A manager is deciding which of two employees to promote. To ensure fairness, the manager uses a standardized performance matrix that scores each candidate on pre-defined criteria like project outcomes, skill competencies, and peer feedback. The promotion is awarded based on the highest score, aligning with the policy's commitment to equity.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The completed performance matrix", "The candidates' most recent performance reviews", "The job description for the promotional role"],
+    "citations": [
+      {
+        "text": "Diversity and inclusion are sponsored at Atlas’s leadership levels and initiatives are applicable — but not limited — to our practices and policies on... promotions...",
+        "page_number": 3,
+        "info_source": "Atlas diversity and inclusion Policy",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_084",
+    "scenario_text": "An Atlas employee is working with a third-party consultant who repeatedly makes comments that are insensitive to different cultures. The Atlas employee is unsure if the D&I Policy can be enforced on the consultant, who is not a direct employee but is acting as a business associate on a key project.",
+    "alleged_issue": "Harassment",
+    "label": "uncertain",
+    "evidence_needed": ["The consultant's contract with Atlas", "Specific examples of the comments made", "Statements from any other personnel who witnessed the comments"],
+    "citations": [
+      {
+        "text": "This Diversity and Inclusion Policy (the “D&I Policy”) applies to all Atlas’s employees, as well as all consultants, advisors, agents, representatives, and business associates that are acting on behalf of and in direct representation of Atlas.",
+        "page_number": 3,
+        "info_source": "Atlas diversity and inclusion Policy",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_085",
+    "scenario_text": "A department has a budget for professional development courses. The manager consistently approves requests for training from younger employees but has denied similar requests from two employees over the age of 50, stating that the training is better suited for 'developing our next generation of leaders.'",
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "evidence_needed": ["Records of training requests and approvals/denials", "The employees' performance reviews", "The manager's written or verbal justification for the denials"],
+    "citations": [
+      {
+        "text": "Our commitment to diversity and inclusion... is reflected in our... practices and policies on... professional development and training...",
+        "page_number": 3,
+        "info_source": "Atlas diversity and inclusion Policy",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_096",
+    "scenario_text": "An employee wants to join the company's Diversity & Inclusion Committee (D&IC). His manager tells him that he shouldn't waste his time on 'extracurriculars' and that his performance review will depend on focusing exclusively on his core job responsibilities. The employee now feels discouraged from participating in the voluntary group.",
+    "alleged_issue": "Retaliation",
+    "label": "broken",
+    "evidence_needed": ["The employee's statement", "An interview with the manager", "Past performance reviews to establish a baseline"],
+    "citations": [
+      {
+        "text": "The D&IC is a welcoming space in Atlas, everyone can join and participate on a voluntary basis, sharing personal experiences, concerns, and initiatives to achieve our common goal.",
+        "page_number": 6,
+        "info_source": "Atlas diversity and inclusion Policy",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_097",
+    "scenario_text": "The HR department is looking for new ways to attract a more diverse pool of candidates for technical roles. They formally reach out to the Diversity & Inclusion Committee, asking for insights and cultural expertise on how to improve their recruiting messaging and outreach to underrepresented communities.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The written request from HR to the D&IC", "Meeting notes from the consultation", "Any new recruiting materials developed as a result of the collaboration"],
+    "citations": [
+      {
+        "text": "The D&IC can provide cultural expertise, and personal or group insights to Atlas’s employees and businesses in ways that can enable the company to improve recruiting and retention...",
+        "page_number": 6,
+        "info_source": "Atlas diversity and inclusion Policy",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_098",
+    "scenario_text": "A senior leader in the company attempts to directly control the agenda and activities of the Diversity & Inclusion Committee, treating it as a sub-team of their department. Members of the D&IC raise a concern that this violates the committee's independence.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Emails or directives from the senior leader to the D&IC", "The D&IC's official governance documents", "Statements from members of the D&IC"],
+    "citations": [
+      {
+        "text": "The D&IC has its own governance structure and independence from the rest of Atlas’s areas.",
+        "page_number": 6,
+        "info_source": "Atlas diversity and inclusion Policy",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_099",
+    "scenario_text": "The Diversity & Inclusion Committee submits a budget request to host a series of workshops on cultural competence, which they deem an appropriate activity. Senior management is reviewing the request but is unsure if it aligns with the company's financial priorities for the quarter, leaving the approval status uncertain.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["The D&IC's formal budget request", "The workshop proposals", "Internal communications regarding the budget review"],
+    "citations": [
+      {
+        "text": "The D&IC may request its own budget to implement certain activities that are deemed appropriate by its own members... pursuant to Atlas’s internal policies and guidelines.",
+        "page_number": 6,
+        "info_source": "Atlas diversity and inclusion Policy",
+        "level": "Company Policy"
+      }
+    ]
+  },
+  {
+    "id": "TX_ATLAS_100",
+    "scenario_text": "A team preparing a business proposal for a project in a new country consults with the Diversity & Inclusion Committee. They ask for insights on local customs and communication styles to ensure their business interactions are effective and culturally competent, thereby helping to facilitate the relationship.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The team's request for consultation", "Meeting notes or recommendations provided by the D&IC", "The final business proposal"],
+    "citations": [
+      {
+        "text": "...facilitate relationships between our organization and external suppliers and constituencies, as applicable, and support specific business projects and initiatives.",
+        "page_number": 7,
+        "info_source": "Atlas diversity and inclusion Policy",
+        "level": "Company Policy"
+      }
+    ]
+  }
+]
