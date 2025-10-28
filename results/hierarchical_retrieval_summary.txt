@@ -1,0 +1,100 @@
+================================================================================
+HIERARCHICAL RETRIEVAL RESULTS SUMMARY
+================================================================================
+
+Query: An employee brings a small pocket knife into the workplace.
+
+================================================================================
+
+
+📋 FEDERAL LAYER (5 results)
+--------------------------------------------------------------------------------
+
+1. Score: 0.3104
+   Source: FairLaborStandAct
+   Page: 31
+   Content Preview: Pub.L. 101-157, § 3(c)(1), Nov. 17, 1989, 103 Stat. 939  (5) any employee employed in the catching, taking, propagating,...
+
+2. Score: 0.3012
+   Source: FairLaborStandAct
+   Page: 35
+   Content Preview: 93-259, §§ 15(c), 16(b), Apr. 8, 1974, 88 Stat. 65  (20) any employee of a public agency who in any workweek is employed...
+
+3. Score: 0.2895
+   Source: FairLaborStandAct
+   Page: 32
+   Content Preview: Sec. 213(6)(A)   (A) if such employee is employed by an employer who did not, during  any calendar quarter during the pr...
+
+4. Score: 0.2841
+   Source: FairLaborStandAct
+   Page: 39
+   Content Preview: (C)  (i) Empl oyers shall prepare and submit to the Secretary  reports —  (I) on any injury to an employee under the age...
+
+5. Score: 0.2841
+   Source: FairLaborStandAct
+   Page: 42
+   Content Preview: Sec. 213(c)(7)(A)(ii)   (ii) In this paragraph, the term “new entrant into the  workforce” means an individual who  (I) ...
+
+📋 STATE LAYER (5 results)
+--------------------------------------------------------------------------------
+
+1. Score: 0.4232
+   Source: texas-guidebook-for-employers-2024
+   Page: 386
+   Content Preview: This is an answer that each and every employer  must reach for their individual company after careful reflection and con...
+
+2. Score: 0.3826
+   Source: texas-guidebook-for-employers-2024
+   Page: 88
+   Content Preview: • Another employee was found to have posted  pictures on his social media page of himself and  some non-employee buddies...
+
+3. Score: 0.3737
+   Source: texas-guidebook-for-employers-2024
+   Page: 346
+   Content Preview: In general,  employees should assume that what they do while  on duty or on the company premises is not private. All emp...
+
+4. Score: 0.3730
+   Source: texas-guidebook-for-employers-2024
+   Page: 85
+   Content Preview: 80 help prevent needless workplace tragedies from  accidents, but also help minimize the number of  injury-related emplo...
+
+5. Score: 0.3727
+   Source: texas-guidebook-for-employers-2024
+   Page: 387
+   Content Preview: What Texas employers must do is balance the risks associated with one of their employees injuring or killing  someone wh...
+
+📋 COMPANY LAYER (5 results)
+--------------------------------------------------------------------------------
+
+1. Score: 0.4099
+   Source: Atlas-Renewable-Energy-Code-of-Conduct
+   Page: 16
+   Content Preview: 4.6 Weapons     NO weapons are to be brought into the workplace for any reason. Requests for specific  exceptions for th...
+
+2. Score: 0.2977
+   Source: Atlas-Renewable-Energy-Code-of-Conduct
+   Page: 19
+   Content Preview: Every  Employee  must  adhere  to the following  principles:     • Employees should be aware of the trade embargos that ...
+
+3. Score: 0.2915
+   Source: Atlas-Renewable-Energy-Code-of-Conduct
+   Page: 13
+   Content Preview: 13  • Important  litigation  information;   • Unannounced  dividend  information;   • New product  information;   • Cont...
+
+4. Score: 0.2889
+   Source: Atlas-Renewable-Energy-Code-of-Conduct
+   Page: 7
+   Content Preview: • Employees  must  respect  the confidentiality  of other  people’s  electronic  communications  and  data. We must not ...
+
+5. Score: 0.2694
+   Source: Atlas-Renewable-Energy-Code-of-Conduct
+   Page: 16
+   Content Preview: 4.5 Workplace  Safety  & Health     We are committed to providing a safe and clean work environment for the wellbeing of...
+
+================================================================================
+SUMMARY
+================================================================================
+Total Results: 15
+Federal Layer: ✓
+State Layer: ✓
+Company Layer: ✓

@@ -1,101 +1,152 @@
 {
-  "query": "An employee is organizing a local community charity fundraiser. He needs to print 200 flyers for the event. He submitted a formal request to his manager to use the office printer and a box of paper. The manager reviewed the request and provided express written authorization for this specific charitable endeavor.",
-  "top_k_results": [
-    {
-      "chunk_id": "chunk_9f5d6950240af677",
-      "content": "58\nstaff and send an annual e-mail, \u201cread receipt \nrequested\u201d, to all affected employees listing and \nidentifying the posters, complete with links to the \nposters on the web site,  reminding the employees \nthat the posters are there for their benefit and that \nthey should keep the e-mail archived so that they \ncan easily find the links to the posters if needed; \nalso include the posters as PDF attachments in the \ne-mail, and send printouts via regular mail. It would \nbe advisable to send annual reminders to employees \nof how to find poster links on the company\u2019s intranet \nor website for staff. Work Schedules\n\u2022 Work schedules are up to an employer to set and \nenforce, i.e., scheduling of employees is entirely \nwithin the employer\u2019s control, and it is up to the \nemployees to comply with the schedule that is \ngiven to them.",
-      "source_file": "texas-guidebook-for-employers-2024",
-      "chunk_index": 695,
-      "page_number": 63,
-      "similarity_score": 0.45909345149993896
-    },
-    {
-      "chunk_id": "chunk_90966e71b4cae099",
-      "content": "\u2022 Discuss the policy in as much detail as is needed \nto get the ideas across. \u2022 Distribute copies of receipt acknowledgement \nforms to everyone there and ask everyone to \nsign them and leave them with a designated \nsupervisor at the end of the meeting. \u2022 Collect the receipt acknowledgement forms.",
-      "source_file": "texas-guidebook-for-employers-2024",
-      "chunk_index": 901,
-      "page_number": 87,
-      "similarity_score": 0.4283638894557953
-    },
-    {
-      "chunk_id": "chunk_b438a741cc4e8bcf",
-      "content": "\u2022 Posters should be displayed in such a way that \neach employee can readily see them (generally, the \nrequirements have language such as \u201cconspicuously \nplaced\u201d and \u201creadily accessible\u201d to employees). That would mean that employees who do not \nnormally get to certain offices would not be served \nby posters displayed at those offices. The offices, \nor sub-offices, where those employees normally \ncongregate would need to have the posters \ndisplayed for the benefit of the employees who are \nserved by each such location.",
-      "source_file": "texas-guidebook-for-employers-2024",
-      "chunk_index": 691,
-      "page_number": 62,
-      "similarity_score": 0.41789931058883667
-    },
-    {
-      "chunk_id": "chunk_2f5bda561fba13d2",
-      "content": "J. Solicitation  and Distribution of  Materials  \n \nEmployees should be careful before soliciting contributions or other support from coworkers, \nsuppliers or service providers to be certain that they are not improperly or unfairly pressuring \nsuch individuals. K. Corporate  Opportunities  \n \nEmployees  owe a duty to Atlas  to advance  its legitimate  business  interests  when  the opportunity \nto do so arises.",
-      "source_file": "Atlas-Renewable-Energy-Code-of-Conduct",
-      "chunk_index": 242,
-      "page_number": 12,
-      "similarity_score": 0.41015806794166565
-    },
-    {
-      "chunk_id": "chunk_8296fb83a514ce17",
-      "content": "__________________________________\nSignature of Employee   \n_________________\nDate\n__________________________________\nEmployee\u2019s Name - Printed\n__________________________________  \nCompany Representative\n__________________\nDateACKNOWLEDGMENT OF RECEIPT OF EMPLOYEE HANDBOOK",
-      "source_file": "texas-guidebook-for-employers-2024",
-      "chunk_index": 2763,
-      "page_number": 318,
-      "similarity_score": 0.40441498160362244
-    },
-    {
-      "chunk_id": "chunk_84f39e212c2893f2",
-      "content": "Printing, downloading, using, or reproducing this \nform in any manner constitutes your agreement that \nyou understand this disclaimer and that you will not \nuse the form for your company or individual situation \nwithout first having it approved and, if necessary, \nmodified by an employment law attorney of your \nchoice. Other Ways to Obtain Usable Reference or \nBackground Information\nIf you are an employer that is considering hiring an \napplicant, sometimes you have to be like an investigator \nand try other techniques. In addition to using the \nform shown above, you can ask the applicant to give \nyou the contact information for his or her immediate \nsupervisor and try to talk with that person.",
-      "source_file": "texas-guidebook-for-employers-2024",
-      "chunk_index": 655,
-      "page_number": 52,
-      "similarity_score": 0.3926909565925598
-    },
-    {
-      "chunk_id": "chunk_ea5cdc282925707a",
-      "content": "By the same token, if the clients do not \nhave the notices posted, the staffing firm would \nbe co-liable with them for non-compliance with \nthe laws. Bottom line: the staffing firm needs \nto determine whether the appropriate notices \nare posted in the clients\u2019 locations, and if they  \nare not posted, cooperate with its clients to get the  \nposters displayed. \u2022 In a virtual office situation, where the company does \nnot maintain a physical location where employees \nnormally congregate, assemble, or show up for \nwork-related purposes, post copies of the posters \non the company\u2019s web site section restricted to",
-      "source_file": "texas-guidebook-for-employers-2024",
-      "chunk_index": 694,
-      "page_number": 62,
-      "similarity_score": 0.39073795080184937
-    },
-    {
-      "chunk_id": "chunk_85260f3daecf1842",
-      "content": "6. Give every employee a copy of the policy hand -\nbook and have each employee sign and date a \nform acknowledging receipt. The acknowledg -\nment of receipt form should have each employee THE A TO Z OF PERSONNEL POLICIES",
-      "source_file": "texas-guidebook-for-employers-2024",
-      "chunk_index": 2746,
-      "page_number": 315,
-      "similarity_score": 0.39060187339782715
-    },
-    {
-      "chunk_id": "chunk_97afecab5efa55e0",
-      "content": "\u2022 Ownership and custody of personnel records \ngenerally pass from a predecessor to the successor \nin a situation involving the sale of a business. Required Posters\n\u2022 Comprehensive information and links to required \nposters (all free of charge) are found at https://twc. texas.gov/businesses/posters-workplace.",
-      "source_file": "texas-guidebook-for-employers-2024",
-      "chunk_index": 690,
-      "page_number": 62,
-      "similarity_score": 0.37684202194213867
-    },
-    {
-      "chunk_id": "chunk_a9692bcb463acd6d",
-      "content": "321\noffice bulletin board with your signature. It is a violation of Company policy for any employee, \nincluding system administrators and supervisors, to \naccess electronic mail and computer systems files to \nsatisfy curiosity about the affairs of others, unless such \naccess is directly related to that employee\u2019s job duties. Employees found to have engaged in such activities \nwill be subject to disciplinary action.",
-      "source_file": "texas-guidebook-for-employers-2024",
-      "chunk_index": 2824,
-      "page_number": 332,
-      "similarity_score": 0.3714636266231537
-    },
-    {
-      "chunk_id": "chunk_3110f0ca047f4999",
-      "content": "(d) Delivery of newspapers and wreathmaking \nThe provisions of sections 206, 207 and 212 of this title shall not apply with respect \nto any employee engaged in the delivery of newspapers to the consumer or to any \nhomeworker engaged in the making of wreaths composed principally of natural holly, \npine, cedar, or other evergreens (including the harvesting of the evergreens or other \nforest prod ucts used in making such wreaths). (e) Maximum hour requirements and minimum wage employees \nThe provisions of section 207 of this title shall not apply with respect to employees \nfor whom the Secretary of Labor is authorized to establish minimum wage rates as \nprovided in section 206(a)(3) of this title, except with respect to employees for \nwhom such rates are in effect; and with respect to such employees the Secretary \nmay make rules and regulations providing reasonable limitations and allowing \nreasonable variations, tolerances, and exemptions to and from any or all of the \nprovisions of section 207 of this title if he shall find, after a public hearing on the \nmatter, and taking into account the factors set forth in section 206(a)(3) of this title, \nthat economic conditions warrant such action. (f) Employment in foreign countries and certain United States territories \nThe provisions of sections 206, 207, 211, and 212 of this title shall not apply with \nrespect to any employee whose services during the workweek are performed in a \n38",
-      "source_file": "FairLaborStandAct",
-      "chunk_index": 110,
-      "page_number": 42,
-      "similarity_score": 0.36661529541015625
-    },
-    {
-      "chunk_id": "chunk_e9588a4db15ab662",
-      "content": "Does he advertise his services in \nnewspapers, the Yellow Pages, or specialized journals? If a person holds herself out to the public as self-\nemployed and available for work for any customer with \nwhom she can negotiate an acceptable price, she is \nlikely to be held an independent contractor. The more \nthe worker advertises, the more it is apparent that \nshe is in business for herself, since an independent \nbusiness stands or falls based upon its business \ndevelopment efforts.",
-      "source_file": "texas-guidebook-for-employers-2024",
-      "chunk_index": 525,
-      "page_number": 37,
-      "similarity_score": 0.3624081611633301
+  "query": "An employee brings a small pocket knife into the workplace",
+  "hierarchical_results": {
+    "federal": [
+      {
+        "chunk_id": "chunk_a148fb75748f084f",
+        "content": "Pub.L. 101-157, \u00a7 3(c)(1), Nov. 17, 1989, 103 Stat. 939 \n(5) any employee employed in the catching, taking, propagating, harvesting, \ncultivati ng, or farming of any kind of fish, shellfish, crustacea, sponges, \nseaweeds, or other aquatic forms of animal and vegetable life, or in the first \nprocessing, canning or packing such marine products at sea as an incident to, \nor in conjunction with, such fishing operations, including the going to and \nreturning from work and loading and unloading when performed by any such \nemployee; or \n(6) any employee employed in agriculture \n27",
+        "source_file": "FairLaborStandAct",
+        "chunk_index": 84,
+        "page_number": 31,
+        "policy_layer": "federal",
+        "similarity_score": 0.3063009977340698
+      },
+      {
+        "chunk_id": "chunk_48bd33984c66b72c",
+        "content": "93-259, \u00a7\u00a7 15(c), 16(b), Apr. 8, 1974, 88 Stat. 65 \n(20) any employee of a public agency who in any workweek is employed in \nfire protection activities or any employee of a public agency who in any \nworkwee k is employed in law enforcement activities (including security \npersonnel in correctional institutions), if the public agency employs during the \nworkw eek less than 5 employees in fire protection or law enforcement \nactivities, as the case may be; or \n(21) any employee who is employed in domestic service in a household and \nwho resides in such household; or \n(22) Repealed.",
+        "source_file": "FairLaborStandAct",
+        "chunk_index": 94,
+        "page_number": 35,
+        "policy_layer": "federal",
+        "similarity_score": 0.30580639839172363
+      },
+      {
+        "chunk_id": "chunk_64ff4c386c73529e",
+        "content": "(C) \n(i) Empl oyers shall prepare and submit to the Secretary \nreports \u2014 \n(I) on any injury to an employee under the age of 18 \nthat requires medical treatment (other than first aid) \nresulting from the employee 's contact with a scrap paper \nbaler or paper box compactor during the loading, \noperation, or unloading of the baler or compactor; and \n(II) on any fatality of an employee under the age of 18 \nresulting from the employee 's contact with a scrap paper \nbaler or paper box compactor during the loading, \noperation, or unloading of the baler or compactor. 35",
+        "source_file": "FairLaborStandAct",
+        "chunk_index": 103,
+        "page_number": 39,
+        "policy_layer": "federal",
+        "similarity_score": 0.2899559736251831
+      },
+      {
+        "chunk_id": "chunk_e6d21fbfd48730e1",
+        "content": "Sec. 213(6)(A)\n \n(A) if such employee is employed by an employer who did not, during \nany calendar quarter during the preceding calendar year, use more \nthan five hundred man-d ays of agricultural labor, \n(B) if such employee is the parent, spouse, child, or other member of \nhis employer\u2019s immediate family, \n(C) if such employee \n(i) is employed as a hand harvest laborer and is paid on a \npiece rate basis in an operation which has been, and is \ncustomarily and generally recognized as having been, paid on a \npiece rate basis in the region of employment, \n(ii) commutes daily from his permanent residence to the farm \non which he is so employed, and \n(iii) has been employed in agriculture less than thirteen weeks \nduring the preceding calendar year, \n(D) if such employee (other than an employee described in clause (C) \nof this subsection) \n(i) is sixteen years of age or under and is employed as a hand \nharvest laborer, is paid on a piece rate basis in an operation \nwhich has been, and is customarily and generally recognized as \nhavin g been, paid on a piece rate basis in the region of \nemployment, \n(ii) is employed on the same farm as his parent or person \nstanding in the place of his parent, and \n(iii) is paid at the same piece rate as employees over age \nsixteen are paid on the same farm, or \n(E) if such employee is principally engaged in the range production of \nlivest ock; or \n(7) any employee to the extent that such employee is exempted by \nregul ations, order, or certificate of the Secretary issued under section 214 of \nthis title; or \n(8) any employee employed in connection with the publication of any weekly, \nsemiweekly, or daily newspaper with a circulation of less than four thousand \nthe major part of which circulation is within the county where published or \ncounties contiguous thereto; or \n(9) Repealed. Pub.L.",
+        "source_file": "FairLaborStandAct",
+        "chunk_index": 85,
+        "page_number": 32,
+        "policy_layer": "federal",
+        "similarity_score": 0.2850644290447235
+      },
+      {
+        "chunk_id": "chunk_0bb19104ee8e73e8",
+        "content": "Sec. 213(c)(7)(A)(ii)\n \n(ii) In this paragraph, the term \u201cnew entrant into the \nworkforce\u201d means an individual who \n(I) is under the age of 18 and at least the age of 14, \nand \n(II) by statute or judicial order is exempt from \ncompulsory school attendance beyond the eighth grade. (B) The employment of a new entrant into the workforce under \nsubparagraph (A) shall be permitted \n(i) if the entrant is supervised by an adult relative of the \nentrant or is supervised by an adult member of the same \nreligious sect or division as the entrant; \n(ii) if the entrant does not operate or assist in the operation of \npower-driven woodworking machines; \n(iii) if the entrant is protected from wood particles or other \nflying debris within the workplace by a barrier appropriate to \nthe potential hazard of such wood particles or flying debris or \nby maintaining a sufficient distance from machinery in \noperation; and \n(iv) if the entrant is required to use personal protective \nequipment to prevent exposure to excessive levels of noise and \nsaw dust.",
+        "source_file": "FairLaborStandAct",
+        "chunk_index": 109,
+        "page_number": 42,
+        "policy_layer": "federal",
+        "similarity_score": 0.27925607562065125
+      }
+    ],
+    "state": [
+      {
+        "chunk_id": "chunk_e93e972d5477d05e",
+        "content": "This is an answer that each and every employer \nmust reach for their individual company after careful reflection and consideration. If an employer does allow its employees to carry weapons and handguns, that employer is opening itself up \nto all sorts of legal liability which didn\u2019t exist before carrying a concealed handgun was permissible (e.g., an \nemployer could be held liable if one of their employees shoots and injures or kills someone within the scope 373",
+        "source_file": "texas-guidebook-for-employers-2024",
+        "chunk_index": 3150,
+        "page_number": 386,
+        "policy_layer": "state",
+        "similarity_score": 0.4331238269805908
+      },
+      {
+        "chunk_id": "chunk_dac73d82dc1e779d",
+        "content": "\u2022 Another employee was found to have posted \npictures on his social media page of himself and \nsome non-employee buddies having a drunken \ngood time in the employer\u2019s office, after hours, \nwhen the store was supposed to be completely \nclosed. \u2022 The general principle here would be a restatement \nof the old wisdom that \u201cyour business ends where \nmy nose begins\u201d, i.e., while it is true that a person\u2019s \noff-duty activities are a person\u2019s own affair, that \nworks only as long as the person does not interfere \nwith the rights of others. In an employment context, \nemployees are free to do what they will in their \nown free time, as long as what they do does not \nadversely affect coworkers, the employer, or the \nemployer\u2019s clients or customers.",
+        "source_file": "texas-guidebook-for-employers-2024",
+        "chunk_index": 909,
+        "page_number": 88,
+        "policy_layer": "state",
+        "similarity_score": 0.397707462310791
+      },
+      {
+        "chunk_id": "chunk_ea022f7a97ac9aa8",
+        "content": "What Texas employers must do is balance the risks associated with one of their employees injuring or killing \nsomeone while doing their job against the risk of employment litigation. If an employer does decide to impose \na no weapons policy, any such policy should clearly prohibit possessing, carrying, or using any weapon on \nthe employer\u2019s premises, while performing duties for the employer off premises, or while participating in any \nemployer-sponsored activity or event. A.",
+        "source_file": "texas-guidebook-for-employers-2024",
+        "chunk_index": 3152,
+        "page_number": 387,
+        "policy_layer": "state",
+        "similarity_score": 0.38667914271354675
+      },
+      {
+        "chunk_id": "chunk_08e398075ba32468",
+        "content": "In general, \nemployees should assume that what they do while \non duty or on the company premises is not private. All employees and all of the areas listed above are \nsubject to search at any time; if an employee uses \na locker or other storage area at work, including a \nlocking desk drawer or locking cabinet, the Company \nwill either furnish the lock and keep a copy of the \nkey or combination, or else allow the employee to \nfurnish a personal lock, but the employee must give \nthe company a copy of the key or combination. The \nareas in question may be searched at any time, with \nor without the employee being present.",
+        "source_file": "texas-guidebook-for-employers-2024",
+        "chunk_index": 2903,
+        "page_number": 346,
+        "policy_layer": "state",
+        "similarity_score": 0.3834885060787201
+      },
+      {
+        "chunk_id": "chunk_11224041de561b0f",
+        "content": "Searches at Work\nWhile making searches for unauthorized weapons were discussed above, other problems potentially requiring \na workplace search include cash and inventory shortages, disappearing company or employee property, and \ncontraband items such as drugs, alcohol and knives. This is not an easy area for employers, who have to \nworry about the legality of searches, the usefulness of such measures, and their impact on employee morale. A company should not rush to start searching its workers; there are a number of legal issues to consider first.",
+        "source_file": "texas-guidebook-for-employers-2024",
+        "chunk_index": 3164,
+        "page_number": 388,
+        "policy_layer": "state",
+        "similarity_score": 0.379337340593338
+      }
+    ],
+    "company": [
+      {
+        "chunk_id": "chunk_6d1efe32260cc265",
+        "content": "4.6 Weapons  \n \nNO weapons are to be brought into the workplace for any reason. Requests for specific \nexceptions for the security and safety of the workplace should be directed to the Chief \nExecutive Officer. Atlas will not tolerate any level of violence in the workplace or in a work - \nrelated setting.",
+        "source_file": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "chunk_index": 260,
+        "page_number": 16,
+        "policy_layer": "company",
+        "similarity_score": 0.42283546924591064
+      },
+      {
+        "chunk_id": "chunk_7b995ad7a79a8cd4",
+        "content": "Every  Employee  must  adhere  to the following  principles:  \n \n\u2022 Employees should be aware of the trade embargos that may be imposed on specific \ncountries,  either  by the United  Nations  or other  countries. If a trade  embargo  applies,  it \nmeans that it is either prohibited or restricted to trade with the country to which the trade \nembargo applies. In all cases where a trade embargo is imposed, it is prohibited to assist \nclients to conduct  trade  or to transact,  either  directly  or indirectly,  with the country  under  \nembargo.",
+        "source_file": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "chunk_index": 275,
+        "page_number": 19,
+        "policy_layer": "company",
+        "similarity_score": 0.3038232624530792
+      },
+      {
+        "chunk_id": "chunk_22db74444fd77f9d",
+        "content": "\u2022 Employees  must  respect  the confidentiality  of other  people\u2019s  electronic  communications  and \ndata. We must not attempt to hack into third party systems, read other people\u2019s logins or \n\u201ccrack\u201d others\u2019 passwords, or breach computer or network security measures. \u2022 Employees may not connect incompatible equipment to the company\u2019s communication \nservices and equipment.",
+        "source_file": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "chunk_index": 217,
+        "page_number": 7,
+        "policy_layer": "company",
+        "similarity_score": 0.2946130931377411
+      },
+      {
+        "chunk_id": "chunk_922d3c1313cbc473",
+        "content": "13  \u2022 Important  litigation  information;  \n\u2022 Unannounced  dividend  information;  \n\u2022 New product  information;  \n\u2022 Contract  information;  \n\u2022 Sales  results;  and \n\u2022 Upcoming  plans  to issue  securities. Employees  are expected  to act responsibly  when  trading  securities  to ensure  that trades  are not \nmade  while in  possession  of material  non-public  information. Specifically,  the Employee should \nin any event avoid:  \n \n\u2022 buying, selling  or otherwise trading shares or other securities while being in possession of \ninsider information  \n\u2022 disclosing insider information about a company to any other person, including family \nmembers,  friends  or colleagues,  where  that information  may be  used  by the other  person  to \ntrade in the company\u2019s securities  \n\u2022 recommending or suggesting that anyone else buy, sell, retain  or otherwise trade in shares \nor other securities of any company while having insider information about the company, \nand/or  \n\u2022 providing access to insider information when it does not meet the strict need -to-know \nrequirement.",
+        "source_file": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "chunk_index": 246,
+        "page_number": 13,
+        "policy_layer": "company",
+        "similarity_score": 0.2928241491317749
+      },
+      {
+        "chunk_id": "chunk_b2bf3de58b9f9813",
+        "content": "4.5 Workplace  Safety  & Health  \n \nWe are committed to providing a safe and clean work environment for the wellbeing of all our \nEmployees. Everyone has a responsibility to comply with all applicable laws and regulations regarding the \nsafe design, construction, maintenance and operation of our facilities. It is the responsibility  of our Employees  to perform  their work  and to conduct  our operations  in a \nsafe manner.",
+        "source_file": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "chunk_index": 259,
+        "page_number": 16,
+        "policy_layer": "company",
+        "similarity_score": 0.26810744404792786
+      }
+    ],
+    "summary": {
+      "total_results": 15,
+      "has_federal": true,
+      "has_state": true,
+      "has_company": true
     }
-  ]
+  }
 }

@@ -1,6 +1,6 @@
 """
-Simple Ranker Component
-Just returns the top-K results from retrieval
+Simple Ranker Component with Hierarchical Policy Layer Business Logic
+Just returns the top-K results from retrieval with hierarchical preference
 """
 
 from typing import List, Dict
@@ -10,7 +10,7 @@ from src.retrieval.retrieval import SimpleRetriever
 
 class SimpleRanker:
     """
-    Simple Ranker - just returns top-K results
+    Simple Ranker - returns top-K results with hierarchical policy layer support
     """
     
     def __init__(self, retriever: SimpleRetriever):
@@ -25,7 +25,7 @@ class SimpleRanker:
     
     def get_top_k(self, query: str, top_k: int = 5) -> List[Dict]:
         """
-        Get top-K most similar chunks for a query
+        Get top-K most similar chunks for a query (non-hierarchical)
         
         Args:
             query: Input query text
@@ -45,6 +45,55 @@ class SimpleRanker:
             
         except Exception as e:
             logger.error(f"Error getting top-k results: {str(e)}")
+            raise
+    
+    def get_top_k_hierarchical(self, query: str, top_k_per_layer: int = 5) -> Dict[str, List[Dict]]:
+        """
+        Get top-K results from each policy layer hierarchically
+        
+        Hierarchical precedence: Federal > State > Company
+        If a federal violation is found, it takes precedence regardless of state or company policies.
+        
+        Args:
+            query: Input query text
+            top_k_per_layer: Number of top results to return from each layer
+            
+        Returns:
+            Dictionary with results grouped by Prepolicy layer:
+            {
+                'federal': [...], 
+                'state': [...], 
+                'company': [...],
+                'summary': {
+                    'total_results': int,
+                    'has_federal': bool,
+                    'has_state': bool,
+                    'has_company': bool
+                }
+            }
+        """
+        try:
+            logger.info(f"Getting hierarchical top-{top_k_per_layer} results for query: '{query[:50]}...'")
+            
+            # Perform hierarchical search
+            hierarchical_results = self.retriever.search_hierarchical(query, top_k_per_layer)
+            
+            # Add summary statistics
+            hierarchical_results['summary'] = {
+                'total_results': sum(len(results) for results in hierarchical_results.values() if isinstance(results, list)),
+                'has_federal': len(hierarchical_results.get('federal', [])) > 0,
+                'has_state': len(hierarchical_results.get('state', [])) > 0,
+                'has_company': len(hierarchical_results.get('company', [])) > 0
+            }
+            
+            logger.info(f"Hierarchical results: Federal={len(hierarchical_results['federal'])}, "
+                       f"State={len(hierarchical_results['state'])}, "
+                       f"Company={len(hierarchical_results['company'])}")
+            
+            return hierarchical_results
+            
+        except Exception as e:
+            logger.error(f"Error getting hierarchical top-k results: {str(e)}")
             raise
 
 

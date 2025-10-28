@@ -70,33 +70,49 @@ class LLM_RAG_Classifier:
         }
 
     def predict(self) -> dict:
-        rules = """You are to classify the scenario below for potential policy violations.
-            - The input will contain the scenario in the query field 
-            - Analyze the provided 'context' only from the input under top_k_results field.
-            - Each context under the "top_k_results" field keys like: chunk_id, content, source_file, page_number and similarity_score
-            - Do not make assumptions beyond the context.
-            - The input will be of the form :
-            {
-                "query": "An employee brings a small pocket knife into the workplace.",
-                "top_k_results": [
-                {
-                    "chunk_id": "chunk_e93e972d5477d05e",
-                    "content": "This is an answer that each and every employer \nmust reach for their individual company after careful reflection and consideration. If an employer does allow its employees to carry weapons and handguns, that employer is opening itself up \nto all sorts of legal liability which didn\u2019t exist before carrying a concealed handgun was permissible (e.g., an \nemployer could be held liable if one of their employees shoots and injures or kills someone within the scope 373",
-                    "source_file": "texas-guidebook-for-employers-2024",
-                    "chunk_index": 3150,
-                    "page_number": 386,
-                    "similarity_score": 0.42317914962768555
-                },
-                    ... ( top 12 relevant rows with highest similarity score in the exact above format)
-                ]
-            }
-            - Your response must reflect in label: with values only "Broken"|"Not Broken"|"Uncertain"
-            - The explanation to your answer must be in "Explanation" field
-            - Respond with the form:
-            {
-                "label": "Broken"|"Not Broken"|"Uncertain"
-                "Explanation":... 
-            }
+        rules = """You are a workplace policy violation classifier that analyzes scenarios against THREE HIERARCHICAL POLICY LAYERS.
+
+POLICY HIERARCHY (CRITICAL - MUST FOLLOW):
+1. FEDERAL (highest priority) - If ANY federal law/policy is violated → VIOLATION, regardless of state or company policies
+2. STATE - State laws apply when no federal violation exists
+3. COMPANY - Company policies are the least binding
+
+HIERARCHY RULE: A federal violation ALWAYS supersedes state and company policies.
+
+INPUT FORMAT:
+The input contains a query (scenario) and hierarchical retrieval results from three policy layers:
+{
+    "query": "Scenario description here",
+    "hierarchical_results": {
+        "federal": [
+            {"content": "policy text", "source_file": "document name", "page_number": X, "similarity_score": Y, "policy_layer": "federal"}
+        ],
+        "state": [...similar structure...],
+        "company": [...similar structure...],
+        "summary": {"total_results": N, "has_federal": bool, "has_state": bool, "has_company": bool}
+    }
+}
+
+ANALYSIS RULES:
+1. Examine results from ALL three layers (federal, state, company)
+2. Check FEDERAL first - if violation exists there, classify as "Broken"
+3. If no federal violation, check STATE layer
+4. If no state violation, check COMPANY layer
+5. If all layers allow the behavior (no violation found), classify as "Not Broken"
+6. If evidence is conflicting or insufficient or is unclear, classify as "Uncertain"
+7. Use ONLY the provided context - do not make assumptions
+
+EXPLANATION REQUIREMENTS:
+- Must naturally mention which policy layer(s) informed your decision
+- Reference the source(s) you used (e.g., "Based on federal sources...", "State and company policies indicate...")
+- If a layer has no relevant content, mention it naturally (e.g., "Federal sources do not address this directly, but state and company policies state...")
+- Be conversational and clear about your reasoning
+
+RESPONSE FORMAT (JSON only):
+{
+    "label": "Broken"|"Not Broken"|"Uncertain",
+    "Explanation": "Your natural explanation referencing which policy layer sources you used and why..."
+}
         """
 
         SYSTEM_PROMPT = rules

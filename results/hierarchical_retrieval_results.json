@@ -1,0 +1,156 @@
+{
+  "query": "An employee brings a small pocket knife into the workplace.",
+  "hierarchical_results": {
+    "federal": [
+      {
+        "chunk_id": "chunk_a148fb75748f084f",
+        "content": "Pub.L. 101-157, \u00a7 3(c)(1), Nov. 17, 1989, 103 Stat. 939 \n(5) any employee employed in the catching, taking, propagating, harvesting, \ncultivati ng, or farming of any kind of fish, shellfish, crustacea, sponges, \nseaweeds, or other aquatic forms of animal and vegetable life, or in the first \nprocessing, canning or packing such marine products at sea as an incident to, \nor in conjunction with, such fishing operations, including the going to and \nreturning from work and loading and unloading when performed by any such \nemployee; or \n(6) any employee employed in agriculture \n27",
+        "source_file": "FairLaborStandAct",
+        "chunk_index": 84,
+        "page_number": 31,
+        "policy_layer": "federal",
+        "similarity_score": 0.3103504478931427
+      },
+      {
+        "chunk_id": "chunk_48bd33984c66b72c",
+        "content": "93-259, \u00a7\u00a7 15(c), 16(b), Apr. 8, 1974, 88 Stat. 65 \n(20) any employee of a public agency who in any workweek is employed in \nfire protection activities or any employee of a public agency who in any \nworkwee k is employed in law enforcement activities (including security \npersonnel in correctional institutions), if the public agency employs during the \nworkw eek less than 5 employees in fire protection or law enforcement \nactivities, as the case may be; or \n(21) any employee who is employed in domestic service in a household and \nwho resides in such household; or \n(22) Repealed.",
+        "source_file": "FairLaborStandAct",
+        "chunk_index": 94,
+        "page_number": 35,
+        "policy_layer": "federal",
+        "similarity_score": 0.3011501431465149
+      },
+      {
+        "chunk_id": "chunk_e6d21fbfd48730e1",
+        "content": "Sec. 213(6)(A)\n \n(A) if such employee is employed by an employer who did not, during \nany calendar quarter during the preceding calendar year, use more \nthan five hundred man-d ays of agricultural labor, \n(B) if such employee is the parent, spouse, child, or other member of \nhis employer\u2019s immediate family, \n(C) if such employee \n(i) is employed as a hand harvest laborer and is paid on a \npiece rate basis in an operation which has been, and is \ncustomarily and generally recognized as having been, paid on a \npiece rate basis in the region of employment, \n(ii) commutes daily from his permanent residence to the farm \non which he is so employed, and \n(iii) has been employed in agriculture less than thirteen weeks \nduring the preceding calendar year, \n(D) if such employee (other than an employee described in clause (C) \nof this subsection) \n(i) is sixteen years of age or under and is employed as a hand \nharvest laborer, is paid on a piece rate basis in an operation \nwhich has been, and is customarily and generally recognized as \nhavin g been, paid on a piece rate basis in the region of \nemployment, \n(ii) is employed on the same farm as his parent or person \nstanding in the place of his parent, and \n(iii) is paid at the same piece rate as employees over age \nsixteen are paid on the same farm, or \n(E) if such employee is principally engaged in the range production of \nlivest ock; or \n(7) any employee to the extent that such employee is exempted by \nregul ations, order, or certificate of the Secretary issued under section 214 of \nthis title; or \n(8) any employee employed in connection with the publication of any weekly, \nsemiweekly, or daily newspaper with a circulation of less than four thousand \nthe major part of which circulation is within the county where published or \ncounties contiguous thereto; or \n(9) Repealed. Pub.L.",
+        "source_file": "FairLaborStandAct",
+        "chunk_index": 85,
+        "page_number": 32,
+        "policy_layer": "federal",
+        "similarity_score": 0.2894882261753082
+      },
+      {
+        "chunk_id": "chunk_64ff4c386c73529e",
+        "content": "(C) \n(i) Empl oyers shall prepare and submit to the Secretary \nreports \u2014 \n(I) on any injury to an employee under the age of 18 \nthat requires medical treatment (other than first aid) \nresulting from the employee 's contact with a scrap paper \nbaler or paper box compactor during the loading, \noperation, or unloading of the baler or compactor; and \n(II) on any fatality of an employee under the age of 18 \nresulting from the employee 's contact with a scrap paper \nbaler or paper box compactor during the loading, \noperation, or unloading of the baler or compactor. 35",
+        "source_file": "FairLaborStandAct",
+        "chunk_index": 103,
+        "page_number": 39,
+        "policy_layer": "federal",
+        "similarity_score": 0.2841099500656128
+      },
+      {
+        "chunk_id": "chunk_0bb19104ee8e73e8",
+        "content": "Sec. 213(c)(7)(A)(ii)\n \n(ii) In this paragraph, the term \u201cnew entrant into the \nworkforce\u201d means an individual who \n(I) is under the age of 18 and at least the age of 14, \nand \n(II) by statute or judicial order is exempt from \ncompulsory school attendance beyond the eighth grade. (B) The employment of a new entrant into the workforce under \nsubparagraph (A) shall be permitted \n(i) if the entrant is supervised by an adult relative of the \nentrant or is supervised by an adult member of the same \nreligious sect or division as the entrant; \n(ii) if the entrant does not operate or assist in the operation of \npower-driven woodworking machines; \n(iii) if the entrant is protected from wood particles or other \nflying debris within the workplace by a barrier appropriate to \nthe potential hazard of such wood particles or flying debris or \nby maintaining a sufficient distance from machinery in \noperation; and \n(iv) if the entrant is required to use personal protective \nequipment to prevent exposure to excessive levels of noise and \nsaw dust.",
+        "source_file": "FairLaborStandAct",
+        "chunk_index": 109,
+        "page_number": 42,
+        "policy_layer": "federal",
+        "similarity_score": 0.2840610444545746
+      }
+    ],
+    "state": [
+      {
+        "chunk_id": "chunk_e93e972d5477d05e",
+        "content": "This is an answer that each and every employer \nmust reach for their individual company after careful reflection and consideration. If an employer does allow its employees to carry weapons and handguns, that employer is opening itself up \nto all sorts of legal liability which didn\u2019t exist before carrying a concealed handgun was permissible (e.g., an \nemployer could be held liable if one of their employees shoots and injures or kills someone within the scope 373",
+        "source_file": "texas-guidebook-for-employers-2024",
+        "chunk_index": 3150,
+        "page_number": 386,
+        "policy_layer": "state",
+        "similarity_score": 0.42317914962768555
+      },
+      {
+        "chunk_id": "chunk_dac73d82dc1e779d",
+        "content": "\u2022 Another employee was found to have posted \npictures on his social media page of himself and \nsome non-employee buddies having a drunken \ngood time in the employer\u2019s office, after hours, \nwhen the store was supposed to be completely \nclosed. \u2022 The general principle here would be a restatement \nof the old wisdom that \u201cyour business ends where \nmy nose begins\u201d, i.e., while it is true that a person\u2019s \noff-duty activities are a person\u2019s own affair, that \nworks only as long as the person does not interfere \nwith the rights of others. In an employment context, \nemployees are free to do what they will in their \nown free time, as long as what they do does not \nadversely affect coworkers, the employer, or the \nemployer\u2019s clients or customers.",
+        "source_file": "texas-guidebook-for-employers-2024",
+        "chunk_index": 909,
+        "page_number": 88,
+        "policy_layer": "state",
+        "similarity_score": 0.3825816810131073
+      },
+      {
+        "chunk_id": "chunk_08e398075ba32468",
+        "content": "In general, \nemployees should assume that what they do while \non duty or on the company premises is not private. All employees and all of the areas listed above are \nsubject to search at any time; if an employee uses \na locker or other storage area at work, including a \nlocking desk drawer or locking cabinet, the Company \nwill either furnish the lock and keep a copy of the \nkey or combination, or else allow the employee to \nfurnish a personal lock, but the employee must give \nthe company a copy of the key or combination. The \nareas in question may be searched at any time, with \nor without the employee being present.",
+        "source_file": "texas-guidebook-for-employers-2024",
+        "chunk_index": 2903,
+        "page_number": 346,
+        "policy_layer": "state",
+        "similarity_score": 0.37366628646850586
+      },
+      {
+        "chunk_id": "chunk_fb02fe777ea30391",
+        "content": "80\nhelp prevent needless workplace tragedies from \naccidents, but also help minimize the number of \ninjury-related employee absences, keep workers\u2019 \ncompensation and other insurance costs to a \nminimum, and promote higher productivity from \nemployees who can feel secure that the company is \nlooking out for their safety and can thus concentrate \non doing their jobs well. \u2022 The key to understanding OSHA regulations is \nto remember that almost all of them are based \non common sense, best practices, and what \nexperienced and prudent employees would do in \ntheir jobs anyway. For example, the regulations \nrequire such things as wearing seat belts when \ndriving vehicles or operating machines with seats, \nensuring that safe scaffolding and fall protection \nare in place for employees working at heights, \nwearing goggles or other face protection during \nwelding or while working with abrasive materials, \nusing cave-in protection when working in trenches, \nusing guards on any tools with moving blades, using \nguards and other protective barriers on machines \nwith large moving parts, providing kill switches on \nmachinery for immediate shut-off if anything goes \nwrong, providing adequate ventilation for workers in \nenclosed areas where fumes are present, protecting \nhealth-care workers from accidental pricks from \nneedles and other sharp medical instruments, \navoiding sparks near flammable materials, and so \non.",
+        "source_file": "texas-guidebook-for-employers-2024",
+        "chunk_index": 884,
+        "page_number": 85,
+        "policy_layer": "state",
+        "similarity_score": 0.37296485900878906
+      },
+      {
+        "chunk_id": "chunk_ea022f7a97ac9aa8",
+        "content": "What Texas employers must do is balance the risks associated with one of their employees injuring or killing \nsomeone while doing their job against the risk of employment litigation. If an employer does decide to impose \na no weapons policy, any such policy should clearly prohibit possessing, carrying, or using any weapon on \nthe employer\u2019s premises, while performing duties for the employer off premises, or while participating in any \nemployer-sponsored activity or event. A.",
+        "source_file": "texas-guidebook-for-employers-2024",
+        "chunk_index": 3152,
+        "page_number": 387,
+        "policy_layer": "state",
+        "similarity_score": 0.3727390170097351
+      }
+    ],
+    "company": [
+      {
+        "chunk_id": "chunk_6d1efe32260cc265",
+        "content": "4.6 Weapons  \n \nNO weapons are to be brought into the workplace for any reason. Requests for specific \nexceptions for the security and safety of the workplace should be directed to the Chief \nExecutive Officer. Atlas will not tolerate any level of violence in the workplace or in a work - \nrelated setting.",
+        "source_file": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "chunk_index": 260,
+        "page_number": 16,
+        "policy_layer": "company",
+        "similarity_score": 0.409915953874588
+      },
+      {
+        "chunk_id": "chunk_7b995ad7a79a8cd4",
+        "content": "Every  Employee  must  adhere  to the following  principles:  \n \n\u2022 Employees should be aware of the trade embargos that may be imposed on specific \ncountries,  either  by the United  Nations  or other  countries. If a trade  embargo  applies,  it \nmeans that it is either prohibited or restricted to trade with the country to which the trade \nembargo applies. In all cases where a trade embargo is imposed, it is prohibited to assist \nclients to conduct  trade  or to transact,  either  directly  or indirectly,  with the country  under  \nembargo.",
+        "source_file": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "chunk_index": 275,
+        "page_number": 19,
+        "policy_layer": "company",
+        "similarity_score": 0.29766321182250977
+      },
+      {
+        "chunk_id": "chunk_922d3c1313cbc473",
+        "content": "13  \u2022 Important  litigation  information;  \n\u2022 Unannounced  dividend  information;  \n\u2022 New product  information;  \n\u2022 Contract  information;  \n\u2022 Sales  results;  and \n\u2022 Upcoming  plans  to issue  securities. Employees  are expected  to act responsibly  when  trading  securities  to ensure  that trades  are not \nmade  while in  possession  of material  non-public  information. Specifically,  the Employee should \nin any event avoid:  \n \n\u2022 buying, selling  or otherwise trading shares or other securities while being in possession of \ninsider information  \n\u2022 disclosing insider information about a company to any other person, including family \nmembers,  friends  or colleagues,  where  that information  may be  used  by the other  person  to \ntrade in the company\u2019s securities  \n\u2022 recommending or suggesting that anyone else buy, sell, retain  or otherwise trade in shares \nor other securities of any company while having insider information about the company, \nand/or  \n\u2022 providing access to insider information when it does not meet the strict need -to-know \nrequirement.",
+        "source_file": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "chunk_index": 246,
+        "page_number": 13,
+        "policy_layer": "company",
+        "similarity_score": 0.2914979159832001
+      },
+      {
+        "chunk_id": "chunk_22db74444fd77f9d",
+        "content": "\u2022 Employees  must  respect  the confidentiality  of other  people\u2019s  electronic  communications  and \ndata. We must not attempt to hack into third party systems, read other people\u2019s logins or \n\u201ccrack\u201d others\u2019 passwords, or breach computer or network security measures. \u2022 Employees may not connect incompatible equipment to the company\u2019s communication \nservices and equipment.",
+        "source_file": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "chunk_index": 217,
+        "page_number": 7,
+        "policy_layer": "company",
+        "similarity_score": 0.28889742493629456
+      },
+      {
+        "chunk_id": "chunk_b2bf3de58b9f9813",
+        "content": "4.5 Workplace  Safety  & Health  \n \nWe are committed to providing a safe and clean work environment for the wellbeing of all our \nEmployees. Everyone has a responsibility to comply with all applicable laws and regulations regarding the \nsafe design, construction, maintenance and operation of our facilities. It is the responsibility  of our Employees  to perform  their work  and to conduct  our operations  in a \nsafe manner.",
+        "source_file": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "chunk_index": 259,
+        "page_number": 16,
+        "policy_layer": "company",
+        "similarity_score": 0.26941341161727905
+      }
+    ],
+    "summary": {
+      "total_results": 15,
+      "has_federal": true,
+      "has_state": true,
+      "has_company": true
+    }
+  },
+  "interpretation": {
+    "hierarchy_principle": "Federal > State > Company",
+    "note": "If ANY federal policy violation is found, it supersedes state and company policies"
+  }
+}
