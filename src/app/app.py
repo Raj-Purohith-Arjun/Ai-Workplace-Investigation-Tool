@@ -22,8 +22,10 @@ def get_ranker():
 
 def run_pipeline(query: str, top_k: int = 5):
     ranker = get_ranker()
-    results = ranker.get_top_k(query, top_k=top_k)
-    output_data = {"query": query, "top_k_results": results}
+    
+    # Use hierarchical retrieval
+    hierarchical_results = ranker.get_top_k_hierarchical(query, top_k_per_layer=top_k)
+    output_data = {"query": query, "hierarchical_results": hierarchical_results}
 
     # Ensure results dir
     os.makedirs("results", exist_ok=True)
@@ -44,14 +46,63 @@ def render_message(role: str, content: str):
         st.markdown(f"<span class='{prefix_class}'>{prefix}</span> {content}", unsafe_allow_html=True)
 
 
-def render_references(results: list):
-    with st.expander("Citations"):
-        for i, item in enumerate(results, 1):
-            st.markdown(f"**Result {i}**")
-            st.markdown(f"- Source: `{item.get('source_file', '')}`")
-            st.markdown(f"- Page: `{item.get('page_number', '')}`")
-            st.code(item.get("content", ""))
-            st.divider()
+def render_references(result_json: dict):
+    """Render citations grouped by policy layer"""
+    
+    # Check if hierarchical results exist
+    if "hierarchical_results" in result_json:
+        hierarchical_results = result_json["hierarchical_results"]
+        
+        with st.expander("Citations (Grouped by Policy Layer)", expanded=False):
+            st.markdown("### 🔴 Federal Layer (Highest Priority)")
+            st.markdown("*Federal laws take precedence over state and company policies*")
+            federal_results = hierarchical_results.get("federal", [])
+            if federal_results:
+                for i, item in enumerate(federal_results, 1):
+                    st.markdown(f"**Federal #{i}** - Score: {item.get('similarity_score', 0):.3f}")
+                    st.markdown(f"- Source: `{item.get('source_file', '')}`")
+                    st.markdown(f"- Page: `{item.get('page_number', '')}`")
+                    st.code(item.get("content", ""))
+                    st.divider()
+            else:
+                st.info("No federal policy matches found.")
+            
+            st.markdown("### 🔵 State Layer")
+            st.markdown("*State laws apply when no federal violation exists*")
+            state_results = hierarchical_results.get("state", [])
+            if state_results:
+                for i, item in enumerate(state_results, 1):
+                    st.markdown(f"**State #{i}** - Score: {item.get('similarity_score', 0):.3f}")
+                    st.markdown(f"- Source: `{item.get('source_file', '')}`")
+                    st.markdown(f"- Page: `{item.get('page_number', '')}`")
+                    st.code(item.get("content", ""))
+                    st.divider()
+            else:
+                st.info("No state policy matches found.")
+            
+            st.markdown("### 🟢 Company Layer")
+            st.markdown("*Company policies are the least binding*")
+            company_results = hierarchical_results.get("company", [])
+            if company_results:
+                for i, item in enumerate(company_results, 1):
+                    st.markdown(f"**Company #{i}** - Score: {item.get('similarity_score', 0):.3f}")
+                    st.markdown(f"- Source: `{item.get('source_file', '')}`")
+                    st.markdown(f"- Page: `{item.get('page_number', '')}`")
+                    st.code(item.get("content", ""))
+                    st.divider()
+            else:
+                st.info("No company policy matches found.")
+    
+    else:
+        # Fallback for non-hierarchical results (backward compatibility)
+        results = result_json.get("top_k_results", [])
+        with st.expander("Citations"):
+            for i, item in enumerate(results, 1):
+                st.markdown(f"**Result {i}**")
+                st.markdown(f"- Source: `{item.get('source_file', '')}`")
+                st.markdown(f"- Page: `{item.get('page_number', '')}`")
+                st.code(item.get("content", ""))
+                st.divider()
 
 
 def main():
@@ -124,8 +175,8 @@ def main():
         st.session_state.messages.append({"role": "assistant", "content": assistant_md})
         render_message("assistant", assistant_md)
 
-        # References only (no full JSON expander)
-        render_references(result_json.get("top_k_results", []))
+        # References grouped by policy layer
+        render_references(result_json)
 
 
 if __name__ == "__main__":

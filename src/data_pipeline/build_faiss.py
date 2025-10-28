@@ -39,6 +39,7 @@ class Chunk:
     source_file: str
     chunk_index: int
     page_number: int
+    policy_layer: str  # NEW: "federal", "state", or "company"
     metadata: Dict
     
     def to_dict(self) -> Dict:
@@ -49,6 +50,7 @@ class Chunk:
             'source_file': self.source_file,
             'chunk_index': self.chunk_index,
             'page_number': self.page_number,
+            'policy_layer': self.policy_layer,  # NEW
             # 'metadata': self._serialize_metadata(self.metadata)
         }
     
@@ -111,6 +113,16 @@ class FAISSBuilder:
             # Global chunk counter
             self._global_chunk_counter = 0
             
+            # Policy layer mapping based on file names
+            self.policy_layer_mapping = {
+                'fairlabor': 'federal',
+                'fairlaborstandact': 'federal',
+                'texas': 'state',
+                'texas_le': 'state',
+                'atlas': 'company',
+                'atlas-renewable-energy-code-of-conduct': 'company',
+            }
+            
             # Legal patterns for enhanced chunking
             self.legal_patterns = {
                 'statutes': r'(?i)(?:tex\.|texas)\s+(?:labor|gov\'?t|health|educ|civ|pen)\s+code\s+§\s*[\d.]+[a-z]*(?:\([a-z0-9]+\))?',
@@ -170,10 +182,31 @@ class FAISSBuilder:
         
         return self
     
+    def _determine_policy_layer(self, file_name: str) -> str:
+        """Determine policy layer based on file name"""
+        try:
+            file_name_lower = file_name.lower().replace('-', '').replace('_', '')
+            
+            for key, layer in self.policy_layer_mapping.items():
+                if key in file_name_lower:
+                    logger.debug(f"File '{file_name}' mapped to policy layer: {layer}")
+                    return layer
+            
+            # Default to state if unclear
+            logger.warning(f"Could not determine policy layer for '{file_name}', defaulting to 'state'")
+            return 'state'
+            
+        except Exception as e:
+            logger.error(f"Error determining policy layer: {str(e)}")
+            return 'state'
+    
     def _process_document(self, file_name: str) -> List[Chunk]:
         """Process a single preprocessed document with page numbers"""
         try:
             chunks = []
+            
+            # Determine policy layer for this document
+            policy_layer = self._determine_policy_layer(file_name)
             
             # Load paragraphs with page numbers
             paragraphs_file = os.path.join(self.processed_data_dir, "paragraphs", f"{file_name}.csv")
@@ -210,7 +243,7 @@ class FAISSBuilder:
                 if len(str(paragraph).split()) > self.chunk_size:
                     sub_chunks = self._split_long_paragraph(
                         str(paragraph), idx, file_name, legal_metadata, 
-                        chunk_type, doc_metadata, page_number
+                        chunk_type, doc_metadata, page_number, policy_layer
                     )
                     chunks.extend(sub_chunks)
                 else:
@@ -230,6 +263,7 @@ class FAISSBuilder:
                         source_file=file_name,
                         chunk_index=self._global_chunk_counter,
                         page_number=page_number,
+                        policy_layer=policy_layer,  # NEW
                         metadata=metadata
                     )
                     
@@ -244,7 +278,7 @@ class FAISSBuilder:
     
     def _split_long_paragraph(self, paragraph: str, para_idx: int, source_file: str, 
                              legal_metadata: Dict, chunk_type: str, doc_metadata: Dict,
-                             page_number: Optional[int] = None) -> List[Chunk]:
+                             page_number: Optional[int] = None, policy_layer: str = "state") -> List[Chunk]:
         """Split long paragraphs into overlapping chunks, preserving page number"""
         try:
             chunks = []
@@ -288,6 +322,7 @@ class FAISSBuilder:
                         source_file=source_file,
                         chunk_index=self._global_chunk_counter,
                         page_number=page_number,
+                        policy_layer=policy_layer,  # NEW
                         metadata=metadata
                     )
                     
@@ -343,6 +378,7 @@ class FAISSBuilder:
                     source_file=source_file,
                     chunk_index=self._global_chunk_counter,
                     page_number=page_number,
+                    policy_layer=policy_layer,  # NEW
                     metadata=metadata
                 )
                 
@@ -487,6 +523,7 @@ class FAISSBuilder:
                     'source_file': chunk.source_file,
                     'chunk_index': chunk.chunk_index,
                     'page_number': chunk.page_number,  # Added
+                    'policy_layer': chunk.policy_layer,  # NEW
                     'chunk_type': chunk.metadata.get('chunk_type', 'general'),
                     'has_statutes': len(chunk.metadata.get('legal_entities', {}).get('statutes', [])) > 0,
                     'has_cases': len(chunk.metadata.get('legal_entities', {}).get('case_citations', [])) > 0,
