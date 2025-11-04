@@ -150,5 +150,38 @@
     }
   },
   "label": "Broken",
-  "Explanation": "Federal sources do not directly address the issue of bringing a pocket knife into the workplace. However, state policies indicate that employers in Texas must carefully consider the risks associated with allowing weapons, including knives, in the workplace. Specifically, Texas state guidelines suggest that employers can impose a no-weapons policy to mitigate legal liabilities and ensure workplace safety. Furthermore, the company policy from Atlas Renewable Energy explicitly prohibits bringing any weapons into the workplace for any reason. Therefore, based on the state and company policies, bringing a pocket knife into the workplace violates the established rules, classifying this scenario as 'Broken'."
+  "Explanation": "The action constitutes a policy violation because the company has a strict prohibition against bringing weapons into the workplace. Federal sources reviewed do not address the possession of pocket knives or general weapons in a private workplace setting. State policy confirms that employers have the discretion to impose a 'no weapons policy' to balance risks and liability (based on content discussing employer-imposed policies and the prohibition of weapons on premises). The company's specific policy explicitly states, 'NO weapons are to be brought into the workplace for any reason,' which covers the employee bringing a pocket knife.",
+  "filtered_citations": {
+    "federal": [],
+    "state": [
+      {
+        "chunk_id": "chunk_ea022f7a97ac9aa8",
+        "content": "What Texas employers must do is balance the risks associated with one of their employees injuring or killing \nsomeone while doing their job against the risk of employment litigation. If an employer does decide to impose \na no weapons policy, any such policy should clearly prohibit possessing, carrying, or using any weapon on \nthe employer’s premises, while performing duties for the employer off premises, or while participating in any \nemployer-sponsored activity or event. A.",
+        "source_file": "texas-guidebook-for-employers-2024",
+        "chunk_index": 3152,
+        "page_number": 387,
+        "policy_layer": "state",
+        "similarity_score": 0.38667914271354675,
+        "citation_reason": "This state source confirms that employers are permitted to impose a 'no weapons policy' that clearly prohibits possessing or carrying any weapon on the employer’s premises, validating the company's authority to enforce chunk_6d1efe32260cc265."
+      }
+    ],
+    "company": [
+      {
+        "chunk_id": "chunk_6d1efe32260cc265",
+        "content": "4.6 Weapons  \n \nNO weapons are to be brought into the workplace for any reason. Requests for specific \nexceptions for the security and safety of the workplace should be directed to the Chief \nExecutive Officer. Atlas will not tolerate any level of violence in the workplace or in a work - \nrelated setting.",
+        "source_file": "Atlas-Renewable-Energy-Code-of-Conduct",
+        "chunk_index": 260,
+        "page_number": 16,
+        "policy_layer": "company",
+        "similarity_score": 0.42283546924591064,
+        "citation_reason": "This company policy explicitly prohibits all weapons from being brought into the workplace, directly classifying the employee's action as a violation."
+      }
+    ],
+    "summary": {
+      "total_results": 2,
+      "has_federal": false,
+      "has_state": true,
+      "has_company": true
+    }
+  }
 }

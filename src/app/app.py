@@ -4,20 +4,34 @@ import sys
 import json
 import streamlit as st
 from functools import lru_cache
+from dotenv import load_dotenv
 
-# Ensure project root is on sys.path so `src` imports work when run via Streamlit
+# Load environment variables from .env file
+# Ensure we load from the project root directory
 CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 PROJECT_ROOT = os.path.dirname(os.path.dirname(CURRENT_DIR))
+ENV_PATH = os.path.join(PROJECT_ROOT, ".env")
+load_dotenv(ENV_PATH)
+
+# Ensure project root is on sys.path so `src` imports work when run via Streamlit
 if PROJECT_ROOT not in sys.path:
     sys.path.insert(0, PROJECT_ROOT)
 
-from src.retrieval.ranker import create_ranker
-from src.model_script.llm_classifier import llm_predict_from_object
+# Import only when needed to avoid loading models at startup
+# This prevents segmentation faults during Streamlit initialization
 
 
-@lru_cache(maxsize=1)
+@st.cache_resource
 def get_ranker():
+    """Lazily initialize ranker - only loads when first called"""
+    from src.retrieval.ranker import create_ranker
     return create_ranker()
+
+
+def get_llm_classifier():
+    """Helper to import LLM classifier when needed"""
+    from src.model_script.llm_classifier import llm_predict_from_object
+    return llm_predict_from_object
 
 
 def run_pipeline(query: str, top_k: int = 5):
@@ -32,7 +46,8 @@ def run_pipeline(query: str, top_k: int = 5):
     with open("results/retrieval_results.json", "w") as f:
         json.dump(output_data, f, indent=2)
 
-    llm_result = llm_predict_from_object(output_data, "results")
+    llm_predict = get_llm_classifier()
+    llm_result = llm_predict(output_data, "results")
     with open("results/retrieval_results_llm.json") as f:
         final_json = json.load(f)
     return final_json
@@ -47,62 +62,64 @@ def render_message(role: str, content: str):
 
 
 def render_references(result_json: dict):
-    """Render citations grouped by policy layer"""
+    """Render citations grouped by policy layer - only show cited sources"""
     
-    # Check if hierarchical results exist
-    if "hierarchical_results" in result_json:
+    # Check for filtered citations first (LLM-used sources)
+    if "filtered_citations" in result_json:
+        hierarchical_results = result_json["filtered_citations"]
+        citation_header = "Cited Sources (Used by LLM)"
+    elif "hierarchical_results" in result_json:
         hierarchical_results = result_json["hierarchical_results"]
-        
-        with st.expander("Citations (Grouped by Policy Layer)", expanded=False):
-            st.markdown("### 🔴 Federal Layer (Highest Priority)")
-            st.markdown("*Federal laws take precedence over state and company policies*")
-            federal_results = hierarchical_results.get("federal", [])
-            if federal_results:
-                for i, item in enumerate(federal_results, 1):
-                    st.markdown(f"**Federal #{i}** - Score: {item.get('similarity_score', 0):.3f}")
-                    st.markdown(f"- Source: `{item.get('source_file', '')}`")
-                    st.markdown(f"- Page: `{item.get('page_number', '')}`")
-                    st.code(item.get("content", ""))
-                    st.divider()
-            else:
-                st.info("No federal policy matches found.")
-            
-            st.markdown("### 🔵 State Layer")
-            st.markdown("*State laws apply when no federal violation exists*")
-            state_results = hierarchical_results.get("state", [])
-            if state_results:
-                for i, item in enumerate(state_results, 1):
-                    st.markdown(f"**State #{i}** - Score: {item.get('similarity_score', 0):.3f}")
-                    st.markdown(f"- Source: `{item.get('source_file', '')}`")
-                    st.markdown(f"- Page: `{item.get('page_number', '')}`")
-                    st.code(item.get("content", ""))
-                    st.divider()
-            else:
-                st.info("No state policy matches found.")
-            
-            st.markdown("### 🟢 Company Layer")
-            st.markdown("*Company policies are the least binding*")
-            company_results = hierarchical_results.get("company", [])
-            if company_results:
-                for i, item in enumerate(company_results, 1):
-                    st.markdown(f"**Company #{i}** - Score: {item.get('similarity_score', 0):.3f}")
-                    st.markdown(f"- Source: `{item.get('source_file', '')}`")
-                    st.markdown(f"- Page: `{item.get('page_number', '')}`")
-                    st.code(item.get("content", ""))
-                    st.divider()
-            else:
-                st.info("No company policy matches found.")
-    
+        citation_header = "All Retrieved Sources"
     else:
-        # Fallback for non-hierarchical results (backward compatibility)
-        results = result_json.get("top_k_results", [])
-        with st.expander("Citations"):
-            for i, item in enumerate(results, 1):
-                st.markdown(f"**Result {i}**")
+        st.info("No citation data available")
+        return
+    
+    with st.expander(citation_header, expanded=False):
+        st.markdown("### 🔴 Federal Layer (Highest Priority)")
+        st.markdown("*Federal laws take precedence over state and company policies*")
+        federal_results = hierarchical_results.get("federal", [])
+        if federal_results:
+            for i, item in enumerate(federal_results, 1):
+                st.markdown(f"**Federal #{i}** - Score: {item.get('similarity_score', 0):.3f}")
                 st.markdown(f"- Source: `{item.get('source_file', '')}`")
                 st.markdown(f"- Page: `{item.get('page_number', '')}`")
+                if item.get('citation_reason'):
+                    st.markdown(f"- *Why cited: {item.get('citation_reason')}*")
                 st.code(item.get("content", ""))
                 st.divider()
+        else:
+            st.info("No federal policy matches found.")
+        
+        st.markdown("### 🔵 State Layer")
+        st.markdown("*State laws apply when no federal violation exists*")
+        state_results = hierarchical_results.get("state", [])
+        if state_results:
+            for i, item in enumerate(state_results, 1):
+                st.markdown(f"**State #{i}** - Score: {item.get('similarity_score', 0):.3f}")
+                st.markdown(f"- Source: `{item.get('source_file', '')}`")
+                st.markdown(f"- Page: `{item.get('page_number', '')}`")
+                if item.get('citation_reason'):
+                    st.markdown(f"- *Why cited: {item.get('citation_reason')}*")
+                st.code(item.get("content", ""))
+                st.divider()
+        else:
+            st.info("No state policy matches found.")
+        
+        st.markdown("### 🟢 Company Layer")
+        st.markdown("*Company policies are the least binding*")
+        company_results = hierarchical_results.get("company", [])
+        if company_results:
+            for i, item in enumerate(company_results, 1):
+                st.markdown(f"**Company #{i}** - Score: {item.get('similarity_score', 0):.3f}")
+                st.markdown(f"- Source: `{item.get('source_file', '')}`")
+                st.markdown(f"- Page: `{item.get('page_number', '')}`")
+                if item.get('citation_reason'):
+                    st.markdown(f"- *Why cited: {item.get('citation_reason')}*")
+                st.code(item.get("content", ""))
+                st.divider()
+        else:
+            st.info("No company policy matches found.")
 
 
 def main():
@@ -138,8 +155,8 @@ def main():
     """, unsafe_allow_html=True)
 
     # API key guard
-    if not (os.environ.get("OPENAI_API_KEY") or os.environ.get("XAI_API_KEY")):
-        st.warning("Set OPENAI_API_KEY or XAI_API_KEY in your environment to enable LLM classification.")
+    if not (os.environ.get("OPENAI_API_KEY") or os.environ.get("XAI_API_KEY") or os.environ.get("GEMINI_API_KEY")):
+        st.warning("Set OPENAI_API_KEY, XAI_API_KEY, or GEMINI_API_KEY in your environment to enable LLM classification.")
 
     if "messages" not in st.session_state:
         st.session_state.messages = []

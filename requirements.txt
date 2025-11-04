@@ -47,6 +47,7 @@ requests>=2.32.3
 
 # OpenAI and XAI clients
 openai
+google-generativeai>=0.3.0
 
 # Logging
 loguru
