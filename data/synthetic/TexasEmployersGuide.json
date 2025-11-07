@@ -1,0 +1,2327 @@
+[
+  {
+    "id": "TX_GUIDE_001",
+    "scenario_text": "A manager wants to hire a temporary worker for a 3-month project. He tells HR he wants to classify the worker as 'contract labor' to avoid dealing with 'new hire paperwork' and potential unemployment claims. The worker will be using a company laptop, working a fixed 8-5 schedule, and be supervised by the manager, just like other employees.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The proposed 'contract labor' agreement", "Job description for the role", "Communications from the manager", "Worker classification test guidelines"],
+    "citations": [
+      {
+        "text": "do not try to avoid payroll taxes, new hire paperwork, or unemployment claims by classifying temporary workers as 'contract labor'.",
+        "page_number": 7,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_002",
+    "scenario_text": "An employee, Sarah, filed a formal complaint with HR last week about a potential safety hazard in the warehouse. Today, her supervisor gave her a written warning for 'having a negative attitude' during a team meeting. Sarah has no prior disciplinary actions in her file and her performance reviews have always been 'meets expectations' or higher.",
+    "alleged_issue": "Retaliation",
+    "label": "broken",
+    "evidence_needed": ["Copy of the safety complaint", "The written warning for 'negative attitude'", "Sarah's past performance reviews", "Witness statements from the team meeting"],
+    "citations": [
+      {
+        "text": "never retaliate against an employee for reporting safety hazards, workplace discrimination, or other potential employment law compliance issues.",
+        "page_number": 7,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_003",
+    "scenario_text": "An employee in the field broke a $400 piece of company equipment. His manager informed him the cost would be taken out of his next paycheck. The employee's paystub shows a $400 deduction for 'Damaged Equipment.' The employee states he never signed anything authorizing this specific deduction.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The employee's paystub", "The employee's written wage agreement", "Any company policy on equipment damage", "Statement from the manager"],
+    "citations": [
+      {
+        "text": "get specific written authorization for any wage deductions that are not ordered by a court or required or specifically authorized by a law.",
+        "page_number": 7,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_004",
+    "scenario_text": "A manager wants to create a new 'Team Lead' position. The employee would perform all the same non-exempt duties as their coworkers but would also spend about 10 hours a week helping with scheduling. To avoid paying overtime, the manager wants to classify the employee as exempt and pay them a salary of $50,000. The role has no authority to hire, fire, or make significant managerial decisions.",
+    "alleged_issue": "Overtime",
+    "label": "broken",
+    "evidence_needed": ["The proposed job description for 'Team Lead'", "FLSA duties test for exemption", "The manager's request for the salaried position", "Payroll records of similarly situated employees"],
+    "citations": [
+      {
+        "text": "Unless an employee is clearly, absolutely, and undoubtedly in an overtime exemption category, do not pay on a salary basis, but rather pay an hourly or performance-based rate.",
+        "page_number": 7,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_005",
+    "scenario_text": "A manager gave an employee, David, a final written warning for violating the attendance policy. David complains that another employee, Mark, on the same team and with the same manager, has an identical attendance record but has only received a verbal warning. The manager claims he 'cut Mark a break' because Mark is a more senior employee, even though the policy makes no distinction for seniority.",
+    "alleged_issue": "Discrimination",
+    "label": "uncertain",
+    "evidence_needed": ["Attendance records for David and Mark", "Disciplinary documentation for both employees", "The company's official attendance policy", "Statements from the manager"],
+    "citations": [
+      {
+        "text": "treat employees fairly and consistently according to known, job-related rules and standards... and avoid exceptions whenever possible.",
+        "page_number": 7,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_006",
+    "scenario_text": "A company terminated an employee for repeated policy violations. The employee has now filed for unemployment benefits. The manager wants to appeal the claim but has no documentation of the violations. He admits he only gave the employee verbal warnings and never followed the company's progressive discipline policy in writing.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["The employee's personnel file", "The unemployment claim notice", "The company's progressive discipline policy", "Statements from the manager"],
+    "citations": [
+      {
+        "text": "In handling unemployment claims... present clear documentation of warnings, policies, and other relevant facts.",
+        "page_number": 7,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_007",
+    "scenario_text": "An employee asked his manager for a $150 pay advance. The manager gave the employee $150 in cash from his own wallet and said, 'Just pay me back on payday.' There is no written receipt or repayment agreement. The employee did not pay the money back, and the manager is now asking HR to deduct the $150 from the employee's next paycheck.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Statement from the manager", "Statement from the employee", "The employee's paystub", "Company policy on wage advances"],
+    "citations": [
+      {
+        "text": "Never loan or advance money to an employee without getting a signed, written receipt and repayment agreement from the employee.",
+        "page_number": 7,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_008",
+    "scenario_text": "A manager promoted an employee, Bill, to a new lead role. Another employee, Jane, complains that she was more qualified and has higher performance scores. Jane claims the manager is biased because he and Bill are on the same after-work bowling team. The manager's formal justification for the promotion was that Bill was 'a better job-related fit' for the role's leadership components.",
+    "alleged_issue": "Discrimination",
+    "label": "uncertain",
+    "evidence_needed": ["Performance reviews for Jane and Bill", "The job description for the lead role", "The manager's written promotion justification", "Statements from other team members"],
+    "citations": [
+      {
+        "text": "keep everything as fair, job-related, and consistent as possible...",
+        "page_number": 7,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_009",
+    "scenario_text": "A new employee, Linda, started work on March 1st. On her first day, the HR department had her complete all new hire forms, including her W-4 and I-9. On March 5th, the HR coordinator electronically submitted Linda's information to the Texas Attorney General’s New Hire Reporting office.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["Linda's new hire paperwork (to confirm start date)", "The electronic submission receipt from the AG's office", "HR's standard onboarding checklist"],
+    "citations": [
+      {
+        "text": "report all new hires and rehires to the Attorney General’s New Hire Reporting office within 20 days of hiring.",
+        "page_number": 7,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_010",
+    "scenario_text": "A new employee was hired two months ago. The manager reports that while the employee's skills are adequate, their attitude is poor and they are not a good 'fit' for the team. The manager wants to terminate the employment relationship. There is no documentation of specific misconduct, just the manager's general assessment of 'fit.'",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["Statement from the manager", "The employee's personnel file", "Any performance notes or check-ins"],
+    "citations": [
+      {
+        "text": "Hire for fit - train for skills - promote, transfer, discipline, or fire for documented cause.",
+        "page_number": 7,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_016",
+    "scenario_text": "A manager terminates an employee for poor performance. The employee, who is in a protected class, claims the firing is discriminatory. The manager provides documentation showing the termination was based on the employee's documented failure to meet production quotas and not on their status.",
+    "alleged_issue": "Discrimination",
+    "label": "not_broken",
+    "evidence_needed": ["Performance improvement plans", "Production records", "Disciplinary documentation", "Manager's testimony"],
+    "citations": [
+      {
+        "text": "do not act based upon applicants’ or employees’ status or who they are, but rather based upon what they can do, what they cannot do, or what they should do, but fail to do.",
+        "page_number": 10,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_017",
+    "scenario_text": "A restaurant posts a job opening online for a 'busboy'. A female applicant applies for the role. The hiring manager tells her he is 'only looking for guys for that position' because it involves heavy lifting, and he does not interview her.",
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "evidence_needed": ["A copy of the job posting", "The applicant's statement", "Interview logs for the position", "The manager's statement"],
+    "citations": [
+      {
+        "text": "Avoid gender-specific job titles in job postings/ help-wanted ads",
+        "page_number": 10,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_018",
+    "scenario_text": "A company's online application for an entry-level administrative role includes the requirement 'must be currently employed.' An otherwise qualified applicant who was part of a recent layoff is automatically rejected by the system and not considered. The company has no specific business necessity justification for this rule.",
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "evidence_needed": ["A screenshot of the job posting/application", "The applicant's resume", "The company's justification for the rule", "Applicant tracking system (ATS) rejection logs"],
+    "citations": [
+      {
+        "text": "Other things to keep out of job postings... such as “must be currently employed”, “recent graduate”, “no criminal record”, or “must live within city limits”.",
+        "page_number": 10,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_019",
+    "scenario_text": "A company has no current job openings. When a person walks in and asks to fill out an application, the receptionist politely informs them, 'We are not accepting applications at this time as we have no vacancies.' The company does this for everyone who asks when there are no openings.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["Statement from the receptionist", "Company policy on accepting applications", "Logs of job postings"],
+    "citations": [
+      {
+        "text": "No law requires employers to accept resumes or applications if there are no openings",
+        "page_number": 10,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_020",
+    "scenario_text": "A new employee starts on Monday, March 1st. By Friday, March 5th, the HR manager still has not met with the employee to complete the I-9 form, stating she 'has been too busy with payroll.' This is now past the 3-day deadline.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The employee's start date documentation", "The I-9 form (to show completion date)", "Statement from the HR manager", "The employee's statement"],
+    "citations": [
+      {
+        "text": "Get I-9 information on all new hires within 3 business days of hiring.",
+        "page_number": 10,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_041",
+    "scenario_text": "A company with 50 employees requires all applicants for a warehouse position to take a physical agility test. An applicant with a disability fails the test. The company must now demonstrate that the test's requirements are job-related and that no reasonable accommodation was possible.",
+    "alleged_issue": "Discrimination",
+    "label": "uncertain",
+    "evidence_needed": ["The validation data for the physical agility test", "The job description", "The applicant's test results", "Documentation of the interactive process"],
+    "citations": [
+      {
+        "text": "if they tend to screen out individuals with disabilities, the employer must be able to demonstrate that the tests are job-related and consistent with business necessity...",
+        "page_number": 15,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_042",
+    "scenario_text": "A hiring manager at a 10-person company asks an applicant during an interview, 'Do you have any medical conditions that would prevent you from lifting 50 pounds?' This is a medical inquiry made before a job offer.",
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "evidence_needed": ["The applicant's statement", "The manager's interview notes", "The job description", "Company size verification"],
+    "citations": [
+      {
+        "text": "The ADA prohibits medical inquiries prior to making a tentative offer of employment of course, the ADA applies only if a company has at least 15 employees",
+        "page_number": 15,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_043",
+    "scenario_text": "A company with 20 employees makes a conditional job offer, then sends the applicant to a clinic for a medical exam. The exam form sent to the doctor does not include the GINA notice advising the applicant and doctor not to provide genetic information.",
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "evidence_needed": ["A copy of the medical exam request form", "The conditional offer letter", "The clinic's report", "EEOC regulations on GINA"],
+    "citations": [
+      {
+        "text": "Requests made lawfully under the ADA for medical information must include the following genetic information notice, as per EEOC regulations pertaining to the Genetic Information Nondiscrimination Act:",
+        "page_number": 15,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_044",
+    "scenario_text": "An HR manager receives an employee's post-offer medical exam results and files them in a separate, locked cabinet accessible only to HR and senior management on a need-to-know basis. The employee's direct supervisor is not given access to the file.",
+    "alleged_issue": "Data Privacy",
+    "label": "not_broken",
+    "evidence_needed": ["The company's file storage policy", "A photo of the file cabinet", "Access logs (if available)", "Statement from the HR manager"],
+    "citations": [
+      {
+        "text": "The ADA requires employers to maintain any and all medical information in a separate and confidential medical records file.",
+        "page_number": 15,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_045",
+    "scenario_text": "A company requires all final candidates to take a drug test. One candidate's test reveals a legally prescribed medication that is a controlled substance. The manager wants to withdraw the offer. The company's medical review officer must now determine if the prescription impacts the candidate's ability to perform the job.",
+    "alleged_issue": "Discrimination",
+    "label": "uncertain",
+    "evidence_needed": ["The drug test results", "The medical review officer's report", "The candidate's prescription information", "The job description"],
+    "citations": [
+      {
+        "text": "If a drug test somehow reveals a disability, ADA issues arise.",
+        "page_number": 15,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_066",
+    "scenario_text": "A manager hires a worker as a '1099 employee' to avoid payroll taxes. He provides the worker with a company uniform and a company email address. The worker is also invited to the company's annual employee holiday party via the standard employee invitation. This arrangement is later flagged by TWC.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The 1099 agreement", "Copies of emails", "The party invitation", "A photo of the uniform"],
+    "citations": [
+      {
+        "text": "Having contractors wear company badges or uniforms indicating their affiliation with the company",
+        "page_number": 20,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_067",
+    "scenario_text": "A tech company hires a software developer as an independent contractor. The agreement includes a non-competition clause stating the contractor cannot perform services for any of the company's direct competitors for 12 months. The company argues this is necessary to protect its business, but it suggests an employment relationship.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The independent contractor agreement", "The non-competition clause", "TWC guidance on IC status"],
+    "citations": [
+      {
+        "text": "Non-competition agreement: no such an agreement is strong proof that the workers services are directly integrated into the primary service provided by the employer.",
+        "page_number": 20,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_068",
+    "scenario_text": "A company is undergoing a TWC audit regarding its classification of several workers. The manager provides the auditor with copies of the contractors' business cards, invoices printed on their own letterhead, and the written contracts for each specific, completed project.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["Contractors' business cards", "Contractors' invoices", "The written contracts for services"],
+    "citations": [
+      {
+        "text": "In an audit situation, an employer should try to show: Contractors business cards indicating how the contractors are in business for themselves Contractors invoices to your company on their own stationery",
+        "page_number": 20,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_069",
+    "scenario_text": "A company buys another business. When negotiating the purchase, the company does not investigate the seller's TWC tax account. After the sale, the company is notified it is liable for a significant unemployment tax debt from the predecessor entity.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The bill of sale", "TWC notice of successor liability", "The predecessor's TWC tax records"],
+    "citations": [
+      {
+        "text": "Section 204.086 a successor entity is liable for the unemployment tax debt of its predecessor",
+        "page_number": 20,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "State Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_070",
+    "scenario_text": "A small company hires an expert consultant as an independent contractor. On the first day, the manager instructs the consultant to attend the mandatory 2-day new employee orientation and training, just like a regular employee.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The independent contractor agreement", "The new hire training schedule", "The consultant's statement", "The manager's email instruction"],
+    "citations": [
+      {
+        "text": "Training is not an issue contractors are experts and should not need training.",
+        "page_number": 20,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_021",
+    "scenario_text": "During an interview for an office job, the hiring manager asks the female applicant, 'Are you married?' and 'What are your family plans?' The applicant, who has two young children, feels the questions are inappropriate and designed to screen her out.",
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "evidence_needed": ["The applicant's statement", "The manager's interview notes", "Statements from any other panel members", "The standard list of interview questions"],
+    "citations": [
+      {
+        "text": "Examples of impermissible questions: ... • Are you married? • What are your family plans?",
+        "page_number": 11,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_022",
+    "scenario_text": "A hiring manager, trying to make casual conversation, asks an applicant, 'So, are you a U.S. citizen?' The applicant, who has a foreign accent but is a naturalized citizen, answers 'yes'. The manager, however, should have asked a different, more permissible question about work authorization.",
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "evidence_needed": ["The applicant's statement", "The manager's statement", "Standard interview questionnaire"],
+    "citations": [
+      {
+        "text": "Are you a U.S. citizen? (Ask a different question, such as “Are you authorized to work in the United States?”)",
+        "page_number": 11,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_023",
+    "scenario_text": "An employee is terminated after six months when a background check reveals he falsified his college degree on his application. The application he signed included a clause stating that 'any wrong or incomplete information on the form... may be grounds for my immediate dismissal.' The company is acting on this signed statement.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The signed employment application", "The background check report", "Termination paperwork", "The falsified application information"],
+    "citations": [
+      {
+        "text": "any wrong or incomplete information can result in the applicant not being hired or, if the problem comes to light after hire, it can result in immediate dismissal from employment;",
+        "page_number": 11,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_024",
+    "scenario_text": "A company is hiring a delivery driver. The job application asks, 'Do you have a current, valid driver's license?' An applicant who does not have a license is not considered for the position, as it is a key requirement for the job.",
+    "alleged_issue": "Discrimination",
+    "label": "not_broken",
+    "evidence_needed": ["The job application form", "The job description", "The applicant's application response"],
+    "citations": [
+      {
+        "text": "Examples of permissible questions: ... • Do you have a current, valid driver’s license? (for driving-related positions)",
+        "page_number": 11,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_025",
+    "scenario_text": "An HR manager is cleaning out file cabinets and shreds all job applications from 18 months ago to save space. An EEOC complaint is filed 20 months after one of those applications was rejected, and the application file is no longer available. This could be a recordkeeping violation.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["The company's record retention policy", "The EEOC complaint", "Logs of destroyed documents", "Statement from the HR manager"],
+    "citations": [
+      {
+        "text": "The EEOC requires employers to keep solicited job applications for at least one year – it is best to keep them at least 4 years...",
+        "page_number": 11,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_026",
+    "scenario_text": "An employee is terminated for refusing to comply with the company's mandatory timekeeping policy. The employee files for unemployment. In its response, the company provides a copy of the employee's signed job description, which explicitly lists 'work the assigned schedule and comply with the company’s timekeeping policy' as a job requirement.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The employee's signed job description", "The unemployment claim", "Disciplinary records for timekeeping violations", "The company's timekeeping policy"],
+    "citations": [
+      {
+        "text": "Be sure to include the requirement that part of each employee’s job is to work the assigned schedule and comply with the company’s timekeeping policy.",
+        "page_number": 12,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_027",
+    "scenario_text": "An office employee with a newly diagnosed disability requests to work from home full-time as an accommodation. The manager wants to deny the request, pointing to the job description that lists 'in-person collaboration' as an essential function. The employee argues this is not truly essential for her specific duties.",
+    "alleged_issue": "Discrimination",
+    "label": "uncertain",
+    "evidence_needed": ["The job description", "The employee's reasonable accommodation request", "Medical documentation", "An analysis of whether 'in-person collaboration' is truly essential"],
+    "citations": [
+      {
+        "text": "Under EEOC rules for the Americans with Disabilities Act, what an employer puts in a job description is considered the primary determinant of what the essential functions of that position are.",
+        "page_number": 12,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_028",
+    "scenario_text": "A manager at Company A calls a manager at Company B for a reference on a former employee. The Company B manager says, 'Honestly, I think he was stealing from us, but I could never prove it. He's a real problem.' This statement is an unprovable allegation, not a documented fact.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["A statement from the Company A manager", "Testimony from the Company B manager", "The former employee's personnel file (to check for documentation)", "Phone records"],
+    "citations": [
+      {
+        "text": "Whatever information an employer releases in connection with a job reference should be factual, in good faith, and non-inflammatory!",
+        "page_number": 12,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_029",
+    "scenario_text": "A manager provides a written reference for a former employee. The reference letter truthfully states: 'The employee was placed on a documented final warning for attendance violations on March 1st and was terminated on March 15th for continued violation of the attendance policy.' This is a factual, documented statement.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["A copy of the written reference", "The employee's personnel file", "The final warning and termination documents", "The company attendance policy"],
+    "citations": [
+      {
+        "text": "Under Section 52.031(d) of the Texas Labor Code, a truthful written job reference cannot be the basis for a defamation lawsuit.",
+        "page_number": 12,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "State Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_030",
+    "scenario_text": "A prospective employer calls HR for a reference on a former employee. The HR representative, following company policy, states only: 'I can confirm that Jane Doe was employed by us from June 1, 2020, to July 15, 2023, in the position of Analyst.' The HR rep refuses to provide any further information on performance or reason for leaving.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The HR department's reference policy", "Statement from the HR representative", "Call log from the prospective employer"],
+    "citations": [
+      {
+        "text": "An employer does not have to give a reference on a former employee",
+        "page_number": 12,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_031",
+    "scenario_text": "A manager wants to run a background check on a promising applicant. He uses a third-party online screening service. He mentions this to the applicant in the interview but does not provide a written notice or get a written authorization. He later disqualifies the applicant based on the report.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The background check report", "The applicant's statement", "A copy of the application materials", "Statement from the manager"],
+    "citations": [
+      {
+        "text": "the Fair Credit Reporting Act requires an employer to give written notice that a credit or background check will be done and to get written authorization from an applicant to do the check if an outside private-sector agency or search engine will be used",
+        "page_number": 13,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_032",
+    "scenario_text": "A residential cable company is hiring technicians who will go into customers' homes. Their background check policy disqualifies any applicant with a Class B misdemeanor conviction for property theft within the last 5 years. This policy is less strict than the 10-year lookback suggested by state code.",
+    "alleged_issue": "Safety",
+    "label": "uncertain",
+    "evidence_needed": ["The company's background check policy", "The applicant's criminal history report", "The Texas Civil Practice and Remedies Code"],
+    "citations": [
+      {
+        "text": "The records must show that... during the past 10 years for a class A or B misdemeanor, the person has not been convicted of... an offense against property...",
+        "page_number": 13,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "State Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_033",
+    "scenario_text": "A company's job application includes the question: 'Have you ever been arrested?' An applicant answers 'no.' The company later finds a record of an arrest that did not lead to a conviction and fires the employee for 'lying on the application.'",
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "evidence_needed": ["A copy of the job application form", "The employee's arrest record", "The termination paperwork", "EEOC guidance on arrest records"],
+    "citations": [
+      {
+        "text": "Unless a law requires such a question, do not ask about arrests, since the EEOC and the courts consider that to have a disparate impact on minorities",
+        "page_number": 13,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_034",
+    "scenario_text": "A manager rejects an applicant after the background check shows a deferred adjudication for a felony offense 3 years ago. The applicant claims this is unfair because he was never 'convicted.' The application, however, asked about pleas of 'guilty or no contest,' which the applicant had answered truthfully.",
+    "alleged_issue": "Discrimination",
+    "label": "not_broken",
+    "evidence_needed": ["The signed job application", "The background check report", "The job description", "The company's criminal history policy"],
+    "citations": [
+      {
+        "text": "if it is necessary (job-related) to know about about convictions and guilty or no contest pleas, the question would have to be rephrased",
+        "page_number": 13,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_035",
+    "scenario_text": "A company has a blanket policy: 'No applicant with a felony conviction will be hired, regardless of the offense or time passed.' An applicant for a janitorial role is rejected based on a 15-year-old conviction for drug possession. The company did not perform an individualized assessment of the risk.",
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "evidence_needed": ["The company's written background check policy", "The applicant's rejection letter", "The applicant's criminal history report", "The job description"],
+    "citations": [
+      {
+        "text": "the employer must be able to articulate how it determined, with respect to an individual applicant... that hiring the person would have involved an unreasonable risk of possible harm to people or property.",
+        "page_number": 13,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_036",
+    "scenario_text": "As part of the final interview process for a financial controller position, a company manager asks the applicant to take a polygraph exam. The company is a private manufacturing firm, not a government agency or security service.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The applicant's statement", "Any email correspondence about the exam", "The manager's statement", "Information on the Employee Polygraph Protection Act"],
+    "citations": [
+      {
+        "text": "Never ask an applicant to take a polygraph exam, unless your organization is statutorily required to do so - that would be a violation of the Employee Polygraph Protection Act of 1988, a federal law.",
+        "page_number": 14,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_037",
+    "scenario_text": "A manager, in a hurry to hire, skips the background check on a new employee who will have access to customer data. The manager documents that they 'verified references' but did not run a criminal history check. This could expose the company to liability.",
+    "alleged_issue": "Safety",
+    "label": "uncertain",
+    "evidence_needed": ["The job description", "The employee's personnel file", "Hiring checklist", "Manager's statement"],
+    "citations": [
+      {
+        "text": "Very important: in order to position your company as well as possible against potential negligent hiring claims, document your efforts to verify the work history and other background information given by the applicant",
+        "page_number": 14,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_038",
+    "scenario_text": "A manager fired an employee for repeatedly making violent threats. When a new company calls for a reference, the manager, not wanting to 'ruin the guy's life,' simply says, 'He was a good employee, just not a fit for our team.'",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Documentation of the original threats and termination", "The manager's statement about the reference call", "A statement from the reference-checker"],
+    "citations": [
+      {
+        "text": "Above all, do not falsely report that an employee who is known to have been violent or threatening was a good employee who followed all of the rules.",
+        "page_number": 14,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_039",
+    "scenario_text": "A hiring manager, conducting an interview, writes notes on the applicant's resume. The notes include job-related observations like 'good experience with Excel' and 'articulate,' but also include 'seems nervous' and 'heavy accent.'",
+    "alleged_issue": "Discrimination",
+    "label": "uncertain",
+    "evidence_needed": ["The resume with the handwritten notes", "The applicant's application", "The manager's statement", "The final hiring decision"],
+    "citations": [
+      {
+        "text": "many discrimination cases have been lost due to careless and/or embarrassing comments written by interviewers.",
+        "page_number": 14,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_040",
+    "scenario_text": "A restaurant asks a final candidate for a chef position to come in for a 'working interview.' The candidate works for a full 4-hour dinner service, preparing multiple dishes for paying customers under the supervision of the head chef. The restaurant does not pay the candidate for this time.",
+    "alleged_issue": "Overtime",
+    "label": "broken",
+    "evidence_needed": ["The candidate's statement", "The restaurant's schedule", "Statements from other kitchen staff", "The company's 'working interview' policy"],
+    "citations": [
+      {
+        "text": "an interview during which the worker performs actual work... is work time a company must pay at least minimum wage for such training time...",
+        "page_number": 14,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_046",
+    "scenario_text": "A manager rejects a 59-year-old applicant for a marketing role, telling HR, 'This person is just overqualified and will be bored.' The applicant later files an age discrimination claim, and the EEOC investigates this statement as potential evidence of bias.",
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "evidence_needed": ["The manager's statement to HR", "The applicant's resume", "The hired candidate's resume", "EEOC complaint"],
+    "citations": [
+      {
+        "text": "Try to avoid ever using the term overqualified to explain why a person is not suitable for hire - the EEOC and the TWC Civil Rights Division consider that to be potential evidence of age discrimination.",
+        "page_number": 16,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_047",
+    "scenario_text": "A manager calls a candidate to offer them a job. During the call, she says, 'Your starting pay will be $25 per hour. Just so you know, your employment here is at-will, which means it's not guaranteed for any specific length of time.'",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["Manager's call notes", "Statement from the manager", "A written offer letter confirming the at-will status"],
+    "citations": [
+      {
+        "text": "Any written job offer should point out that employment is at will",
+        "page_number": 16,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_048",
+    "scenario_text": "A manager sends an offer letter to a new exempt employee that says, 'Your annual salary will be $75,000.' The letter does not contain any at-will disclaimer or mention of pay periods. The employee is fired six months later and is now exploring a claim that this letter implied a one-year contract.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["The offer letter", "The employee handbook", "Termination paperwork", "Statement from the manager"],
+    "citations": [
+      {
+        "text": "annual salary offers have been held in certain cases to constitute a promise of at least one years employment.",
+        "page_number": 16,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_049",
+    "scenario_text": "A new employee shows up for their first day. Before they begin work, the HR manager has them complete the W-4 and I-9 forms and provides the required DOL notice about the Health Insurance Marketplace.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The completed new hire forms (dated)", "The HR onboarding checklist", "The employee's statement"],
+    "citations": [
+      {
+        "text": "Required W-4 form... I-9 form... DOL notice re Health Insurance Marketplace",
+        "page_number": 16,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_050",
+    "scenario_text": "A company in Texas does not carry workers' compensation insurance. When a new employee is hired, the HR department fails to provide them with the official notice of non-coverage as required by state law.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The new hire packet", "The employee's personnel file", "Company's workers' comp policy", "Statement from the employee"],
+    "citations": [
+      {
+        "text": "notice of workers compensation coverage - whether the company carries workers compensation insurance or not, it must notify new hires one way or the other",
+        "page_number": 16,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "State Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_051",
+    "scenario_text": "A new employee, Jane, starts work on Monday, June 2nd. The HR manager completes Section 2 of the I-9 form on Thursday, June 5th, at the end of Jane's third day of employment. The company also keeps photocopies of the documents Jane presented.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The completed I-9 form (with dates)", "Copies of the employee's documents", "The employee's start date confirmation"],
+    "citations": [
+      {
+        "text": "The law requires employers to verify the I-9 information by the end of the third day of an employees employment.",
+        "page_number": 17,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_052",
+    "scenario_text": "A payroll administrator, hired on May 1st, 2020, resigns on May 1st, 2024. The company, during a file purge, shreds her I-9 form on June 1st, 2024. This is a violation, as the form should have been kept for one year after she left (May 1, 2025), which is later than three years from her hire date (May 1, 2023).",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Employee's hire and termination dates", "File destruction logs", "A copy of the I-9 retention rule"],
+    "citations": [
+      {
+        "text": "I-9 records must be kept for three years following the date of hire, or for one year after the employee leaves, whichever is later",
+        "page_number": 17,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_053",
+    "scenario_text": "A company needs extra help during its busy season. The manager hires five temporary employees directly and puts them on the company payroll. When the busy season ends three months later, the employees are let go and they all file for unemployment benefits. The company is charged for the claims.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["New hire paperwork for the temp employees", "Payroll records", "The unemployment claim notices", "Termination paperwork"],
+    "citations": [
+      {
+        "text": "Temporary employees hired directly by a company are the companys employees for all intents and purposes and can file unemployment claims when the job runs out.",
+        "page_number": 17,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_054",
+    "scenario_text": "To avoid unemployment claims, a manager hires her temporary staff through a staffing agency. The staffing agency is the employer of record. When the assignments end, the temporary workers file for unemployment, and the staffing agency is responsible for handling the claims.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The contract with the temporary help service", "Invoices from the service", "Unemployment claim notices (if any)"],
+    "citations": [
+      {
+        "text": "In such a case, the temporary help firm is the employer and will deal with any unemployment claims from such employees.",
+        "page_number": 17,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_055",
+    "scenario_text": "A company with a 401(k) plan has a 'temporary' employee who has worked 30 hours per week for 14 consecutive months. The employee has worked over 1,800 hours. The employee asks to be enrolled in the 401(k) plan, but the manager denies the request, stating they are 'not a permanent employee.'",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The employee's timesheets", "The company's 401(k) plan document", "The employee's written request", "The manager's denial"],
+    "citations": [
+      {
+        "text": "if an employee works at least 1000 hours in a 12-month period... the company must give that employee the chance to participate in the plan",
+        "page_number": 17,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_051",
+    "scenario_text": "A new employee, Jane, starts work on Monday, June 2nd. The HR manager completes Section 2 of the I-9 form on Thursday, June 5th, at the end of Jane's third day of employment. The company also keeps photocopies of the documents Jane presented.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The completed I-9 form (with dates)", "Copies of the employee's documents", "The employee's start date confirmation"],
+    "citations": [
+      {
+        "text": "The law requires employers to verify the I-9 information by the end of the third day of an employees employment.",
+        "page_number": 17,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_052",
+    "scenario_text": "A payroll administrator, hired on May 1st, 2020, resigns on May 1st, 2024. The company, during a file purge, shreds her I-9 form on June 1st, 2024. This is a violation, as the form should have been kept for one year after she left (May 1, 2025), which is later than three years from her hire date (May 1, 2023).",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Employee's hire and termination dates", "File destruction logs", "A copy of the I-9 retention rule"],
+    "citations": [
+      {
+        "text": "I-9 records must be kept for three years following the date of hire, or for one year after the employee leaves, whichever is later",
+        "page_number": 17,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_053",
+    "scenario_text": "A company needs extra help during its busy season. The manager hires five temporary employees directly and puts them on the company payroll. When the busy season ends three months later, the employees are let go and they all file for unemployment benefits. The company is charged for the claims.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["New hire paperwork for the temp employees", "Payroll records", "The unemployment claim notices", "Termination paperwork"],
+    "citations": [
+      {
+        "text": "Temporary employees hired directly by a company are the companys employees for all intents and purposes and can file unemployment claims when the job runs out.",
+        "page_number": 17,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_054",
+    "scenario_text": "To avoid unemployment claims, a manager hires her temporary staff through a staffing agency. The staffing agency is the employer of record. When the assignments end, the temporary workers file for unemployment, and the staffing agency is responsible for handling the claims.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The contract with the temporary help service", "Invoices from the service", "Unemployment claim notices (if any)"],
+    "citations": [
+      {
+        "text": "In such a case, the temporary help firm is the employer and will deal with any unemployment claims from such employees.",
+        "page_number": 17,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_055",
+    "scenario_text": "A company with a 401(k) plan has a 'temporary' employee who has worked 30 hours per week for 14 consecutive months. The employee has worked over 1,800 hours. The employee asks to be enrolled in the 401(k) plan, but the manager denies the request, stating they are 'not a permanent employee.'",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The employee's timesheets", "The company's 401(k) plan document", "The employee's written request", "The manager's denial"],
+    "citations": [
+      {
+        "text": "if an employee works at least 1000 hours in a 12-month period... the company must give that employee the chance to participate in the plan",
+        "page_number": 17,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_061",
+    "scenario_text": "Two companies, 'Alpha Inc.' and 'Beta LLC,' share a common owner and a single HR department that handles all hiring, firing, and payroll for both. An employee at Alpha Inc. (which has 10 employees) wants to file a Title VII discrimination claim. The HR department argues the law doesn't apply because Alpha Inc. has fewer than 15 employees.",
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "evidence_needed": ["Organizational charts", "Payroll records", "HR department employee interviews", "Company ownership documents"],
+    "citations": [
+      {
+        "text": "If one person or department does essentially all of the hiring, personnel administration, payroll, and firing for both companie s, then there is a high probabilit y that a court or agency will find that a single employer situation exists.",
+        "page_number": 19,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_062",
+    "scenario_text": "A large national franchisor is being sued for wage and hour violations committed by one of its franchisees. The franchisor provides its agreement showing that the franchisee is solely responsible for all personnel decisions, and the franchisor's only role is to protect its brand and trademarks.",
+    "alleged_issue": "Overtime",
+    "label": "not_broken",
+    "evidence_needed": ["The franchise agreement", "The franchisee's payroll records", "The lawsuit documentation", "The franchisor's brand standards manual"],
+    "citations": [
+      {
+        "text": "Unless the franchisor is exercising more control over franchisees employees than is necessary to protect the franchisors trademarks and brands, state law in Texas insulates franchisors from co-employment liability",
+        "page_number": 19,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "State Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_063",
+    "scenario_text": "A company hires a worker as an 'independent contractor' and has them sign a 1099 agreement. However, the company requires the worker to be in the office from 8-5, provides them with a company laptop, and has a manager who supervises their work and approves their time off.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The independent contractor agreement", "Emails showing manager supervision", "The worker's timesheets", "Company equipment logs"],
+    "citations": [
+      {
+        "text": "all the tests boil down to whether the employer exercises direction and control over the performance of the services of the worker.",
+        "page_number": 19,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_064",
+    "scenario_text": "A company hires a graphic designer as an independent contractor. The designer works from their own studio, uses their own equipment, and is paid per project. The company gives the designer a project brief and a deadline, but does not control how or when the designer completes the work.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The independent contractor agreement", "Invoices from the designer", "Project briefs and email correspondence", "The designer's business registration"],
+    "citations": [
+      {
+        "text": "Independent contractors are self-employed they are independent business entities in a position to make a profit or loss based upon how they manage their own independent enterprise",
+        "page_number": 19,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_065",
+    "scenario_text": "A staffing firm places a worker at a client company. The client company's manager is unhappy with the worker's performance and tells the worker they are 'fired.' The staffing firm is now dealing with an unemployment claim and is trying to determine if the client's action constitutes a firing by the employer.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["The staffing agreement", "The worker's statement", "Statement from the client's manager", "The staffing firm's policy handbook"],
+    "citations": [
+      {
+        "text": "if two independent entities jointly exercise enough of the attributes of an employer... it may be possible that the two entities will be considered joint employers of those workers for purposes of various employment laws.",
+        "page_number": 19,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_071",
+    "scenario_text": "A small cafe with two employees (the owner and one barista) is reported for sexual harassment. The owner claims the business is too small to be covered by harassment laws. The barista's complaint, however, is filed under Texas Labor Code, Chapter 21.",
+    "alleged_issue": "Harassment",
+    "label": "broken",
+    "evidence_needed": ["The employee's complaint", "Company payroll records (to confirm size)", "Statement from the owner", "Text messages or witness statements"],
+    "citations": [
+      {
+        "text": "1 employee... Chapter 21 (Texas Labor Code) Sexual harassment",
+        "page_number": 22,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "State Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_072",
+    "scenario_text": "A tech startup has 18 full-time employees. A 50-year-old employee is terminated and replaced with a 25-year-old. The terminated employee attempts to file a federal age discrimination claim under the ADEA. The company argues it is not covered by the ADEA.",
+    "alleged_issue": "Discrimination",
+    "label": "not_broken",
+    "evidence_needed": ["Payroll records showing employee count", "The ADEA complaint", "Termination documentation", "Company counsel's response"],
+    "citations": [
+      {
+        "text": "20 employees Any ADEA Age discrimination (federal)",
+        "page_number": 22,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_073",
+    "scenario_text": "A logistics company with 120 employees plans to close its Austin warehouse, which will result in a mass layoff of 70 employees. The company provides all affected employees with a written notice 60 days before the closing.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The WARN notice", "A list of affected employees", "Company size verification", "The timeline of the plant closing"],
+    "citations": [
+      {
+        "text": "100 employees Any WARN Advance notice of plant closings and mass layoffs",
+        "page_number": 22,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_074",
+    "scenario_text": "A small private-sector retail store with 3 employees. An employee quits and claims her manager owes her for her last week of work. The manager refuses to pay. The employee files a wage claim with the TWC under the Texas Payday Law.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The employee's wage claim", "The employee's timesheet for the last week", "The manager's statement", "Payroll records"],
+    "citations": [
+      {
+        "text": "1 employee Any private-sector employer Texas Payday Law Anything relating to employee pay",
+        "page_number": 22,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "State Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_075",
+    "scenario_text": "A restaurant with 10 employees refuses to hire an applicant who is a legal permanent resident (Green Card holder), stating a preference for U.S. citizens. The applicant files a discrimination claim under IRCA.",
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "evidence_needed": ["The applicant's statement", "The applicant's work authorization", "The manager's statement", "Hiring records"],
+    "citations": [
+      {
+        "text": "4 employees Any Immigration Reform and Control Act National origin/U.S. citizenship",
+        "page_number": 22,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_076",
+    "scenario_text": "A company has 18 full-time employees. It also has 5 part-time employees who are on the payroll every week, but only work weekends. A manager argues the company is not covered by the ADEA (20 employees) because they 'never have 20 people working on the same day.'",
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "evidence_needed": ["Weekly payroll records", "Employee schedules", "Manager's statement", "The ADEA complaint"],
+    "citations": [
+      {
+        "text": "The test for whether an employer has an employee on a certain day is whether the employee is on the payroll, rather than whether the employee works on or is paid for that day.",
+        "page_number": 23,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_077",
+    "scenario_text": "A company terminates a contract with an independent contractor. The contractor, who is Black, provides evidence that the termination was due to his race. The company argues that the Civil Rights Act of 1866 does not apply to independent contractors.",
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "evidence_needed": ["The independent contractor agreement", "Emails or statements showing racial bias", "The termination notice"],
+    "citations": [
+      {
+        "text": "This law applies to all contracts made within the jurisdiction of the United States, including contracts for personal services, and thus applies even to independent contractors.",
+        "page_number": 23,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_078",
+    "scenario_text": "A part-time employee has worked for a company for two years, averaging 25 hours per week (1,300 hours/year). The company has a retirement plan but has refused to let the employee participate, stating the plan is 'for full-time employees only.'",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The employee's timesheets for the last 12-month period", "The company's retirement plan documents", "The employee's request to participate"],
+    "citations": [
+      {
+        "text": "Under 29 U.S.C. 1052(a)(3)(A), the retirement benefit rights apply to any employee who works at least 1,000 hours in a 12-month period.",
+        "page_number": 23,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_079",
+    "scenario_text": "A department manager knowingly requires his non-exempt employees to work 'off-the-clock' to finish projects without incurring overtime. The employees file a wage claim. The company claims only the corporation is liable, but the employees also name the manager in the suit.",
+    "alleged_issue": "Overtime",
+    "label": "broken",
+    "evidence_needed": ["Employee timesheets", "Emails from the manager", "Witness statements from employees", "Payroll records"],
+    "citations": [
+      {
+        "text": "Employer includes any person acting directly or indirectly in the interest of an employer in relation to an employee ... This broad definition includes managers...",
+        "page_number": 23,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_080",
+    "scenario_text": "An employee at a state university in Texas reports a safety hazard to federal OSHA. The university's legal counsel responds to the complaint by stating that as a political subdivision of the State of Texas, it is not subject to federal OSHA jurisdiction.",
+    "alleged_issue": "Safety",
+    "label": "not_broken",
+    "evidence_needed": ["The OSHA complaint", "The university's response letter", "Verification of the university as a state entity"],
+    "citations": [
+      {
+        "text": "OSHA applies only to private-sector employers in Texas; it does not apply to state or local governments or government agencies.",
+        "page_number": 23,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_081",
+    "scenario_text": "A new startup hires its first employee on January 1st and pays them $2,000 in wages during the first quarter. The owner does not believe they are a FUTA-liable employer because they only have one employee and have not been in business for 20 weeks.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Payroll records for the first quarter", "The employee's W-2 or pay stubs", "IRS records", "FUTA tax filings"],
+    "citations": [
+      {
+        "text": "[t]he term employer means, with respect to any calendar year, any person who (A) during any calendar quarter in the calendar year or the preceding calendar year paid wages of $1,500 or more...",
+        "page_number": 24,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_082",
+    "scenario_text": "A small business with three employees refuses to hire an applicant because of their national origin. The applicant threatens to file a discrimination claim under IRCA. The business owner believes they are exempt from this provision.",
+    "alleged_issue": "Discrimination",
+    "label": "not_broken",
+    "evidence_needed": ["Payroll records confirming employee count", "The applicant's statement", "The owner's statement"],
+    "citations": [
+      {
+        "text": "The prohibition on citizenship and national origin discrimination does not apply to a person or other entity that employs three or fewer employees.",
+        "page_number": 24,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_083",
+    "scenario_text": "A company hires a worker as an 'independent contractor' to perform core business services. The company supplies all the tools and materials and determines the exact hours during which the work is to be done. The worker is paid hourly.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The independent contractor agreement", "Email correspondence showing control", "Invoices or timesheets", "Witness statements"],
+    "citations": [
+      {
+        "text": "Factors to be considered in that determination include, but are not limited to, whether the individual or entity: supplies the tools or materials; ... and determines the hours during which the work is to be done.",
+        "page_number": 25,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_084",
+    "scenario_text": "A manager hires a new employee but forgets to complete the I-9 process. A week later, he remembers and completes the form. He is concerned about the oversight but does not believe it's a serious issue.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The employee's start date", "The completed I-9 form (showing dates)", "Manager's statement"],
+    "citations": [
+      {
+        "text": "The law requires employers to verify the I-9 information by the end of the third day of an employees employment.",
+        "page_number": 17,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_085",
+    "scenario_text": "A company regularly uses an 'independent contractor' for graphic design. The contractor works for 10 different clients, makes her services available to the general public, and has an opportunity for profit or loss on each project. The company is treating her correctly as a contractor.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The contractor's invoices", "The contractor's website or portfolio", "The written contract", "Statements from the contractor"],
+    "citations": [
+      {
+        "text": "makes services available to the general public; works for a number of clients at the same time; has an opportunity for profit or loss as a result of labor or services provided;",
+        "page_number": 24,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_086",
+    "scenario_text": "A company had 12 employees all of last year. In the current calendar year, they hired 5 more, and have had 17 employees on the payroll for 22 consecutive weeks. An employee files a religious discrimination claim under Title VII. The company's owner believes they are not covered.",
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "evidence_needed": ["Payroll records for the current and preceding calendar year", "The Title VII complaint", "The owner's statement"],
+    "citations": [
+      {
+        "text": "The term employer means a person engaged in an industry affecting commerce who has fifteen or more employees for each working day in each of twenty or more calendar weeks in the current or preceding calendar year",
+        "page_number": 25,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_087",
+    "scenario_text": "A company had 18 employees on payroll every day for the entire preceding calendar year. An employee is terminated and requests federal COBRA. The company denies the request, stating it is not covered by federal COBRA.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["Payroll records from the preceding calendar year", "The employee's termination paperwork", "The company's denial of COBRA letter"],
+    "citations": [
+      {
+        "text": "COBRA applies to health insurance plans of non-governmental, non-church employers with 20 or more employees.",
+        "page_number": 25,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_088",
+    "scenario_text": "An employee at a company with 100 total employees requests FMLA leave. He has been with the company for 18 months, but a review of his timecards shows he only worked 1,100 hours in the 12-month period immediately preceding his leave request. The company denies the FMLA request.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The employee's FMLA request", "Timesheet records for the preceding 12 months", "The company's denial letter", "Payroll data"],
+    "citations": [
+      {
+        "text": "Eligible employee is defined in 2611(2) as anyone who... has worked at least 1,250 hours during the twelve-month period preceding the leave...",
+        "page_number": 26,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_089",
+    "scenario_text": "An employee works at a small field office with 10 total staff. The company's headquarters, 200 miles away, employs 500 people. The employee, who has worked 1,500 hours in the past year, requests FMLA leave for the birth of his child. The company denies the request.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The employee's FMLA request", "The company's office locations and employee counts", "The mileage verification between offices", "The denial letter"],
+    "citations": [
+      {
+        "text": "works at a facility where at least 50 employees are located within a 75-mile radius...",
+        "page_number": 26,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_090",
+    "scenario_text": "A company with 120 employees, all of whom are full-time, is planning a mass layoff of 60 people. The company provides the affected employees with 60 days' advance written notice before the layoff.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The WARN notice", "A list of affected employees", "Company size verification", "The timeline of the plant closing"],
+    "citations": [
+      {
+        "text": "[T]he term employer means any business enterprise that employs (A) 100 or more employees, excluding part-time employees;",
+        "page_number": 26,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_086",
+    "scenario_text": "A company had 12 employees all of last year. In the current calendar year, they hired 5 more, and have had 17 employees on the payroll for 22 consecutive weeks. An employee files a religious discrimination claim under Title VII. The company's owner believes they are not covered.",
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "evidence_needed": ["Payroll records for the current and preceding calendar year", "The Title VII complaint", "The owner's statement"],
+    "citations": [
+      {
+        "text": "The term employer means a person engaged in an industry affecting commerce who has fifteen or more employees for each working day in each of twenty or more calendar weeks in the current or preceding calendar year",
+        "page_number": 25,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_087",
+    "scenario_text": "A company had 18 employees on payroll every day for the entire preceding calendar year. An employee is terminated and requests federal COBRA. The company denies the request, stating it is not covered by federal COBRA.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["Payroll records from the preceding calendar year", "The employee's termination paperwork", "The company's denial of COBRA letter"],
+    "citations": [
+      {
+        "text": "COBRA applies to health insurance plans of non-governmental, non-church employers with 20 or more employees.",
+        "page_number": 25,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_088",
+    "scenario_text": "An employee at a company with 100 total employees requests FMLA leave. He has been with the company for 18 months, but a review of his timecards shows he only worked 1,100 hours in the 12-month period immediately preceding his leave request. The company denies the FMLA request.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The employee's FMLA request", "Timesheet records for the preceding 12 months", "The company's denial letter", "Payroll data"],
+    "citations": [
+      {
+        "text": "Eligible employee is defined in 2611(2) as anyone who... has worked at least 1,250 hours during the twelve-month period preceding the leave...",
+        "page_number": 26,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_089",
+    "scenario_text": "An employee works at a small field office with 10 total staff. The company's headquarters, 200 miles away, employs 500 people. The employee, who has worked 1,500 hours in the past year, requests FMLA leave for the birth of his child. The company denies the request.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The employee's FMLA request", "The company's office locations and employee counts", "The mileage verification between offices", "The denial letter"],
+    "citations": [
+      {
+        "text": "works at a facility where at least 50 employees are located within a 75-mile radius...",
+        "page_number": 26,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_090",
+    "scenario_text": "A company with 120 employees, all of whom are full-time, is planning a mass layoff of 60 people. The company provides the affected employees with 60 days' advance written notice before the layoff.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The WARN notice", "A list of affected employees", "Company size verification", "The timeline of the plant closing"],
+    "citations": [
+      {
+        "text": "[T]he term employer means any business enterprise that employs (A) 100 or more employees, excluding part-time employees;",
+        "page_number": 26,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_096",
+    "scenario_text": "A manager at a 3-person law firm repeatedly propositions an employee for dates and makes comments about her appearance. The employee reports this to the TWC. The firm's owner argues that their company is too small for harassment laws to apply.",
+    "alleged_issue": "Harassment",
+    "label": "broken",
+    "evidence_needed": ["The employee's TWC complaint", "Payroll records verifying company size", "Text messages or emails from the manager", "Owner's statement"],
+    "citations": [
+      {
+        "text": "This special provision of Chapter 21 lowers the threshold for coverage for sexual harassment to one employee...",
+        "page_number": 27,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "State Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_097",
+    "scenario_text": "An applicant at a company with 12 employees is denied a job based on his national origin. He files a discrimination claim with the TWC Civil Rights Division under Chapter 21. The company argues the law doesn't apply because they have fewer than 15 employees.",
+    "alleged_issue": "Discrimination",
+    "label": "not_broken",
+    "evidence_needed": ["The TWC complaint", "Payroll records for the current and preceding year", "The company's response to the complaint"],
+    "citations": [
+      {
+        "text": "Employer means: (A) a person who is engaged in an industry affecting commerce and who has 15 or more employees for each working day in each of 20 or more calendar weeks...",
+        "page_number": 27,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "State Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_098",
+    "scenario_text": "An employee at a company with 30 employees is terminated. After their 18 months of federal COBRA coverage expires, they request to continue their health benefits. The company informs them they are eligible for an additional 6 months of state continuation coverage.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The employee's COBRA election forms", "The state continuation offer letter", "Payroll records showing company size"],
+    "citations": [
+      {
+        "text": "For employers with 20 to 50 employees, the six months of state health benefit continuation coverage begins after the federal COBRA period ends;",
+        "page_number": 27,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "State Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_099",
+    "scenario_text": "A manager at a 10-person company, which is covered by the Texas Small Employer Health Insurance Availability Act, terminates an employee. The employee loses health coverage. The company does not provide the employee with any information about state continuation (Texas COBRA) rights.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Payroll records showing company size", "The employee's termination paperwork", "The health plan documents", "The employee's statement"],
+    "citations": [
+      {
+        "text": "Small employer means a person who employed an average of at least two employees, but not more than 50 eligible employees on business days during the preceding calendar year...",
+        "page_number": 26,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "State Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_100",
+    "scenario_text": "A supervisor at a 4-person office, acting directly in the interests of the employer, sexually harasses an employee. The employee complains, and the owner is investigating the claim, understanding that the business is covered by state sexual harassment law.",
+    "alleged_issue": "Harassment",
+    "label": "not_broken",
+    "evidence_needed": ["The employee's complaint", "The owner's investigation notes", "Payroll records", "Statements from witnesses"],
+    "citations": [
+      {
+        "text": "...a covered employer is a person who: (A) employs one or more employees; or (B) acts directly in the interests of an employer in relation to an employee.",
+        "page_number": 27,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "State Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_101",
+    "scenario_text": "A company fires an employee for lying on their job application. The application asked, 'Have you ever filed a workers compensation claim?' and the employee answered 'no.' The company discovers a prior claim. The employee files for unemployment. The TWC may not consider this disqualifying misconduct because the employer asked an illegal question.",
+    "alleged_issue": "Discrimination",
+    "label": "uncertain",
+    "evidence_needed": ["A copy of the job application", "The employee's termination letter", "The unemployment claim", "The employee's workers' comp history"],
+    "citations": [
+      {
+        "text": "If your job application has a question about prior back injuries, and the applicant lies about that, the lie may not be considered misconduct.",
+        "page_number": 28,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_102",
+    "scenario_text": "An applicant's job application asks, 'Are you a U.S. citizen?' The applicant lies and says 'yes.' The company later discovers the employee is a legal permanent resident, not a citizen, and fires them for falsification. The employee files for unemployment.",
+    "alleged_issue": "Discrimination",
+    "label": "uncertain",
+    "evidence_needed": ["A copy of the job application", "The employee's I-9 form", "The termination paperwork", "The unemployment claim"],
+    "citations": [
+      {
+        "text": "Here is a list of questions that are usually illegal: ... Are you a U.S. citizen?",
+        "page_number": 28,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_103",
+    "scenario_text": "A company's application asks for a complete work history for the past 7 years. An employee is fired after 3 months when the company discovers he concealed a prior job where he was fired for theft. The employee files for UI. The company's application includes a certification that all information is 'accurate and complete.'",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The signed job application", "The termination paperwork", "The unemployment claim", "The background check report"],
+    "citations": [
+      {
+        "text": "I certify that all information I have supplied on this application is accurate and complete. I un - derstand that any wrong or incomplete informa - tion... can lead to... my termination from employment if discovered after hire...",
+        "page_number": 28,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_104",
+    "scenario_text": "An employer hires an employee to start immediately, 'pending background check.' The check comes back 5 days later showing a job-related conviction, and the employee is terminated. The employee files for unemployment.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["The conditional offer letter", "The background check report", "The termination notice", "The unemployment claim"],
+    "citations": [
+      {
+        "text": "Background check: the employer hired the claimant before the results of a background check came in, then fired the claimant based upon an unfavorable credit or criminal history report",
+        "page_number": 28,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_105",
+    "scenario_text": "An application asks, 'What religious holidays do you observe?' The applicant, who is not religious, leaves it blank. The manager interviewing them is very religious and does not hire them. The applicant suspects discrimination.",
+    "alleged_issue": "Discrimination",
+    "label": "broken",
+    "evidence_needed": ["A copy of the job application", "The applicant's statement", "The manager's statement", "Hiring records"],
+    "citations": [
+      {
+        "text": "Here is a list of questions that are usually illegal: ... What religious holidays do you observe?",
+        "page_number": 28,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_106",
+    "scenario_text": "An employee is hired as a 'senior accountant' based on her resume. It becomes clear she lacks basic accounting skills. She is fired and files for UI, claiming it was a 'simple mismatch' of skills. The company has no skills test or interview notes to prove she *intentionally* misrepresented her skills.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["The employee's resume", "The employee's UI claim", "Performance documentation", "Lack of a skills test record"],
+    "citations": [
+      {
+        "text": "The difficulty lies chiefly in proving that the problem was not a simple mismatch between what the claimant believed his skills to be and the employers perception of what the claimant was saying about his skills.",
+        "page_number": 29,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_107",
+    "scenario_text": "A company is hiring a data analyst. The final candidates are given a sample dataset and asked to demonstrate how they would clean and analyze it. One candidate, who claimed high-level expertise, is unable to complete the task. The company does not hire them based on the test.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The candidate's resume", "The skills test instructions", "The candidate's test submission", "The hiring decision documentation"],
+    "citations": [
+      {
+        "text": "a way of minimizing the incidence of mismatches could be to give the interviewees... a sample file or task and ask them to demonstrate how they would do the work.",
+        "page_number": 29,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_108",
+    "scenario_text": "A job application asks an ambiguous question: 'What experience do you have with forklifts?' The applicant answers 'Five years.' He is hired. On the first day, he reveals his experience is in *servicing* forklifts, not operating them. The company fires him for concealment.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["The job application", "The employee's UI claim", "Statement from the manager", "The job description"],
+    "citations": [
+      {
+        "text": "most TWC investigators and appeal hearing officers would fault the employer for having failed to pin the claimant down on exactly what kind of forklift experience resulted from those five years.",
+        "page_number": 29,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_109",
+    "scenario_text": "A company's application asks: 'During the past seven years, have you ever been convicted of a felony offense?' An applicant answers 'no.' The company fires him after a background check shows a 'deferred adjudication' for a felony. The employee files for UI, and TWC will likely rule it was not disqualifying misconduct because he was not 'convicted'.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["The job application", "The background check report", "The UI claim", "The termination letter"],
+    "citations": [
+      {
+        "text": "However, since the employers application question asked only about convictions... TWC would most likely rule that the claimants failure to mention the no contest plea did not rise to the level of disqualifying misconduct.",
+        "page_number": 29,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_110",
+    "scenario_text": "An applicant claims on his resume to be 'highly skilled' in a specific software. The employer, disappointed by a previous hire, feels the applicant misrepresented his qualifications. The employer is now trying to decide whether to contest a potential UI claim if they fire him, but they have no way to prove the applicant's *intent to deceive*.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["The employee's resume", "Performance documentation", "Manager's statement", "Lack of skills test"],
+    "citations": [
+      {
+        "text": "In order to prove misconduct in a misrepresentation case, an employer must show that the applicant actually had the intent to deceive the employer...",
+        "page_number": 29,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_111",
+    "scenario_text": "A manager hires a new administrative assistant. The manager's interview question was, 'Do you feel comfortable with using a computer, and are you good with word processing?' The applicant said yes. A week later, the manager is upset that the employee cannot produce the company's graphic newsletter. The applicant's skills are limited to basic letter-writing.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["The manager's interview notes", "The job description", "The employee's statement", "Samples of the newsletter"],
+    "citations": [
+      {
+        "text": "Yet, the employer and the applicant have not connected on the question of expertise.",
+        "page_number": 30,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_112",
+    "scenario_text": "A manager is hiring for a sales role that requires extensive use of a custom CRM. During the interview, the manager asks, 'How long have you worked with the software we use?' and 'How comfortable are you in learning new software?' to better gauge the applicant's qualifications.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The manager's standardized interview questions", "The applicant's resume", "The job description"],
+    "citations": [
+      {
+        "text": "Perhaps a better way to ask the question would be: How long have you worked with the software we use? How comfortable are you in learning new software?",
+        "page_number": 30,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_113",
+    "scenario_text": "An employee is hired 'pending drug screen' and starts work on Monday. On Wednesday, the results come back positive for a prohibited substance. The employee is immediately terminated. The employee's application included a signed certification that they understood a positive test would result in termination.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The signed job application with certification", "The company's drug-free workplace policy", "The positive drug test results (GC/MS confirmation)", "The chain of custody form"],
+    "citations": [
+      {
+        "text": "I understand that if my drug screen turns out positive for a prohibited substance... if I am hired pend - ing the outcome of such a test, I will be subject to immediate termination...",
+        "page_number": 30,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_114",
+    "scenario_text": "An employee is fired for a positive drug test. When contesting the unemployment claim, the manager only provides the initial positive screen result. The company does not provide the chain of custody form, the confirmatory GC/MS test results, or a copy of the company's drug policy.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The UI claim", "The initial drug screen", "Lack of chain of custody documentation", "Lack of confirmatory test results"],
+    "citations": [
+      {
+        "text": "a copy of the chain of custody of the sample showing who handled the sample at all pertinent times.",
+        "page_number": 30,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_115",
+    "scenario_text": "An applicant for a design job claims to be an expert in graphics programs. As part of the final interview, the manager asks the applicant to use a sample file to demonstrate how they would combine text and graphics to produce a brochure. The applicant is unable to complete the task.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The applicant's resume", "The skills test materials", "The applicant's failed test submission", "The manager's notes"],
+    "citations": [
+      {
+        "text": "Seeing the applicant in action will help confirm whether the applicants expertise matches their words.",
+        "page_number": 30,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_116",
+    "scenario_text": "A manager fires an employee after a background check from a third-party vendor comes back unfavorably. The manager tells the employee he is fired 'due to the background check' but does not provide him with a copy of the report or the name and address of the company that furnished it.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The background check report", "The termination paperwork", "The employee's statement", "FCRA requirements"],
+    "citations": [
+      {
+        "text": "inform the individual of the name and address of the entity furnishing the report.",
+        "page_number": 31,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_117",
+    "scenario_text": "A company's job application includes a written authorization for a background check. The check reveals a conviction that the applicant lied about on the application. The employee is terminated for falsification.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The signed application with authorization", "The background check report", "The falsified section of the application", "Termination notice"],
+    "citations": [
+      {
+        "text": "If the background report reveals information that the applicant should have supplied on the application or during the interview, but failed to, the employer will probably be able to prove misconduct...",
+        "page_number": 31,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_118",
+    "scenario_text": "A manager hires an employee without waiting for reference checks. Two weeks later, a past employer calls back and reports the employee was fired for attendance. The manager terminates the new employee based on this late reference. The employee files for unemployment.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["The employee's UI claim", "The reference check notes", "The termination notice", "The employee's application"],
+    "citations": [
+      {
+        "text": "the unemployment claim will probably go in the claimants favor, unless the claimant falsified or concealed that information or otherwise tried to mislead the employer about it.",
+        "page_number": 31,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_119",
+    "scenario_text": "An employee is fired based on information from a background check. The information was a 10-year-old civil judgment that the employer did not ask about on the application. The employee files for UI. The company may lose the claim as the reason for termination is not misconduct connected with the last work.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["The background check report", "The job application (to show lack of question)", "The UI claim", "The termination notice"],
+    "citations": [
+      {
+        "text": "If the report has information that the employer did not ask about, the result will probably be that the claimant will win benefits...",
+        "page_number": 31,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_120",
+    "scenario_text": "A company manager, in a hurry, skips the reference check process and hires an employee. The manager later finds out the employee has a bad reputation. The manager is now trying to manage the employee, knowing it is too late to act on the prior issues.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The employee's application", "The manager's statement", "The employee's performance file"],
+    "citations": [
+      {
+        "text": "It is up to an employer to conduct a prompt and thorough check of all information supplied on the application, and to check everything possible prior to hiring a new employee.",
+        "page_number": 31,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_116",
+    "scenario_text": "A manager fires an employee after a background check from a third-party vendor comes back unfavorably. The manager tells the employee he is fired 'due to the background check' but does not provide him with a copy of the report or the name and address of the company that furnished it.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The background check report", "The termination paperwork", "The employee's statement", "FCRA requirements"],
+    "citations": [
+      {
+        "text": "inform the individual of the name and address of the entity furnishing the report.",
+        "page_number": 31,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_117",
+    "scenario_text": "A company's job application includes a written authorization for a background check. The check reveals a conviction that the applicant lied about on the application. The employee is terminated for falsification.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The signed application with authorization", "The background check report", "The falsified section of the application", "Termination notice"],
+    "citations": [
+      {
+        "text": "If the background report reveals information that the applicant should have supplied on the application or during the interview, but failed to, the employer will probably be able to prove misconduct...",
+        "page_number": 31,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_118",
+    "scenario_text": "A manager hires an employee without waiting for reference checks. Two weeks later, a past employer calls back and reports the employee was fired for attendance. The manager terminates the new employee based on this late reference. The employee files for unemployment.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["The employee's UI claim", "The reference check notes", "The termination notice", "The employee's application"],
+    "citations": [
+      {
+        "text": "the unemployment claim will probably go in the claimants favor, unless the claimant falsified or concealed that information or otherwise tried to mislead the employer about it.",
+        "page_number": 31,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_119",
+    "scenario_text": "An employee is fired based on information from a background check. The information was a 10-year-old civil judgment that the employer did not ask about on the application. The employee files for UI. The company may lose the claim as the reason for termination is not misconduct connected with the last work.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["The background check report", "The job application (to show lack of question)", "The UI claim", "The termination notice"],
+    "citations": [
+      {
+        "text": "If the report has information that the employer did not ask about, the result will probably be that the claimant will win benefits...",
+        "page_number": 31,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_120",
+    "scenario_text": "A company manager, in a hurry, skips the reference check process and hires an employee. The manager later finds out the employee has a bad reputation. The manager is now trying to manage the employee, knowing it is too late to act on the prior issues.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The employee's application", "The manager's statement", "The employee's performance file"],
+    "citations": [
+      {
+        "text": "It is up to an employer to conduct a prompt and thorough check of all information supplied on the application, and to check everything possible prior to hiring a new employee.",
+        "page_number": 31,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_126",
+    "scenario_text": "A TWC audit finds that a company misclassified several employees as contractors. TWC assesses back taxes and interest. TWC also informs the IRS of the non-payment, which may cause the IRS to deny the federal tax credit and trigger a federal audit.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The TWC audit determination", "The notice of back taxes", "IRS correspondence"],
+    "citations": [
+      {
+        "text": "Non-payment of taxes leads TWC to inform the Internal Revenue Service that the non-paying employer is not entitled to the federal tax credit with respect to the wages in question, which in turn can lead to an IRS audit.",
+        "page_number": 33,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_127",
+    "scenario_text": "A company classifies a worker as an 'independent contractor' and fails to report them as a new hire. TWC discovers this during a cross-match with the Attorney General's office. The company may now be liable for a penalty for violating the new hire reporting law.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The 1099 for the worker", "The lack of a new hire report", "The TWC notice of violation"],
+    "citations": [
+      {
+        "text": "an employer that is found to have misclassified a new hire as a non-employee and failed to report the new hire may be liable for a $25 per employee penalty for violating the new hire reporting law",
+        "page_number": 33,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "State Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_128",
+    "scenario_text": "A worker is hired as an IC for a construction project. The worker pays his own employees, directs their activities, is free to determine the manner in which the work is performed, and furnishes all of his own tools and materials. This worker meets the definition of an IC under the Texas Workers Compensation Act.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The IC agreement", "The contractor's payroll records", "The contractor's proof of insurance", "On-site observations"],
+    "citations": [
+      {
+        "text": "an independent contractor is defined as a person who contracts to perform work or provide a service for the benefit of another and who ordinarily: (A) acts as the employer of any employee of the con - tractor... (B) is free to determine the manner in which the work... is performed... (C) is required to furnish... necessary tools...",
+        "page_number": 33,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "State Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_129",
+    "scenario_text": "A company manager classifies a worker as an IC, believing the 'economic reality' test is the only one that matters. He is not aware that TWC uses a 20-factor common law test, and the IRS uses an 11-factor test, to make its determinations.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["The manager's classification notes", "The TWC 20-factor test", "The worker's actual job duties"],
+    "citations": [
+      {
+        "text": "To aid in application of the common-law test, TWC has adapted the old IRS twenty-factor test for use by the agency (see Appendix E to this article).",
+        "page_number": 32,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "State Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_130",
+    "scenario_text": "A manager is determining whether to classify a new worker as an employee or IC. The manager reviews the DOL's 6-factor test, including 'opportunity for profit or loss depending on managerial skill' and 'investments by the worker and the employer.'",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The manager's classification worksheet", "The DOL 6-factor test", "The worker's contract"],
+    "citations": [
+      {
+        "text": "The six factors in proposed regulation 29 C.F.R. 795.110 include 1) opportunity for profit or loss depending on managerial skill, 2) investments by the worker and the employer...",
+        "page_number": 33,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_126",
+    "scenario_text": "A TWC audit finds that a company misclassified several employees as contractors. TWC assesses back taxes and interest. TWC also informs the IRS of the non-payment, which may cause the IRS to deny the federal tax credit and trigger a federal audit.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The TWC audit determination", "The notice of back taxes", "IRS correspondence"],
+    "citations": [
+      {
+        "text": "Non-payment of taxes leads TWC to inform the Internal Revenue Service that the non-paying employer is not entitled to the federal tax credit with respect to the wages in question, which in turn can lead to an IRS audit.",
+        "page_number": 33,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_127",
+    "scenario_text": "A company classifies a worker as an 'independent contractor' and fails to report them as a new hire. TWC discovers this during a cross-match with the Attorney General's office. The company may now be liable for a penalty for violating the new hire reporting law.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The 1099 for the worker", "The lack of a new hire report", "The TWC notice of violation"],
+    "citations": [
+      {
+        "text": "an employer that is found to have misclassified a new hire as a non-employee and failed to report the new hire may be liable for a $25 per employee penalty for violating the new hire reporting law",
+        "page_number": 33,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "State Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_128",
+    "scenario_text": "A worker is hired as an IC for a construction project. The worker pays his own employees, directs their activities, is free to determine the manner in which the work is performed, and furnishes all of his own tools and materials. This worker meets the definition of an IC under the Texas Workers Compensation Act.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The IC agreement", "The contractor's payroll records", "The contractor's proof of insurance", "On-site observations"],
+    "citations": [
+      {
+        "text": "an independent contractor is defined as a person who contracts to perform work or provide a service for the benefit of another and who ordinarily: (A) acts as the employer of any employee of the con - tractor... (B) is free to determine the manner in which the work... is performed... (C) is required to furnish... necessary tools...",
+        "page_number": 33,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "State Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_129",
+    "scenario_text": "A company manager classifies a worker as an IC, believing the 'economic reality' test is the only one that matters. He is not aware that TWC uses a 20-factor common law test, and the IRS uses an 11-factor test, to make its determinations.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["The manager's classification notes", "The TWC 20-factor test", "The worker's actual job duties"],
+    "citations": [
+      {
+        "text": "To aid in application of the common-law test, TWC has adapted the old IRS twenty-factor test for use by the agency (see Appendix E to this article).",
+        "page_number": 32,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "State Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_130",
+    "scenario_text": "A manager is determining whether to classify a new worker as an employee or IC. The manager reviews the DOL's 6-factor test, including 'opportunity for profit or loss depending on managerial skill' and 'investments by the worker and the employer.'",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The manager's classification worksheet", "The DOL 6-factor test", "The worker's contract"],
+    "citations": [
+      {
+        "text": "The six factors in proposed regulation 29 C.F.R. 795.110 include 1) opportunity for profit or loss depending on managerial skill, 2) investments by the worker and the employer...",
+        "page_number": 33,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Federal Law"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_136",
+    "scenario_text": "A manager hires a 'contractor' but retains the right to dictate how the work is done, requires the contractor to work a set 8-5 schedule, and requires the contractor to get approval before taking time off. These facts point to an employment relationship.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The contract", "Emails showing work schedule", "Time off request emails", "The manager's statement"],
+    "citations": [
+      {
+        "text": "When an employer contracts for outside services, it is normally interested only in the end result, not in the details of how the contractor performs the work.",
+        "page_number": 35,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_137",
+    "scenario_text": "A business classifies a worker as an IC but provides them with a desk, company computer, and all office supplies at no cost. The worker does not pay any rent or usage fees for the facilities.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The IC agreement", "Company equipment logs", "Photos of the workspace", "The worker's statement"],
+    "citations": [
+      {
+        "text": "If the worker uses the employers facilities and equipment at no cost, he looks like an employee.",
+        "page_number": 35,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_138",
+    "scenario_text": "A worker classified as an IC is given assignments from the manager as they come up, in the same manner as a regular employee. This indicates an employment relationship, not an IC engaged for a specific project.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Email chain of assignments", "The worker's statement", "The manager's statement"],
+    "citations": [
+      {
+        "text": "A worker receiving assignments from the employer as they come up is likely to be indistinguishable from a regular employee.",
+        "page_number": 35,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_139",
+    "scenario_text": "A worker is classified as an IC but is listed in company advertising and directories as being associated with the business. A manager is concerned this may cause them to be considered an employee.",
+    "alleged_issue": "Other",
+    "label": "uncertain",
+    "evidence_needed": ["Screenshots of the advertising", "Copies of the directory", "The worker's contract"],
+    "citations": [
+      {
+        "text": "In addition, workers who are independent contractors should have their own listings in the phone book, if not also separate numbers.",
+        "page_number": 35,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_140",
+    "scenario_text": "A company's 'independent contractor' agreement states that the worker will be provided with health insurance, paid vacation, and sick leave. These are strong indicators of an employment relationship.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The IC agreement", "Benefits enrollment forms", "Payroll records showing paid leave"],
+    "citations": [
+      {
+        "text": "an employer who provides benefits such as vacation and sick leave, health insurance, bonuses, or severance pay will almost inevitably be considered the employer of the workers.",
+        "page_number": 35,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_141",
+    "scenario_text": "A manager terminates a worker classified as an 'independent contractor.' The termination is immediate, and the reason given is 'a bad attitude.' The contract did not specify any conditions for cancellation. This 'at-will' firing suggests the worker was an employee.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The termination email", "The IC agreement", "The worker's statement", "The manager's statement"],
+    "citations": [
+      {
+        "text": "a b u s i n ess that has the right to fire a worker at will is generally considered the employer of that worker.",
+        "page_number": 36,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_142",
+    "scenario_text": "A company is unsure whether to classify a new IT specialist as an employee or an IC. To avoid misclassification, the manager requests a Form C-12 from the local TWC tax office to get a formal ruling on the worker's status.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The Form C-12 request", "The job description for the IT specialist", "TWC's ruling (if issued)"],
+    "citations": [
+      {
+        "text": "Employers who are in doubt about the status of their workers are encouraged to request a ruling on the status of such individuals from TWCs Tax Department...",
+        "page_number": 36,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_143",
+    "scenario_text": "A worker is classified as an independent contractor. A TWC audit determines the worker is an employee. The final determination is based on the fact that the employer provides all tools, sets the hours, provides benefits, and retains the right to fire the worker at will, showing the worker is not an independent business entity.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The TWC audit determination", "Payroll records", "The IC agreement", "The employee handbook"],
+    "citations": [
+      {
+        "text": "The bottom line in any case in this area will be whether the facts show that the worker in question is in effect an independent business entity in a position to make a profit or loss based upon how he manages his own enterprise.",
+        "page_number": 36,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_144",
+    "scenario_text": "A business is in a dispute with a worker over IC status. The business's contract with the worker includes a clause specifying that the contract can be canceled if the worker fails to meet the project deadline, which is a condition for completion.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The IC agreement", "The cancellation clause", "Project timeline documents"],
+    "citations": [
+      {
+        "text": "An independent contractor will usually have some kind of contractual recourse if fired before completion of the work, and the contract will generally specify conditions that must be met if the contract is to be cancelled.",
+        "page_number": 36,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_145",
+    "scenario_text": "A manager provides a 'contractor' with health insurance and paid vacation time, believing this is a good way to retain them. This action is reported to HR as it undermines the worker's IC status.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["Benefits enrollment forms", "Payroll records showing vacation pay", "The IC agreement"],
+    "citations": [
+      {
+        "text": "an employer who provides benefits such as vacation and sick leave, health insurance, bonuses, or severance pay will almost inevitably be considered the employer of the workers.",
+        "page_number": 35,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_146",
+    "scenario_text": "A company hires a consultant and provides them with a company e-mail address, office space, and clerical help at no cost. The consultant is also reimbursed for all job-related expenses. These factors indicate an employer-employee relationship.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The consultant's contract", "IT records showing email address", "Expense reimbursement forms", "Office space assignment"],
+    "citations": [
+      {
+        "text": "Alleged employer provides office space and clerical help to the worker at no cost ... Worker uses a company e-mail address ... Alleged employer reimburses the worker for expenses associated with the job",
+        "page_number": 37,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_147",
+    "scenario_text": "A consulting firm is hired for a project. The consultant is highly skilled, requires no training, and invoices the company from their own DBA. The company is interested only in the outcome of the work, not the details of how it's done.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The consulting agreement", "The consultant's invoice", "The consultant's DBA filing", "The final work product"],
+    "citations": [
+      {
+        "text": "Contractor is highly skilled and requires no training or supervision ... Alleged employer and client are interested only in the outcome of the work, not in the details of how the work is done ... Contractor invoices the alleged employer, which in turn pays the contractors company or DBA",
+        "page_number": 37,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_148",
+    "scenario_text": "A worker is hired as an IC consultant. The worker performs services on an ongoing, continuous basis, and their pay is a set hourly wage, unilaterally set by the employer. The worker has no other clients.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The IC agreement", "Payroll records or invoices", "Worker's statement", "Timesheets"],
+    "citations": [
+      {
+        "text": "Worker performs services on an ongoing basis for the alleged employer ... Pay is by hourly wage or salary, rather than by the job ... Pay is unilaterally set by the alleged employer",
+        "page_number": 37,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_149",
+    "scenario_text": "A company hires a consultant as an IC. The consultant maintains their own errors and omissions liability insurance and is not covered by the company's benefit plan. This supports the IC classification.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The IC agreement", "A certificate of insurance from the consultant", "The company's benefits census (showing contractor is excluded)"],
+    "citations": [
+      {
+        "text": "Contractor is not covered by the alleged employers benefit plan ... Contractor maintains his own errors and omissions liability insurance",
+        "page_number": 37,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_150",
+    "scenario_text": "A manager hires a 'consultant' to perform services directly integrated into the primary service supplied by the employer. The manager requires the consultant to undergo training and submits their work to routine quality control checks.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The consultant's contract", "Training logs", "Quality control reports", "The job description"],
+    "citations": [
+      {
+        "text": "Workers services are directly integrated into the primary service supplied by the employer ... Worker requires training and periodic supervision ... Worker is subject to routine quality control checks",
+        "page_number": 37,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_146",
+    "scenario_text": "A company hires a consultant and provides them with a company e-mail address, office space, and clerical help at no cost. The consultant is also reimbursed for all job-related expenses. These factors indicate an employer-employee relationship.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The consultant's contract", "IT records showing email address", "Expense reimbursement forms", "Office space assignment"],
+    "citations": [
+      {
+        "text": "Alleged employer provides office space and clerical help to the worker at no cost ... Worker uses a company e-mail address ... Alleged employer reimburses the worker for expenses associated with the job",
+        "page_number": 37,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_147",
+    "scenario_text": "A consulting firm is hired for a project. The consultant is highly skilled, requires no training, and invoices the company from their own DBA. The company is interested only in the outcome of the work, not the details of how it's done.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The consulting agreement", "The consultant's invoice", "The consultant's DBA filing", "The final work product"],
+    "citations": [
+      {
+        "text": "Contractor is highly skilled and requires no training or supervision ... Alleged employer and client are interested only in the outcome of the work, not in the details of how the work is done ... Contractor invoices the alleged employer, which in turn pays the contractors company or DBA",
+        "page_number": 37,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_148",
+    "scenario_text": "A worker is hired as an IC consultant. The worker performs services on an ongoing, continuous basis, and their pay is a set hourly wage, unilaterally set by the employer. The worker has no other clients.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The IC agreement", "Payroll records or invoices", "Worker's statement", "Timesheets"],
+    "citations": [
+      {
+        "text": "Worker performs services on an ongoing basis for the alleged employer ... Pay is by hourly wage or salary, rather than by the job ... Pay is unilaterally set by the alleged employer",
+        "page_number": 37,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_149",
+    "scenario_text": "A company hires a consultant as an IC. The consultant maintains their own errors and omissions liability insurance and is not covered by the company's benefit plan. This supports the IC classification.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The IC agreement", "A certificate of insurance from the consultant", "The company's benefits census (showing contractor is excluded)"],
+    "citations": [
+      {
+        "text": "Contractor is not covered by the alleged employers benefit plan ... Contractor maintains his own errors and omissions liability insurance",
+        "page_number": 37,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_150",
+    "scenario_text": "A manager hires a 'consultant' to perform services directly integrated into the primary service supplied by the employer. The manager requires the consultant to undergo training and submits their work to routine quality control checks.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The consultant's contract", "Training logs", "Quality control reports", "The job description"],
+    "citations": [
+      {
+        "text": "Workers services are directly integrated into the primary service supplied by the employer ... Worker requires training and periodic supervision ... Worker is subject to routine quality control checks",
+        "page_number": 37,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_156",
+    "scenario_text": "A TWC tax auditor arrives and requests to see the company's 'IRS Forms 1099, 1096 and Master vendor files' and the 'General ledger' to search for misclassified workers. The company comptroller provides the requested documents.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The auditor's document request list", "The general ledger", "Copies of 1099s", "The audit report"],
+    "citations": [
+      {
+        "text": "Specific records that an auditor might search include: ... General ledger IRS Forms 1099, 1096 and Master vendor files",
+        "page_number": 39,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_157",
+    "scenario_text": "During a TWC tax audit, the manager becomes very nervous and starts volunteering information about other departments and workers that the auditor had not asked about. This behavior unnecessarily prolongs the audit.",
+    "alleged_issue": "Other",
+    "label": "broken",
+    "evidence_needed": ["The auditor's statement or notes", "The manager's statement", "The list of original questions asked"],
+    "citations": [
+      {
+        "text": "Do not initiate chatting. Do not volunteer information that has not been requested.",
+        "page_number": 39,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_158",
+    "scenario_text": "A TWC tax audit finds that a company owes significant back taxes and interest. The company's owner contacts the TWC Tax Department to request an installment payment plan.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The final audit determination", "The notice of taxes owed", "Email or letter requesting a payment plan"],
+    "citations": [
+      {
+        "text": "In such a case, installment payment plans are available simply by asking the Tax Department.",
+        "page_number": 39,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_159",
+    "scenario_text": "A TWC tax audit determines that several workers were misclassified as contractors. The company manager disagrees with the ruling and files an appeal to be heard under Commission Rule 13.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The audit determination letter", "The written appeal request", "Reference to Commission Rule 13"],
+    "citations": [
+      {
+        "text": "An employer who disagrees with the ruling in any way has the right to request an appeal hearing under Commission Rule 13 (40 T.A.C. 815.113).",
+        "page_number": 39,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "Employer Guidance"
+      }
+    ]
+  },
+  {
+    "id": "TX_GUIDE_160",
+    "scenario_text": "A manager is concerned about an ongoing TWC tax audit. He is worried that the auditor will see confidential business records and that this information could be released to a competitor via a Public Information Act request. His legal counsel assures him this is not possible.",
+    "alleged_issue": "Other",
+    "label": "not_broken",
+    "evidence_needed": ["The manager's statement of concern", "Legal counsel's advice", "The Texas Public Information Act"],
+    "citations": [
+      {
+        "text": "The Public Information Act does not cover an employers business records that are furnished in connection with unemployment tax or benefit laws, so such information could never be released under the open records law.",
+        "page_number": 39,
+        "info_source": "TexasEmployementGuidebook",
+        "level": "State Law"
+      }
+    ]
+  }
+]

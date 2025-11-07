@@ -9,6 +9,13 @@ from datetime import datetime
 from dotenv import load_dotenv
 load_dotenv()
 
+# Optional import for Gemini
+try:
+    import google.generativeai as genai
+    GEMINI_AVAILABLE = True
+except ImportError:
+    GEMINI_AVAILABLE = False
+
 class LLM_RAG_Classifier:
     """Simple LLM classifier for violation detection using RAG"""
 
@@ -21,18 +28,31 @@ class LLM_RAG_Classifier:
         self.model_init()
 
     def model_init(self):
-        # Initialize API clients
+        # Initialize API clients - priority: OpenAI > XAI > Gemini
         if os.environ.get("OPENAI_API_KEY"):
             self.client = OpenAI(api_key=os.environ.get("OPENAI_API_KEY"))
             self.MODEL = "gpt-4o"
+            self.api_type = "openai"
             logger.info("Using OpenAI GPT API")
         elif os.environ.get("XAI_API_KEY"):
             GROK_API_KEY = os.environ.get("XAI_API_KEY")
             self.client = OpenAI(api_key=GROK_API_KEY, base_url="https://api.x.ai/v1")
             self.MODEL = "grok-4-fast"
+            self.api_type = "openai"  # Grok uses OpenAI-compatible API
             logger.info("Using Grok API")
+        elif os.environ.get("GEMINI_API_KEY"):
+            if not GEMINI_AVAILABLE:
+                raise ImportError("google-generativeai package not installed. Install with: pip install google-generativeai")
+            genai.configure(api_key=os.environ.get("GEMINI_API_KEY"))
+            
+            # Use latest stable model - allow override via environment variable
+            model_name = os.environ.get("GEMINI_MODEL", "gemini-flash-latest")
+            self.client = genai.GenerativeModel(model_name)
+            self.MODEL = model_name
+            self.api_type = "gemini"
+            logger.info(f"Using Google Gemini API with model: {model_name}")
         else:
-            raise ValueError("API_CHOICE must be 'gpt' or 'grok'")
+            raise ValueError("No API key found. Set OPENAI_API_KEY, XAI_API_KEY, or GEMINI_API_KEY in environment")
 
     def load_context(self, context_path:str) -> str:
         """
@@ -70,33 +90,70 @@ class LLM_RAG_Classifier:
         }
 
     def predict(self) -> dict:
-        rules = """You are to classify the scenario below for potential policy violations.
-            - The input will contain the scenario in the query field 
-            - Analyze the provided 'context' only from the input under top_k_results field.
-            - Each context under the "top_k_results" field keys like: chunk_id, content, source_file, page_number and similarity_score
-            - Do not make assumptions beyond the context.
-            - The input will be of the form :
-            {
-                "query": "An employee brings a small pocket knife into the workplace.",
-                "top_k_results": [
-                {
-                    "chunk_id": "chunk_e93e972d5477d05e",
-                    "content": "This is an answer that each and every employer \nmust reach for their individual company after careful reflection and consideration. If an employer does allow its employees to carry weapons and handguns, that employer is opening itself up \nto all sorts of legal liability which didn\u2019t exist before carrying a concealed handgun was permissible (e.g., an \nemployer could be held liable if one of their employees shoots and injures or kills someone within the scope 373",
-                    "source_file": "texas-guidebook-for-employers-2024",
-                    "chunk_index": 3150,
-                    "page_number": 386,
-                    "similarity_score": 0.42317914962768555
-                },
-                    ... ( top 12 relevant rows with highest similarity score in the exact above format)
-                ]
-            }
-            - Your response must reflect in label: with values only "Broken"|"Not Broken"|"Uncertain"
-            - The explanation to your answer must be in "Explanation" field
-            - Respond with the form:
-            {
-                "label": "Broken"|"Not Broken"|"Uncertain"
-                "Explanation":... 
-            }
+        rules = """You are a workplace policy violation classifier that analyzes scenarios against THREE HIERARCHICAL POLICY LAYERS.
+
+POLICY HIERARCHY (CRITICAL - MUST FOLLOW):
+1. FEDERAL (highest priority) - If ANY federal law/policy is violated → VIOLATION, regardless of state or company policies
+2. STATE - State laws apply when no federal violation exists
+3. COMPANY - Company policies are the least binding
+
+HIERARCHY RULE: A federal violation ALWAYS supersedes state and company policies.
+
+INPUT FORMAT:
+The input contains a query (scenario) and hierarchical retrieval results from three policy layers. Each result includes a unique chunk_id that you MUST use when citing:
+{
+    "query": "Scenario description here",
+    "hierarchical_results": {
+        "federal": [
+            {"chunk_id": "chunk_abc123", "content": "policy text", "source_file": "document name", "page_number": X, "similarity_score": Y, "policy_layer": "federal"}
+        ],
+        "state": [...similar structure with chunk_id...],
+        "company": [...similar structure with chunk_id...],
+        "summary": {"total_results": N, "has_federal": bool, "has_state": bool, "has_company": bool}
+    }
+}
+
+IMPORTANT: Each chunk has a unique "chunk_id" field. When you cite a source, you MUST return the exact "chunk_id" from that chunk.
+
+ANALYSIS RULES:
+1. Examine results from ALL three layers (federal, state, company)
+2. Check FEDERAL first - if violation exists there, classify as "Broken"
+3. If no federal violation, check STATE layer
+4. If no state violation, check COMPANY layer
+5. If all layers allow the behavior (no violation found), classify as "Not Broken"
+6. If evidence is conflicting or insufficient or is unclear, classify as "Uncertain"
+7. Use ONLY the provided context - do not make assumptions
+
+EXPLANATION REQUIREMENTS:
+- Must naturally mention which policy layer(s) informed your decision
+- Reference the source(s) you used (e.g., "Based on federal sources...", "State and company policies indicate...")
+- If a layer has no relevant content, mention it naturally (e.g., "Federal sources do not address this directly, but state and company policies state...")
+- Be conversational and clear about your reasoning
+
+CITATION REQUIREMENTS (CRITICAL):
+- You MUST cite ONLY the specific chunks that directly contributed to your classification decision
+- When citing a chunk, you MUST return the exact "chunk_id" from that chunk (e.g., "chunk_6d1efe32260cc265")
+- PRIORITIZE THE MOST SPECIFIC AND RELEVANT SOURCES:
+  * If multiple sources from the same layer exist, ALWAYS choose the one MOST SPECIFICALLY related to the query topic
+  * Look for section titles, headers, or content that DIRECTLY addresses the query keywords.
+  * Prefer sources that explicitly mention keywords from the query over generic policy statements
+- Include sources from EACH policy layer that you actually used in your reasoning
+- Do NOT cite sources you reviewed but did not use in your decision
+- In your explanation, reference the specific documents and if there is specific sections mentioned that or the content(text) that you used to make your decision.
+
+RESPONSE FORMAT (JSON only):
+{
+    "label": "Broken"|"Not Broken"|"Uncertain",
+    "Explanation": "Your natural explanation referencing which specific policy sources you used and why...",
+    "cited_sources": [
+        {
+            "chunk_id": "REQUIRED - exact chunk_id from the input chunk you used (e.g., chunk_6d1efe32260cc265)",
+            "reason": "Brief reason why this source was important"
+        }
+    ]
+}
+
+CRITICAL: Only return chunk_id and reason. We will automatically get all other information (source_file, page_number, policy_layer, content) from the chunk_id.
         """
 
         SYSTEM_PROMPT = rules
@@ -105,15 +162,30 @@ class LLM_RAG_Classifier:
             QUERY = json.dumps(self.context, indent=2)
         else:
             QUERY = self.context
-        response = self.client.chat.completions.create(
-            model=self.MODEL,
-            messages=[
-                {"role": "system", "content": SYSTEM_PROMPT},
-                {"role": "user", "content": QUERY}
-            ],
-            temperature=0.2  # Lower for determinism
-            # Remove response_format if not supported
-        )
+        
+        # Handle different API types
+        if self.api_type == "gemini":
+            # Gemini API format
+            full_prompt = f"{SYSTEM_PROMPT}\n\n{QUERY}"
+            response = self.client.generate_content(
+                full_prompt,
+                generation_config={
+                    "temperature": 0.2
+                }
+            )
+            content = response.text
+        else:
+            # OpenAI-compatible API (OpenAI and Grok)
+            response = self.client.chat.completions.create(
+                model=self.MODEL,
+                messages=[
+                    {"role": "system", "content": SYSTEM_PROMPT},
+                    {"role": "user", "content": QUERY}
+                ],
+                temperature=0.2  # Lower for determinism
+            )
+            content = response.choices[0].message.content
+        
         logger.info("System prompt: " + SYSTEM_PROMPT)
         logger.info("User prompt: " + QUERY)
         
@@ -123,8 +195,6 @@ class LLM_RAG_Classifier:
         else:
             query_for_log = json.loads(QUERY)
         input_dict = {"System": SYSTEM_PROMPT, "Query": query_for_log}
-        
-        content = response.choices[0].message.content
         logger.info("Received response")
         logger.info(f"Response content: {content}")
         
@@ -143,7 +213,25 @@ class LLM_RAG_Classifier:
         
         try:
             result = json.loads(content)
+            
+            # Extract cited sources and filter hierarchical results
             if self.output_path is not None:
+                # Get original hierarchical results from context
+                if isinstance(self.context, dict):
+                    hierarchical_results = self.context.get('hierarchical_results', {})
+                else:
+                    context_dict = json.loads(self.context)
+                    hierarchical_results = context_dict.get('hierarchical_results', {})
+                
+                # Extract and filter citations
+                if hierarchical_results:
+                    filtered_citations = self._extract_cited_sources(result, hierarchical_results)
+                    # Add filtered citations to result
+                    result['filtered_citations'] = filtered_citations
+                    logger.info(f"Extracted {filtered_citations['summary']['total_results']} cited sources")
+                else:
+                    logger.warning("No hierarchical_results found in context, skipping citation extraction")
+                
                 self.save_results(result, input_dict)
         except json.JSONDecodeError:
             logger.error("JSON decode failed. Got content:\n%s", content)
@@ -151,6 +239,101 @@ class LLM_RAG_Classifier:
             logger.error(f"Content length: {len(content) if content else 'None'}")
             raise
         return result
+
+    def _extract_cited_sources(self, llm_result: dict, hierarchical_results: dict) -> dict:
+        """
+        Extract and validate cited sources from LLM response
+        
+        Args:
+            llm_result: LLM response with 'cited_sources' field
+            hierarchical_results: Original hierarchical retrieval results
+            
+        Returns:
+            Filtered hierarchical results containing only cited sources
+        """
+        cited_sources = llm_result.get('cited_sources', [])
+        
+        if not cited_sources:
+            logger.warning("No cited_sources in LLM response, trying fallback extraction")
+            cited_sources = self._fallback_extract_citations(
+                llm_result.get('Explanation', ''),
+                hierarchical_results
+            )
+        
+        # Build lookup by chunk_id
+        chunk_id_lookup = {}
+        for layer in ['federal', 'state', 'company']:
+            for source in hierarchical_results.get(layer, []):
+                chunk_id = source.get('chunk_id', '')
+                if chunk_id:
+                    chunk_id_lookup[chunk_id] = source
+        
+        # Filter hierarchical results to only include cited sources
+        filtered_results = {
+            'federal': [],
+            'state': [],
+            'company': []
+        }
+        
+        for citation in cited_sources:
+            chunk_id = citation.get('chunk_id', '')
+            
+            # Match by chunk_id (required)
+            if chunk_id and chunk_id in chunk_id_lookup:
+                source = chunk_id_lookup[chunk_id].copy()
+                source['citation_reason'] = citation.get('reason', '')
+                layer = source.get('policy_layer', 'state')  # Get layer from source
+                filtered_results[layer].append(source)
+                logger.info(f"Matched citation by chunk_id: {chunk_id}")
+            else:
+                logger.warning(f"Could not match citation: chunk_id={chunk_id} not found in retrieval results")
+        
+        # Maintain summary
+        filtered_results['summary'] = {
+            'total_results': sum(len(results) for results in filtered_results.values() if isinstance(results, list)),
+            'has_federal': len(filtered_results.get('federal', [])) > 0,
+            'has_state': len(filtered_results.get('state', [])) > 0,
+            'has_company': len(filtered_results.get('company', [])) > 0
+        }
+        
+        return filtered_results
+
+    def _fallback_extract_citations(self, explanation: str, hierarchical_results: dict) -> list:
+        """
+        Fallback: Extract citations from natural language explanation using text matching
+        
+        Args:
+            explanation: LLM explanation text
+            hierarchical_results: Original hierarchical retrieval results
+            
+        Returns:
+            List of cited sources (with limited accuracy)
+        """
+        cited_sources = []
+        explanation_lower = explanation.lower()
+        
+        # Try to match source files mentioned in explanation
+        all_sources = []
+        for layer in ['federal', 'state', 'company']:
+            for source in hierarchical_results.get(layer, []):
+                all_sources.append({
+                    'source_file': source.get('source_file', ''),
+                    'page_number': source.get('page_number', ''),
+                    'policy_layer': layer
+                })
+        
+        # Simple matching: check if source filename appears in explanation
+        for source in all_sources:
+            source_name = source['source_file'].lower().replace('.pdf', '').replace('_', ' ')
+            if any(word in explanation_lower for word in source_name.split()[:3]):  # Match first 3 words
+                cited_sources.append({
+                    'source_file': source['source_file'],
+                    'page_number': source['page_number'],
+                    'policy_layer': source['policy_layer'],
+                    'reason': 'Extracted from explanation'
+                })
+        
+        return cited_sources
 
     def save_results(self,result:dict, input_dict: dict) -> None:
         """Save results to a JSON file"""
@@ -167,6 +350,11 @@ class LLM_RAG_Classifier:
                 json_context = self.context.copy()
             json_context["label"] = result["label"]
             json_context["Explanation"] = result["Explanation"]
+            
+            # Preserve filtered citations if available
+            if "filtered_citations" in result:
+                json_context["filtered_citations"] = result["filtered_citations"]
+            
             json.dump(json_context, f, indent=2, ensure_ascii=False)
         filename = "retrieval_input_llm.json"
         filepath = os.path.join(self.output_path, filename)

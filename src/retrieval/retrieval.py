@@ -16,7 +16,7 @@ from src.utils.logger_config import logger
 
 class SimpleRetriever:
     """
-    Simple FAISS-based Vector Retrieval System
+    Simple FAISS-based Vector Retrieval System with Hierarchical Policy Layers
     """
     
     def __init__(self, vector_db_path: str = "data/processed/_vectors"):
@@ -41,12 +41,39 @@ class SimpleRetriever:
             self.faiss_index = self._load_faiss_index()
             self.chunks_data = self._load_chunks_data()
             
+            # Build layer indices for efficient filtering
+            self._build_layer_indices()
+            
             logger.info(f"Simple Retriever initialized successfully")
             logger.info(f"Index contains {self.faiss_index.ntotal} chunks")
             
         except Exception as e:
             logger.error(f"Error initializing Simple Retriever: {str(e)}")
             raise
+    
+    def _build_layer_indices(self):
+        """Build indices for each policy layer for efficient filtering"""
+        try:
+            self.layer_indices = {
+                'federal': [],
+                'state': [],
+                'company': []
+            }
+            
+            for idx, chunk in enumerate(self.chunks_data):
+                policy_layer = chunk.get('policy_layer', 'state')
+                if policy_layer in self.layer_indices:
+                    self.layer_indices[policy_layer].append(idx)
+            
+            logger.info(f"Layer distribution: "
+                       f"Federal={len(self.layer_indices['federal'])}, "
+                       f"State={len(self.layer_indices['state'])}, "
+                       f"Company={len(self.layer_indices['company'])}")
+            
+        except Exception as e:
+            logger.error(f"Error building layer indices: {str(e)}")
+            # Fallback to empty indices
+            self.layer_indices = {'federal': [], 'state': [], 'company': []}
     
     def _load_config(self) -> Dict:
         """Load vector database configuration"""
@@ -107,6 +134,69 @@ class SimpleRetriever:
             
         except Exception as e:
             logger.error(f"Error performing search: {str(e)}")
+            raise
+    
+    def search_hierarchical(self, query: str, top_k_per_layer: int = 5) -> Dict[str, List[Dict]]:
+        """
+        Hierarchical search - get top-K from each policy layer
+        
+        Args:
+            query: Input query text
+            top_k_per_layer: Number of top results to return from each layer
+            
+        Returns:
+            Dictionary with results for each layer: {'federal': [...], 'state': [...], 'company': [...]}
+        """
+        try:
+            logger.info(f"Hierarchical search for: '{query[:50]}...'")
+            
+            # Encode query to embedding
+            query_embedding = self.embedding_model.encode([query])
+            query_embedding = query_embedding.astype('float32')
+            
+            hierarchical_results = {
+                'federal': [],
+                'state': [],
+                'company': []
+            }
+            
+            # Search in each layer
+            for layer in ['federal', 'state', 'company']:
+                layer_indices = self.layer_indices[layer]
+                
+                if not layer_indices:
+                    logger.warning(f"No chunks found for layer: {layer}")
+                    continue
+                
+                # Search all vectors (can't restrict FAISS search to subset directly)
+                # So we search large K and filter by layer
+                search_k = min(len(self.chunks_data), top_k_per_layer * 50)  # Search more to get enough per layer
+                scores, indices = self.faiss_index.search(query_embedding, search_k)
+                
+                # Filter results by layer
+                layer_results = []
+                layer_indices_set = set(layer_indices)
+                
+                for i in range(search_k):
+                    if indices[0][i] == -1:
+                        continue
+                    
+                    chunk_idx = indices[0][i]
+                    if chunk_idx in layer_indices_set:
+                        chunk = self.chunks_data[chunk_idx].copy()
+                        chunk['similarity_score'] = float(scores[0][i])
+                        layer_results.append(chunk)
+                        
+                        if len(layer_results) >= top_k_per_layer:
+                            break
+                
+                hierarchical_results[layer] = layer_results
+                logger.info(f"Layer '{layer}': {len(layer_results)} results")
+            
+            return hierarchical_results
+            
+        except Exception as e:
+            logger.error(f"Error performing hierarchical search: {str(e)}")
             raise
 
 
