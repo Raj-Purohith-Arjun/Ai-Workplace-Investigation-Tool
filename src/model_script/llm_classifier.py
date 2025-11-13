@@ -358,7 +358,7 @@ CRITICAL: Only return chunk_id and reason. We will automatically get all other i
             json.dump(json_context, f, indent=2, ensure_ascii=False)
         filename = "retrieval_input_llm.json"
         filepath = os.path.join(self.output_path, filename)
-        with open(filepath, 'w') as f:
+        with open(filepath, 'w', encoding = "utf-8") as f:
             json.dump(input_dict, f, indent=2, ensure_ascii=False)
 
 def llm_predict_from_file(input_path):
