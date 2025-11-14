@@ -92,7 +92,7 @@ class SimpleRetriever:
     def _load_chunks_data(self) -> List[Dict]:
         """Load chunks JSON data"""
         chunks_path = os.path.join(self.vector_db_path, "metadata", "chunks.json")
-        with open(chunks_path, 'r') as f:
+        with open(chunks_path, 'r',encoding = "utf-8") as f:
             data = json.load(f)
         
         chunks = data['chunks']
