@@ -6,15 +6,16 @@ import { Badge } from "@/components/ui/badge";
 import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
-import { getCurrentUser, logout } from "@/lib/storage"; // Removed unused storage functions
-import { Case } from "@/types/case";
+import { getCurrentUser, logout } from "@/lib/storage";
+import { Case, CaseVerdict, Citation } from "@/types/case";
 import { LogOut, Clock, AlertCircle } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 
+const GRACE_API_URL = import.meta.env.VITE_GRACE_API_URL;
 const HRDashboard = () => {
   const [cases, setCases] = useState<Case[]>([]);
   const [selectedCase, setSelectedCase] = useState<Case | null>(null);
-  const [finalVerdict, setFinalVerdict] = useState<"Policy/Law Broken" | "Policy/Law Not Broken">("Policy/Law Broken");
+  const [finalVerdict, setFinalVerdict] = useState<CaseVerdict>("Broken");
   const [hrNotes, setHrNotes] = useState("");
   const navigate = useNavigate();
   const { toast } = useToast();
@@ -31,15 +32,16 @@ const HRDashboard = () => {
   const loadCases = async () => {
     try {
       const params = new URLSearchParams({ status: "Uncertain" });
-      const response = await fetch(`http://127.0.0.1:5000/api/cases?${params.toString()}`);
+      const response = await fetch(`${GRACE_API_URL}/api/cases?${params.toString()}`);
       
       if (response.ok) {
         const data: Case[] = await response.json();
-        // Convert date strings to Date objects
+        
         const formattedData = data.map(c => ({
           ...c,
           submission_timestamp: new Date(c.submission_timestamp),
           review_timestamp: c.review_timestamp ? new Date(c.review_timestamp) : null,
+          citations: Array.isArray(c.citations) ? c.citations : [], 
         }));
         setCases(formattedData);
       } else {
@@ -78,7 +80,7 @@ const HRDashboard = () => {
         hr_notes: hrNotes,
       };
 
-      const response = await fetch(`http://127.0.0.1:5000/api/cases/${selectedCase.id}/review`, {
+      const response = await fetch(`${GRACE_API_URL}/api/cases/${selectedCase.id}/review`, {
         method: "PUT",
         headers: {
           "Content-Type": "application/json",
@@ -92,10 +94,9 @@ const HRDashboard = () => {
           title: "Failed to submit review",
           description: "The server returned an error.",
         });
-        return; // Stop if the review failed to save
+        return; 
       }
 
-      // If successful, show toast and refresh
       toast({
         title: "Review Submitted",
         description: "The case has been reviewed and the manager notified.",
@@ -115,7 +116,7 @@ const HRDashboard = () => {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-cover bg-center bg-no-repeat relative overflow-Y-scroll bg-fixed" style={{ backgroundImage: "url('/main-bg.png')" }}>
+    <div className="min-h-screen flex flex-col bg-cover bg-center bg-no-repeat relative overflow-y-scroll bg-fixed" style={{ backgroundImage: "url('/main-bg.png')" }}>
       <header className="relative h-28 bg-cover bg-center flex items-center justify-end px-8 shadow-md" style={{ backgroundImage: "url('/header-bg.png')" }}>
         <Button variant="ghost" onClick={handleLogout}>
           <LogOut className="w-4 h-4 mr-2" />
@@ -208,13 +209,16 @@ const HRDashboard = () => {
 
                     <div>
                       <h3 className="font-semibold mb-2">Citations</h3>
-                      <ul className="space-y-1">
-                        {selectedCase.citations.map((citation, index) => (
+                      <ul className="space-y-3">
+                        {selectedCase.citations.map((citation: Citation, index) => (
                           <li
                             key={index}
                             className="text-sm text-muted-foreground pl-4 border-l-2 border-primary"
                           >
-                            {citation}
+                            <strong>{citation.category}: {citation.source_file} (Page: {citation.page_number || 'N/A'})</strong>
+                            <blockquote className="mt-1 pl-2 border-l-2 border-gray-300 dark:border-gray-700 italic">
+                              "{citation.content}"
+                            </blockquote>
                           </li>
                         ))}
                       </ul>
@@ -237,8 +241,8 @@ const HRDashboard = () => {
                           <SelectValue />
                         </SelectTrigger>
                         <SelectContent>
-                          <SelectItem value="Policy/Law Broken">Policy/Law Broken</SelectItem>
-                          <SelectItem value="Policy/Law Not Broken">Policy/Law Not Broken</SelectItem>
+                          <SelectItem value="Broken">Broken</SelectItem>
+                          <SelectItem value="Not Broken">Not Broken</SelectItem>
                         </SelectContent>
                       </Select>
                     </div>

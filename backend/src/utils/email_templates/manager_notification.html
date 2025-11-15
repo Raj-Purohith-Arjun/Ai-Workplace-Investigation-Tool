@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Decision Made — Case {{case_id}}</title>
+    <style>
+      body { margin: 0; padding: 0; background-color: #f4f6f8; font-family: Arial, Helvetica, sans-serif; }
+      .container { width: 100%; max-width: 900px; margin: 24px auto; background: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,0.06); }
+      .header { background-color: #700000; color: #ffffff; padding: 16px 20px; }
+      .header h1 { margin: 0; font-size: 18px; }
+      .preheader { display:none; font-size:1px; color:#f4f6f8; line-height:1px; max-height:0px; max-width:0px; opacity:0; overflow:hidden; }
+      .content { padding: 20px; color: #111827; font-size: 14px; line-height: 1.4; }
+      .label { font-weight: 600; color: #374151; margin-bottom: 6px; display:block; }
+      .case-table { width: 100%; border-collapse: collapse; margin: 12px 0 18px 0; }
+      .case-table td { padding: 8px 10px; border-bottom: 1px solid #eef2f7; vertical-align: top; }
+      .case-table td.key { width: 36%; font-weight: 600; color: #374151; background:#fbfdff; }
+      .cta { text-align: center; padding: 16px 20px 28px 20px; }
+      .btn { display: inline-block; text-decoration: none; padding: 11px 18px; border-radius: 6px; background-color: #700000; color: #ffffff; font-weight: 600; }
+      .note { font-size: 12px; color: #6b7280; margin-top: 12px; }
+      .footer { background: #ffffff; padding: 14px 20px; text-align: center; font-size: 12px; color: #9ca3af; }
+      @media (max-width: 420px) {
+        .container { margin: 12px; }
+        .header h1 { font-size: 16px; }
+      }
+    </style>
+  </head>
+  <body>
+    <span class="preheader">HR has completed the review for Case {{case_id}}. View the decision in GRACE Portal.</span>
+
+    <div class="container" role="article" aria-label="Case decision notification">
+      <div class="header" role="banner">
+        <h1>Decision Made - Case {{case_id}}</h1>
+      </div>
+
+      <div class="content" role="main">
+        <p>Howdy {{manager_name}},</p>
+
+        <p class="label">Summary</p>
+        <p>
+          The HR team has completed their review for the case you submitted (<strong>ID: {{case_id}}</strong>).
+          The decision and any related notes are now available in the GRACE system.
+        </p>
+
+        <table class="case-table" role="table" aria-label="Case details">
+          <tr>
+            <td class="key">Case ID</td>
+            <td>{{case_id}}</td>
+          </tr>
+          <tr>
+            <td class="key">Original Scenario</td>
+            <td>{{original_scenario}}</td>
+          </tr>
+          <tr>
+            <td class="key">GRACE Initial Verdict</td>
+            <td><strong>{{llm_initial_verdict}}</strong></td>
+          </tr>
+          <tr>
+            <td class="key">HR Final Decision</td>
+            <td><strong style="color:#881b1b;">{{hr_final_decision}}</strong></td>
+          </tr>
+          <tr>
+            <td class="key">HR Remarks</td>
+            <td>{{hr_comments}}</td>
+          </tr>
+          <tr>
+            <td class="key">Reviewed by</td>
+            <td>{{hr_manager_name}} ({{hr_manager_email}})</td>
+          </tr>
+          <tr>
+            <td class="key">Decision Date</td>
+            <td>{{decision_date}}</td>
+          </tr>
+        </table>
+
+        <p class="label">Next Steps</p>
+        <ol>
+          <li>Review HR’s decision and remarks in the GRACE system.</li>
+          <li>Communicate outcomes, if necessary, to your team or concerned individual(s).</li>
+          <li>Close or escalate the case based on HR’s instructions.</li>
+        </ol>
+
+        <div class="cta">
+          <a href="http://localhost:8080/chatbot" class="btn" target="_blank" rel="noopener noreferrer">View Decision in GRACE Portal</a>
+        </div>
+
+        <p class="note">
+          <strong>Note:</strong> This decision was made after HR review based on your submitted scenario and GRACE’s AI recommendation.
+        </p>
+
+        <p class="note">
+          If you have questions about this decision, please contact the HR team at <a href="mailto:adarsh0801@tamu.edu">adarsh0801@tamu.edu</a>.
+        </p>
+
+        <p>Thank you,<br/><em>GRACE System</em></p>
+
+        <p style="margin-top:10px; font-size:12px; color:#6b7280;">
+          This is an automated message - please do not reply. To view the complete decision, log in to the GRACE Portal using the button above.
+        </p>
+      </div>
+
+      <div class="footer" role="contentinfo">
+        © 2025 • GRACE System
+      </div>
+    </div>
+  </body>
+</html>

@@ -12,7 +12,7 @@ huggingface-hub>=0.23.0
 # Embeddings & retrieval
 sentence-transformers>=2.7.0
 faiss-cpu>=1.8.0
-pfet>=0.3.1
+peft>=0.3.1
 
 # RAG orchestration
 langchain>=0.2.11
@@ -26,7 +26,7 @@ tqdm>=4.66.4
 scikit-learn>=1.5.1
 
 # API & serving
-"fastapi[standard]">=0.111.0
+fastapi[standard]>=0.111.0
 uvicorn>=0.30.0
 pydantic>=2.8.0
 
@@ -55,3 +55,7 @@ loguru
 
 # Environment management
 python-dotenv>=1.0.0
+
+# Email handling
+resend
+jinja2

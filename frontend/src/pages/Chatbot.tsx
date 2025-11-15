@@ -1,13 +1,15 @@
-import { useState, useEffect, useMemo } from "react";
+import { useState, useEffect, useMemo, useCallback } from "react";
 import { useNavigate } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { getCurrentUser, logout } from "@/lib/storage";
-import { Case, CaseVerdict } from "@/types/case";
+// --- 1. IMPORT THE NEW CITATION TYPE ---
+import { Case, CaseVerdict, Citation } from "@/types/case";
 import { AlertCircle, CheckCircle, HelpCircle, LogOut, Clock, Loader2, ListChecks, CheckSquare } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
+
 import {
   Dialog,
   DialogContent,
@@ -18,15 +20,65 @@ import {
   DialogClose,
 } from "@/components/ui/dialog";
 
+// Type for the raw LLM API Response
+type ApiCitationItem = {
+  content: string;
+  source_file: string;
+  page_number: string;
+  [key: string]: any;
+};
+
+type LlmApiResponse = {
+  label: CaseVerdict;
+  Explanation: string;
+  filtered_citations?: {
+    federal: ApiCitationItem[];
+    state: ApiCitationItem[];
+    company: ApiCitationItem[];
+  };
+  [key: string]: any;
+};
+
+/**
+ * --- 2. UPDATED HELPER FUNCTION ---
+ * Flattens the complex citation object from the API
+ * into a simple array of our new Citation type.
+ */
+const flattenCitations = (citationsObj: LlmApiResponse['filtered_citations']): Citation[] => {
+  if (!citationsObj) return [];
+
+  const allCitations: Citation[] = [];
+  
+  const processCategory = (category: string, items: ApiCitationItem[]) => {
+    items.forEach(item => {
+      allCitations.push({
+        ...item, // This includes content, source_file, page_number
+        category: category, 
+      });
+    });
+  };
+
+  processCategory("Federal", citationsObj.federal || []);
+  processCategory("State", citationsObj.state || []);
+  processCategory("Company", citationsObj.company || []);
+
+  return allCitations;
+};
+// --- END UPDATE ---
+
 
 const Chatbot = () => {
   const [scenario, setScenario] = useState("");
   const [isAnalyzing, setIsAnalyzing] = useState(false);
+  
+  // --- 3. UPDATED RESULT STATE ---
   const [result, setResult] = useState<{
     verdict: CaseVerdict;
     explanation: string;
-    citations: string[];
+    citations: Citation[]; // Was string[]
   } | null>(null);
+  
+  const GRACE_API_URL = import.meta.env.VITE_GRACE_API_URL;
   const navigate = useNavigate();
   const { toast } = useToast();
   const user = getCurrentUser();
@@ -36,47 +88,49 @@ const Chatbot = () => {
   
   const [viewingCase, setViewingCase] = useState<Case | null>(null);
 
-  useEffect(() => {
+  const fetchCases = useCallback(async () => {
     if (!user?.email) {
       setIsCasesLoading(false);
       return;
     }
 
-    const fetchCases = async () => {
-      try {
-        setIsCasesLoading(true);
-        const params = new URLSearchParams({ manager_email: user.email });
-        const response = await fetch(`http://127.0.0.1:5000/api/cases?${params.toString()}`);
-        
-        if (response.ok) {
-          const data: Case[] = await response.json();
-          const formattedData = data.map(c => ({
-            ...c,
-            submission_timestamp: new Date(c.submission_timestamp),
-            review_timestamp: c.review_timestamp ? new Date(c.review_timestamp) : null,
-          }));
-          setMyCases(formattedData);
-        } else {
-          toast({
-            variant: "destructive",
-            title: "Failed to load case history",
-          });
+    try {
+      const params = new URLSearchParams({ manager_email: user.email });
+      const response = await fetch(`${GRACE_API_URL}/api/cases?${params.toString()}`);
+      
+      if (response.ok) {
+        // Data now comes in with the full citation objects
+        const data: Case[] = await response.json();
+        const formattedData = data.map(c => ({
+          ...c,
+          submission_timestamp: new Date(c.submission_timestamp),
+          review_timestamp: c.review_timestamp ? new Date(c.review_timestamp) : null,
+          // Ensure citations is always an array
+          citations: Array.isArray(c.citations) ? c.citations : [],
+        }));
+        setMyCases(formattedData);
+      } else {
+        if (isCasesLoading) {
+          toast({ variant: "destructive", title: "Failed to load case history" });
         }
-      } catch (error) {
-        toast({
-          variant: "destructive",
-          title: "Server unreachable",
-        });
-      } finally {
-        setIsCasesLoading(false);
       }
-    };
+    } catch (error) {
+      if (isCasesLoading) {
+        toast({ variant: "destructive", title: "Server unreachable" });
+      }
+    } finally {
+      setIsCasesLoading(false);
+    }
+  }, [user?.email, toast, isCasesLoading]);
 
+  useEffect(() => {
     fetchCases();
-  }, [user?.email, toast]);
+    const pollInterval = setInterval(fetchCases, 10000); 
+    return () => clearInterval(pollInterval);
+  }, [fetchCases]);
 
   const previousThreeCases = useMemo(() => myCases.slice(0, 3), [myCases]);
-  const reviewedCases = useMemo(() => myCases.filter(c => c.status === "Reviewed").slice(0, 2), [myCases]);
+  const reviewedThreeCases = useMemo(() => myCases.filter(c => c.status === "Reviewed").slice(0, 3), [myCases]);
 
   if (!user || user.role !== "non-hr-manager") {
     console.log("User not logged in or incorrect role, redirecting...");
@@ -91,11 +145,7 @@ const Chatbot = () => {
     if (!scenario.trim()) return;
 
     if (!user) {
-      toast({
-        variant: "destructive",
-        title: "You are not logged in",
-        description: "Please log in to analyze a scenario.",
-      });
+      toast({ variant: "destructive", title: "You are not logged in" });
       return;
     }
 
@@ -103,43 +153,48 @@ const Chatbot = () => {
     setResult(null); 
     
     try {
-      // Simulate LLM analysis
-      await new Promise(resolve => setTimeout(resolve, 2000));
+      const analyzeResponse = await fetch(`${GRACE_API_URL}/api/analyze`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ query: scenario, top_k: 5 }),
+      });
+
+      if (!analyzeResponse.ok) {
+        throw new Error("Failed to get analysis from LLM.");
+      }
+
+      const llmResult: LlmApiResponse = await analyzeResponse.json();
+
+      // --- 4. USE THE UPDATED HELPER ---
+      const flattenedCitations = flattenCitations(llmResult.filtered_citations);
       
-      const verdicts: CaseVerdict[] = ["Policy/Law Broken", "Policy/Law Not Broken", "Uncertain"];
-      const verdict = verdicts[Math.floor(Math.random() * verdicts.length)];
-      
-      const mockResult = {
-        verdict,
-        explanation: verdict === "Uncertain" 
-          ? "This scenario contains ambiguous elements that require HR review."
-          : verdict === "Policy/Law Broken"
-          ? "This scenario constitutes a policy violation."
-          : "This scenario appears compliant.",
-        citations: [
-          "Employee Handbook, Section 4.2",
-          "Workplace Conduct Policy, Article 3.1",
-        ],
+      const realResult = {
+        verdict: llmResult.label || "Uncertain",
+        explanation: llmResult.Explanation || "No explanation provided.",
+        citations: flattenedCitations, // Now an array of Citation objects
       };
+      // --- END UPDATE ---
 
-      setResult(mockResult);
+      setResult(realResult); // Show result in UI
 
+      // The payload for /api/cases is now correct, as the backend
+      // `citations: JSON` column will store our array of objects.
       const payload = {
         original_scenario: scenario,
-        llm_initial_verdict: mockResult.verdict,
-        llm_explanation: mockResult.explanation,
-        citations: mockResult.citations,
+        llm_initial_verdict: realResult.verdict,
+        llm_explanation: realResult.explanation,
+        citations: realResult.citations, // Pass the array of objects
         manager_email: user.email, 
       };
 
-      const response = await fetch("http://127.0.0.1:5000/api/cases", {
+      const saveResponse = await fetch(`${GRACE_API_URL}/api/cases`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload),
       });
 
-      if (response.ok) {
-        const newCase = await response.json();
+      if (saveResponse.ok) {
+        const newCase = await saveResponse.json();
         setMyCases(prevCases => [
             {
                 ...newCase,
@@ -148,22 +203,22 @@ const Chatbot = () => {
             },
             ...prevCases
         ]);
+        
         if (newCase.llm_initial_verdict === "Uncertain") {
-          toast({
-            title: "Case Escalated to HR",
-            description: "Your scenario has been escalated to HR for further review.",
-          });
+          toast({ title: "Case Escalated to HR" });
+        } else {
+          toast({ title: "Case Submitted" });
         }
       } else {
-        toast({
-          variant: "destructive",
-          title: "Failed to Save Case",
-        });
+        throw new Error("Failed to save the case to the database.");
       }
-    } catch (error) {
+
+    } catch (error: any) {
+      console.error("Analysis failed:", error);
       toast({
           variant: "destructive",
-          title: "Server Unreachable",
+          title: "Analysis Failed",
+          description: error.message || "Please check the server.",
       });
     } finally {
       setIsAnalyzing(false);
@@ -172,23 +227,26 @@ const Chatbot = () => {
 
   const getVerdictIcon = (verdict: CaseVerdict) => {
     switch (verdict) {
-      case "Policy/Law Broken":
+      case "Broken":
         return <AlertCircle className="w-5 h-5" />;
-      case "Policy/Law Not Broken":
+      case "Not Broken":
         return <CheckCircle className="w-5 h-5" />;
       case "Uncertain":
+      default:
         return <HelpCircle className="w-5 h-5" />;
     }
   };
 
-  const getVerdictColor = (verdict: CaseVerdict) => {
+  const getVerdictColor = (verdict: CaseVerdict | string | undefined | null) => {
     switch (verdict) {
-      case "Policy/Law Broken":
+      case "Broken":
         return "bg-destructive text-destructive-foreground";
-      case "Policy/Law Not Broken":
+      case "Not Broken":
         return "bg-green-600 text-white";
       case "Uncertain":
         return "bg-yellow-600 text-white";
+      default:
+        return "bg-gray-500 text-white";
     }
   };
 
@@ -227,7 +285,6 @@ const Chatbot = () => {
 
       <main className="container mx-auto px-4 py-8 max-w-7xl"> 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-
           <div className="lg:col-span-1 flex flex-col gap-6">
             {renderCaseList(
               "Recent Submissions",
@@ -235,7 +292,6 @@ const Chatbot = () => {
               previousThreeCases,
               "You have not submitted any cases yet.",
               (c) => (
-                // --- 3. ADD CLICK HANDLER ---
                 <div
                   key={c.id}
                   className="p-3 rounded-lg border bg-card cursor-pointer transition-colors hover:bg-muted/50"
@@ -260,10 +316,9 @@ const Chatbot = () => {
             {renderCaseList(
               "HR Reviewed Cases",
               <CheckSquare className="w-5 h-5" />,
-              reviewedCases,
+              reviewedThreeCases, 
               "No cases have been reviewed by HR yet.",
               (c) => (
-                // --- 3. ADD CLICK HANDLER ---
                 <div
                   key={c.id}
                   className="p-3 rounded-lg border bg-card cursor-pointer transition-colors hover:bg-muted/50"
@@ -340,16 +395,21 @@ const Chatbot = () => {
                     <p className="text-muted-foreground">{result.explanation}</p>
                   </div>
                   
+                  {/* --- 5. UPDATE RESULT CARD UI --- */}
                   <div>
                     <h3 className="font-semibold mb-2">Relevant Citations</h3>
-                    <ul className="space-y-1">
+                    <ul className="space-y-3">
                       {result.citations.map((citation, index) => (
                         <li key={index} className="text-sm text-muted-foreground pl-4 border-l-2 border-primary">
-                          {citation}
+                          <strong>{citation.category}: {citation.source_file} (Page: {citation.page_number || 'N/A'})</strong>
+                          <blockquote className="mt-1 pl-2 border-l-2 border-gray-300 dark:border-gray-700 italic">
+                            "{citation.content}"
+                          </blockquote>
                         </li>
                       ))}
                     </ul>
                   </div>
+                  {/* --- END UPDATE --- */}
 
                   {result.verdict === "Uncertain" && (
                     <div className="bg-yellow-50 dark:bg-yellow-950 border border-yellow-200 dark:border-yellow-800 rounded-lg p-4">
@@ -364,7 +424,6 @@ const Chatbot = () => {
           </div>
         </div>
 
-        {/* --- 4. ADD THE DIALOG COMPONENT --- */}
         <Dialog open={!!viewingCase} onOpenChange={(isOpen) => !isOpen && setViewingCase(null)}>
           <DialogContent className="max-w-2xl">
             {viewingCase && (
@@ -376,7 +435,6 @@ const Chatbot = () => {
                   </DialogDescription>
                 </DialogHeader>
                 <div className="space-y-4 max-h-[70vh] overflow-y-auto pr-6">
-                  {/* Scenario */}
                   <div>
                     <h3 className="font-semibold mb-2">Original Scenario</h3>
                     <p className="text-sm text-muted-foreground bg-muted p-3 rounded-lg">
@@ -384,7 +442,6 @@ const Chatbot = () => {
                     </p>
                   </div>
                   
-                  {/* AI Analysis */}
                   <div>
                     <h3 className="font-semibold mb-2">AI Analysis</h3>
                     <Badge className={getVerdictColor(viewingCase.llm_initial_verdict)}>
@@ -395,11 +452,10 @@ const Chatbot = () => {
                     </p>
                   </div>
 
-                  {/* HR Review (if it exists) */}
                   {viewingCase.status === "Reviewed" && (
                     <div className="border-t pt-4">
                       <h3 className="font-semibold mb-2 text-primary">HR Final Determination</h3>
-                      <Badge variant={viewingCase.hr_final_verdict === "Policy/Law Broken" ? "destructive" : "default"}>
+                      <Badge className={getVerdictColor(viewingCase.hr_final_verdict)}>
                         {viewingCase.hr_final_verdict}
                       </Badge>
                       <p className="text-sm text-muted-foreground mt-2">
@@ -411,17 +467,22 @@ const Chatbot = () => {
                     </div>
                   )}
 
-                  {/* Citations */}
+                  {/* --- 6. UPDATE DIALOG UI --- */}
                   <div>
                     <h3 className="font-semibold mb-2">Relevant Citations</h3>
-                    <ul className="space-y-1">
+                    <ul className="space-y-3">
+                      {/* We can now map over the objects */}
                       {viewingCase.citations.map((citation, index) => (
                         <li key={index} className="text-sm text-muted-foreground pl-4 border-l-2 border-primary">
-                          {citation}
+                          <strong>{citation.category}: {citation.source_file} (Page: {citation.page_number || 'N/A'})</strong>
+                          <blockquote className="mt-1 pl-2 border-l-2 border-gray-300 dark:border-gray-700 italic">
+                            "{citation.content}"
+                          </blockquote>
                         </li>
                       ))}
                     </ul>
                   </div>
+                  {/* --- END UPDATE --- */}
                 </div>
                 <DialogFooter>
                   <DialogClose asChild>
@@ -432,7 +493,6 @@ const Chatbot = () => {
             )}
           </DialogContent>
         </Dialog>
-        {/* --- END DIALOG --- */}
       </main>
     </div>
   );

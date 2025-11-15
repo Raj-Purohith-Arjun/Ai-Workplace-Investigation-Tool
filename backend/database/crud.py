@@ -1,20 +1,29 @@
 from sqlalchemy.orm import Session
-# --- ADD THIS IMPORT ---
-from sqlalchemy import desc
-from typing import Optional
-# --- END ADD ---
 from . import models, schemas
 import uuid
 from datetime import datetime
+from typing import Optional
 
 def create_case(db: Session, case: schemas.CaseCreate) -> models.Case:
+    
+    # --- THIS IS THE FIX ---
+    # Convert the list of Pydantic Citation objects into a list of Python dicts.
+    # The .model_dump() method turns a Pydantic model into a dictionary.
+    citations_as_dicts = [citation.model_dump() for citation in case.citations]
+    # --- END OF FIX ---
+
     db_case = models.Case(
-        id=str(uuid.uuid4()),
+        id=str(uuid.uuid4()), 
         manager_email=case.manager_email,
         original_scenario=case.original_scenario,
         llm_initial_verdict=case.llm_initial_verdict,
         llm_explanation=case.llm_explanation,
-        citations=case.citations,
+        
+        # Use the new list of dictionaries here
+        citations=citations_as_dicts, 
+        
+        # This was an old bug in your parameters list,
+        # moving 'status' to its correct place.
         status="Uncertain" if case.llm_initial_verdict == "Uncertain" else "Closed"
     )
     db.add(db_case)
@@ -37,8 +46,7 @@ def get_cases(
     if status:
         query = query.filter(models.Case.status == status)
     
-    # Always sort by newest first
-    query = query.order_by(desc(models.Case.submission_timestamp))
+    query = query.order_by(models.Case.submission_timestamp.desc())
 
     if limit:
         query = query.limit(limit)
