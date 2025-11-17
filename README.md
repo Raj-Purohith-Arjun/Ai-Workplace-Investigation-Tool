@@ -1,7 +1,10 @@
-# AI-Powered Workplace Investigation Tool
+# Grace: AI-Powered Workplace Investigation Tool
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![Python Version](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org)
+[![Framework: FastAPI](https://img.shields.io/badge/Framework-FastAPI-green.svg)](https://fastapi.tiangolo.com/)
+[![Framework: React](https://img.shields.io/badge/Framework-React-blue.svg)](https://reactjs.org/)
 
-**Capstone Project:** Texas A&M University
 
 **Team Members:**
 - Adarsh Kumar
@@ -16,128 +19,149 @@
 
 ## Overview
 
-This capstone project involves developing an AI-powered tool that guides non-HR managers and supervisors through workplace investigations with consistency, compliance, and legal defensibility. The tool uses Retrieval-Augmented Generation (RAG) with FAISS for rule retrieval and SaulLM-7B for legal reasoning.
+**Grace** is an intelligent tool designed to assist HR professionals and managers by providing clear, AI-driven analysis of workplace scenarios. It leverages a custom fine-tuned Large Language Model (`SaulM-7B`) and a hierarchical Retrieval-Augmented Generation (RAG) pipeline to classify situations against a complex three-layer policy hierarchy: **Federal Law**, **State Law**, and **Company Policy**.
+
+This tool was developed as a **Capstone Project at Texas A&M University**.
 
 
 ### Key Features (Planned)
 
-- **Input** - Plain-language workplace scenarios
-- **Output** - Classification: "broken" (violation), "not broken" (compliant), or "uncertain" (needs investigation)
+* **Hierarchical RAG:** A novel retrieval system that respects policy priority. It searches for federal violations first, then state, then company, providing a legally defensible search path.
+* **Custom Fine-Tuned LLM:** Uses **`SaulM-7B`**, a 7-billion parameter model fine-tuned on legal and HR data to specialize in workplace compliance reasoning.
+* **Explainable AI (XAI):** Every classification (`Broken`, `Not Broken`, `Uncertain`) is returned in a clean JSON format with a detailed natural-language explanation and the *exact* `chunk_id` of the policies used.
+* **Modern Tech Stack:** A responsive **React** frontend with a high-performance **FastAPI** backend.
 
-### Technical Stack
+* **Automated Email Notifications:** A system to automatically notify relevant parties (e.g., HR managers) upon the classification of a high-priority scenario.
 
-- **Language Model:** SaulLM-7B (legal reasoning optimized)
-- **Vector Database:** FAISS
-- **Framework:** Jupyter Lab on FASTER TAMU
-- **Frontend:** Streamlit (planned)
-- **Data Sources:** Federal, state, local laws, court rulings, company policies
+### Project Architecture
+![Fig1: GRACE Architecture](https://github.com/adarsh-k-tiwari/ai-workplace-investigation-tool/blob/main/backend/assets/HighLevelPipeline.png)
+
+Grace operates on a decoupled architecture, optimized for scalability and maintainability.
+*  **Frontend (React + Tailwind):** The user submits a scenario (e.g., "An employee was late...") to the React application.
+*  **Backend (FastAPI):** The request is sent to the FastAPI backend.
+*  **RAG Pipeline:** The backend embeds the query and performs a hierarchical search against a FAISS vector store containing Federal, State, and Company policies.
+*  **Prompt Assemlby:** The backend creates a large, detailed prompt containing the user's query, the retrieval rules, and the raw text of the 5-10 retrieved policy chunks.
+*  **LLM Inference:** This complete prompt is sent to the **`SaulM-7B`** model (hosted on HPRC/Azure), which analyzes the context and generates the final JSON classification.
+*  **Response:** The final JSON is passed back to the frontend for display.
 
 ### Folder Structure
 
 ```
 ai-workplace-investigation-tool/
-├── assets/                         # Images and Data Visualizations
-├── data/
-│   ├── raw/                        # Source PDF documents
-│   │   ├── Texas_LE_Easy_Guide.pdf
-│   │   ├── Atlas-Renewable-Energy-Code-of-Conduct.pdf
-│   │   ├── FairLaborStandAct.pdf
-│   │   └── texas-guidebook-for-employers-2024.pdf
-│   └── processed/                  # Processed Data fed to RAG
-│   │   ├── _vectors/               # Vector Embeddings & FAISS Index
-│   │   ├── clean_text/             # Extracted and cleaned text
-│   │   ├── paragraphs/             # Paragraph chunks
-│   │   ├── tfidf_terms/            # TF-IDF analysis results
-│   └── synthetic/                  # Synthetic Scenarios
-├── docs/                           # Documentation and presentations   
-├── logs/                           # Logging folder
-├── models/                         # Trained model
-├── notebooks/                      # Jupyter notebooks for each week
-├── resutls/                        # Results from RAG and LLM  
-├── src/    
-│   ├── app/                        # Main app for Streamlit
-│   ├── data_pipeline/    
-│   │   └── preprocessor.py         # PDF processing pipeline
-│   │   └── build_faiss.py          # Setting FAISS
-│   │   └── scenario_generator.py   # Generating Synthetic Scenarios for testing
-│   └── model_script/
-│   │   └── baseline_classifier.py  # Baseline Classifier Logistic Regression
-│   │   └── llm_classifier.py       # LLM Classifier (GPT/Grok)
-│   └── retrieval/
-│   │   └── ranker.py               # Ranker for RAG
-│   │   └── retrieval.py            # Retrieval for RAG
-│   └── utils/
-│   │   └── logger_config.py        # Logging configuration
-│   │   └── metrics.py              # Evaluation metric for model
-│   └── main.py                     # Main method to run RAG pipeline and LLM Classifier
-└── .env.example                    # environment variable example file
-└── LICENSE                         # License to use the software
-└── README.md                       # This file
-└── requirements.txt                # Module Requirements file
+├── backend/                            # Backend source code for model and fastapi endpoints
+│   ├── assets/                         # Images and Data Visualizations
+│   ├── azure/                          # Azure ML Studio setup to run Saulm-7b model
+│   ├── data/
+│   │   ├── raw/                        # Source PDF documents
+│   │   └── processed/                  # Processed Data fed to RAG
+│   │   └── synthetic/                  # Synthetic Scenarios
+│   ├── database/                       # SQLite databse setup
+│   ├── docs/                           # Documentation and presentations   
+│   ├── logs/                           # Logging folder
+│   ├── models/                         # Trained baseline and finetuned model
+│   ├── notebooks/                      # Jupyter notebooks for each week
+│   ├── resutls/                        # Results from RAG and LLM  
+│   ├── src/    
+│   │   ├── app/                        # Main app for Streamlit
+│   │   ├── data_pipeline/              # Scripts for build faiss and synthetic scenarios
+│   │   └── model_script/
+│   │   │   └── baseline_classifier.py  # Baseline Classifier Logistic Regression
+│   │   │   └── llm_classifier.py       # LLM Classifier (GPT/Grok/Saulm-7B/Gemini)
+│   │   └── retrieval/
+│   │   │   └── ranker.py               # Ranker for RAG
+│   │   │   └── retrieval.py            # Retrieval for RAG
+│   │   └── utils/
+│   │   │   └── email_templates/        # Manager and HR notification email template
+│   │   └── main.py                     # FastAPI main file
+│   └── .env.example                    # environment variable example file for backend
+│   └── requirements.txt                # backend module env setup file
+├── frontend/                           # backend code containing model and fastapi endpoints
+│   ├── public/                         # Holds static assets
+│   ├── src/                            # Contains all the main application source code
+│   │   ├── components/                 # Reusable, self-contained React components
+│   │   ├── hooks/                      # Custom React hooks for shared logic
+│   │   ├── lib/                        # Utility functions, API client setup
+│   │   ├── pages/                      # Top-level components that represent a full page
+│   │   ├── types/                      # Stores global TypeScript type definitions
+│   │   ├── App.tsx                     # The root component of the React application
+│   │   ├── main.tsx                    # main file that renders the React app into the DOM
+│   ├── components.json                 # Configuration file
+│   ├── .env.example                    # env file to store API endpoints for backend
+└── LICENSE                             # License to use the software
+└── README.md                           # This file
+└── requirements.txt                    # Module Requirements file
 
 ```
 
-## Quick Start
+## Setup and Installation
 
 ### Prerequisites
-
-```bash
-Python 3.10+
-pip or conda package managers
-```
+* Python 3.10+
+* Node.js v18+ and `npm`
+* Git
 
 ### Installation
 
-1. Clone the repository:
+1. **Clone the repository:**
 ```bash
 git clone https://github.com/adarsh-k-tiwari/ai-workplace-investigation-tool.git
 cd ai-workplace-investigation-tool
 ```
 
-2. Create virtual environment
+2. **Backend (FastAPI)**
 ```bash
+# Navigate to the backend directory
+cd backend
+
+# Create and activate a virtual environment
 python -m venv venv
-source venv/bin/activate   # On Windows: venv/Scripts/activate
-```
+source venv/bin/activate   # On Windows: venv\Scripts\activate
 
-3. Install dependencies
-```bash
+# Install Python dependencies
 pip install -r requirements.txt
+
+# Create your .env file
+cp .env.example .env
 ```
 
-4. Create logs directories
+
+3. **Frontend (React + Tailwind)**
 ```bash
-mkdir -p logs
+# Navigate to the frontend directory
+cd frontend
+
+# Install JavaScript dependencies
+npm install
 ```
 
-### Basic Usage
+4. **Model Setup**
+- Download the Model: Go to [HuggingFace Hub](https://huggingface.co/adarsh-k-tiwari/saulm-7b-grace) and download the `saulm-7b-Q4_K_M.gguf` file.
+- Place the Model: Place the downloaded file in a known location on your inference server (`/backend/models/saul-7b-finetuned-quantized/saulm-7b-Q4_K_M.gguf`).
+- Deploy the model on Azure ML Studio([Steps](https://github.com/adarsh-k-tiwari/ai-workplace-investigation-tool/blob/main/backend/azure/azure_setup.md))
 
-1. **Preprocess PDFs**:
-```bash
-python -m src.data_pipeline.preprocess
-```
+### Running the Application
+This application's inference is too heavy for a standard laptop. It's designed to run in one of two modes:
+* **Option A: High-Performance (TAMU Faster HPRC/Azure)**
 
-2. **Generate Vector Embeddings**:
-```
-python -m src.data_pipeline.build_faiss
-```
+    This is the fastest, recommended method for using finetuned Saulm-7B model. The model runs on a powerful HPRC/Azure GPU, and inference takes ~10-15 seconds on on HPRC and 2-5 minutes on Azure.
+    
+    *Work In Progress: Need to add screenshot from TAMU FASTER HPRC cluster*
 
-3. **Build Baseline Classifier (if required)**:
-```
-python -m src.model_script.baseline_classifier
-```
 
-4. **Build RAG Pipeline & LLM Classifier**:
-```
-python -m src.main
-```
+* **Option B: Using proprietary models (Gemini/GPT/Grok)**
 
-### Run the Streamlit demo
+    This is recommended when running low on hardware resources. It will take 5-10 seconds for inference
+    1. Start backend server:
+    ```bash
+    cd backend
+    uvicorn src.main:app --reload --port 5000
+    ```
 
-```bash
-cd ai-workplace-investigation-tool
-./venv/bin/streamlit run src/app/app.py
-```
+    2. Start frontend server:
+    ```
+    cd frontend
+    npm run dev
+    ```
 
 ## Component Details
 
@@ -170,16 +194,13 @@ Dual-output logging system with simultaneous console and file logging using time
 End-to-end RAG pipeline execution from semantic retrieval to LLM classification with single-query testing interface, top-k result visualization (default k=5), and similarity score display. Model-agnostic classification supporting environment-driven or explicit model type selection (auto/saul/gpt/grok) with structured JSON output to results/ directory. User-friendly console interface with clear section separators, progress messages, result summaries, and comprehensive logging of entire pipeline execution.
 
 
-### Logs
-- Detailed processing logs in logs/ directory
-- Error tracking and debugging information
-
-
 ### Known Limitations
 
-- OCR not implemented (scanned PDFs may have limited extraction)
-- Legal citation parsing is using Regular Expression
-- No semantic chunking yet (planned for Week 8)
+- Performance: The Saulm-7B model, even when quantized, is computationally massive. Running it on a CPU-only machine (like Azure free tier) is extremely slow, resulting in 2-5 minute response times.
+- Static Knowledge Base: The RAG system's knowledge is limited to the documents processed into its FAISS vector store. It has no awareness of real-time legal or policy changes. If a new law is passed or a company policy is updated, the system will provide outdated and incorrect answers until the new data is manually processed and re-indexed.
+- Data Ingestion Quality: The current data pipeline relies on text-based PDFs and brittle parsing rules.
+    - No OCR: The system cannot process scanned documents or PDFs that are images, creating a major blind spot.
+    - Brittle Parsing: The use of Regex for legal citation parsing can fail on complex or varied document layouts, potentially breaking the semantic context of retrieved chunks.
 
 
 ## License
@@ -191,3 +212,4 @@ This project is licensed under the MIT License. See the `LICENSE` file for detai
 - [Atlas Renewable Energy](https://www.atlasrenewableenergy.com/)
 - [Occupational Safety and Health Administration](https://www.osha.gov/laws-regs/regulations/standardnumber/1910)
 - [Texas Workforce Commission](https://www.twc.texas.gov/)
+- [Institute of Data Science-Texas A&M University](https://tamids.tamu.edu/)
