@@ -1,6 +1,6 @@
-
 import json
 import os
+import requests
 from sklearn.metrics import classification_report, confusion_matrix, accuracy_score
 from src.utils.logger_config import logger
 from openai import OpenAI
@@ -28,7 +28,6 @@ class LLM_RAG_Classifier:
         self.model_init()
 
     def model_init(self):
-        # Initialize API clients - priority: OpenAI > XAI > Gemini
         if os.environ.get("OPENAI_API_KEY"):
             self.client = OpenAI(api_key=os.environ.get("OPENAI_API_KEY"))
             self.MODEL = "gpt-4o"
@@ -51,9 +50,17 @@ class LLM_RAG_Classifier:
             self.MODEL = model_name
             self.api_type = "gemini"
             logger.info(f"Using Google Gemini API with model: {model_name}")
+            
+        elif os.environ.get("AZURE_ML_ENDPOINT_URL") and os.environ.get("AZURE_ML_API_KEY"):
+            self.endpoint_url = os.environ.get("AZURE_ML_ENDPOINT_URL")
+            self.api_key = os.environ.get("AZURE_ML_API_KEY")
+            self.client = requests.Session() # Use a requests session
+            self.api_type = "azure_ml"
+            self.MODEL = "saulm-7b-azure"
+            logger.info(f"Using custom Azure ML Endpoint: {self.endpoint_url}")
+        
         else:
-            raise ValueError("No API key found. Set OPENAI_API_KEY, XAI_API_KEY, or GEMINI_API_KEY in environment")
-
+            raise ValueError("No API key found. Set OPENAI_API_KEY, XAI_API_KEY, GEMINI_API_KEY, or (AZURE_ML_ENDPOINT_URL and AZURE_ML_API_KEY) in environment")
     def load_context(self, context_path:str) -> str:
         """
         Load raw scenarios from JSON
@@ -174,6 +181,45 @@ CRITICAL: Only return chunk_id and reason. We will automatically get all other i
                 }
             )
             content = response.text
+
+        # <--- NEW: Add block for Azure ML --->
+        elif self.api_type == "azure_ml":
+            # Your SaulM-7B model expects a single, fully-formatted prompt.
+            # We combine the system rules and the RAG context JSON here.
+            full_prompt = f"{SYSTEM_PROMPT}\n\n{QUERY}"
+            
+            # This is the payload your *new* score.py will expect
+            payload = {
+                "prompt": full_prompt
+            }
+            
+            headers = {
+                "Content-Type": "application/json",
+                "Authorization": f"Bearer {self.api_key}",
+            }
+            
+            logger.info("Sending request to Azure ML Endpoint...")
+            
+            try:
+                response = self.client.post(self.endpoint_url, data=json.dumps(payload), headers=headers)
+                response.raise_for_status() # Raise an error on a bad status (4xx, 5xx)
+                
+                response_json = response.json()
+                
+                # We assume your score.py returns {"generated_text": "..."}
+                if "generated_text" not in response_json:
+                    logger.error(f"Azure ML response missing 'generated_text' key. Got: {response_json}")
+                    raise ValueError(f"Azure ML response missing 'generated_text' key. Got: {response_json}")
+                    
+                content = response_json["generated_text"]
+                
+            except requests.exceptions.RequestException as e:
+                logger.error(f"HTTP Request to Azure ML failed: {e}")
+                if e.response:
+                    logger.error(f"Response body: {e.response.text}")
+                raise
+        # <--- END NEW SECTION --->
+
         else:
             # OpenAI-compatible API (OpenAI and Grok)
             response = self.client.chat.completions.create(

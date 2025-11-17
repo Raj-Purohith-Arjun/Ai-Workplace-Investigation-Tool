@@ -47,7 +47,7 @@ class SimpleRanker:
             logger.error(f"Error getting top-k results: {str(e)}")
             raise
     
-    def get_top_k_hierarchical(self, query: str, top_k_per_layer: int = 5) -> Dict[str, List[Dict]]:
+    def get_top_k_hierarchical(self, query: str, top_k_per_layer: int = 2) -> Dict[str, List[Dict]]:
         """
         Get top-K results from each policy layer hierarchically
         
