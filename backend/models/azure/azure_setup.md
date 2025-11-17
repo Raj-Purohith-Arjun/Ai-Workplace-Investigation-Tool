@@ -2,7 +2,7 @@
 
 ## Overview
 
-This document provides a step-by-step guide for deploying the quantized `saulm-7b-Q4_K_M.gguf` (4.37 GB) model to an **Azure ML Real-time Endpoint**.
+This document provides a step-by-step guide for deploying the quantized `saulm-7b-Q4_K_M.gguf` ![Download model from HuggingFace Hub](https://huggingface.co/adarsh-k-tiwari/saulm-7b-grace/) model to an **Azure ML Real-time Endpoint**.
 
 This deployment is specifically engineered for a **low-cost, CPU-only Student Tier** environment (e.g., `Standard_D4_v3` with 16GB RAM and no GPU).
 
@@ -93,10 +93,10 @@ Follow these three stages precisely.
 - Review Page:
     - Review all settings and click Create.
 
-![GRACE-API Azure Endpoint](backend/assets/grace-api-endpoint.png)
+![GRACE-API Azure Endpoint](../assets/grace-api-endpoint.png)
 This deployment will take 40-60 minutes. The "Provisioning state" will show "Succeeded" when it is online.
 
 #### Stage 4: API Endpoint
 - Open the `grace-api` endpoint and go to `Consume` tab
 - Use the `REST endpoint` and `Primary API Key` in your `FastAPI` backend code
-![GRACE-API Azure Endpoint](backend/assets/grace-api-consume.png)
+![GRACE-API Azure Endpoint](../assets/grace-api-consume.png)
