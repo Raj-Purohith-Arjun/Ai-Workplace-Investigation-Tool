@@ -216,3 +216,10 @@ __marimo__/
 frontend/node_modules/
 frontend/dist/
 frontend/.vite/
+
+# Local LLM models
+/models/saul-7b-finetuned/
+/models/saul-7b-finetuned-quantized/
+*.gguf
+*.bin
+*.safetensors
