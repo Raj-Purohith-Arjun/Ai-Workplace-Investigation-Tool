@@ -93,10 +93,10 @@ Follow these three stages precisely.
 - Review Page:
     - Review all settings and click Create.
 
-![GRACE-API Azure Endpoint](../assets/grace-api-endpoint.png)
+![GRACE-API Azure Endpoint](https://github.com/adarsh-k-tiwari/ai-workplace-investigation-tool/blob/week12/backend/assets/grace-api-endpoint.png)
 This deployment will take 40-60 minutes. The "Provisioning state" will show "Succeeded" when it is online.
 
 #### Stage 4: API Endpoint
 - Open the `grace-api` endpoint and go to `Consume` tab
 - Use the `REST endpoint` and `Primary API Key` in your `FastAPI` backend code
-![GRACE-API Azure Endpoint](../assets/grace-api-consume.png)
+![GRACE-API Azure Endpoint](https://github.com/adarsh-k-tiwari/ai-workplace-investigation-tool/blob/week12/backend/assets/grace-api-consume.png)
