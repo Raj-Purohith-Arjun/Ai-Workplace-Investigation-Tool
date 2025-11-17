@@ -2,7 +2,7 @@
 
 ## Overview
 
-This document provides a step-by-step guide for deploying the quantized `saulm-7b-Q4_K_M.gguf` ![Download model from HuggingFace Hub](https://huggingface.co/adarsh-k-tiwari/saulm-7b-grace/) model to an **Azure ML Real-time Endpoint**.
+This document provides a step-by-step guide for deploying the quantized `saulm-7b-Q4_K_M.gguf` [Download model from HuggingFace Hub](https://huggingface.co/adarsh-k-tiwari/saulm-7b-grace/) model to an **Azure ML Real-time Endpoint**.
 
 This deployment is specifically engineered for a **low-cost, CPU-only Student Tier** environment (e.g., `Standard_D4_v3` with 16GB RAM and no GPU).
 
