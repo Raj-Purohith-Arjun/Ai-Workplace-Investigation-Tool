@@ -34,7 +34,7 @@ This tool was developed as a **Capstone Project at Texas A&M University**.
 * **Automated Email Notifications:** A system to automatically notify relevant parties (e.g., HR managers) upon the classification of a high-priority scenario.
 
 ### Project Architecture
-![Fig1: GRACE Architecture](https://github.com/adarsh-k-tiwari/ai-workplace-investigation-tool/blob/main/backend/assets/HighLevelPipeline.png)
+![Fig1: GRACE Architecture](https://github.com/adarsh-k-tiwari/ai-workplace-investigation-tool/raw/main/backend/assets/HighLevelPipeline.png)
 
 Grace operates on a decoupled architecture, optimized for scalability and maintainability.
 *  **Frontend (React + Tailwind):** The user submits a scenario (e.g., "An employee was late...") to the React application.
@@ -137,7 +137,7 @@ npm install
 4. **Model Setup**
 - Download the Model: Go to [HuggingFace Hub](https://huggingface.co/adarsh-k-tiwari/saulm-7b-grace) and download the `saulm-7b-Q4_K_M.gguf` file.
 - Place the Model: Place the downloaded file in a known location on your inference server (`/backend/models/saul-7b-finetuned-quantized/saulm-7b-Q4_K_M.gguf`).
-- Deploy the model on Azure ML Studio([Steps](https://github.com/adarsh-k-tiwari/ai-workplace-investigation-tool/blob/main/backend/azure/azure_setup.md))
+- Deploy the model on Azure ML Studio([Steps](https://github.com/adarsh-k-tiwari/ai-workplace-investigation-tool/raw/main/backend/azure/azure_setup.md))
 
 ## Running the Application
 This application's inference is too heavy for a standard laptop. It's designed to run in one of two modes:
@@ -145,7 +145,7 @@ This application's inference is too heavy for a standard laptop. It's designed t
 
     This is the fastest, recommended method for using finetuned Saulm-7B model. The model runs on a powerful HuggingFace(Nvidia T4-16 GB:1xGPU)/Azure(CPU Only), and inference takes ~10-15 seconds on on HuggingeFace and 2-5 minutes on Azure.
     
-    ![Fig2: HuggingFace Inference Endpoint](https://github.com/adarsh-k-tiwari/ai-workplace-investigation-tool/blob/main/backend/assets/huggingface-endpoint.png)
+    ![Fig2: HuggingFace Inference Endpoint](https://github.com/adarsh-k-tiwari/ai-workplace-investigation-tool/raw/main/backend/assets/huggingface-endpoint.png)
 
 
 * **Option B: Using proprietary models (Gemini/GPT/Grok)**
@@ -163,7 +163,7 @@ This application's inference is too heavy for a standard laptop. It's designed t
     npm run dev
     ```
 
-![Demo Video](https://github.com/adarsh-k-tiwari/ai-workplace-investigation-tool/blob/main/backend/assets/DemoVideo.gif)
+![Demo Video](https://github.com/adarsh-k-tiwari/ai-workplace-investigation-tool/raw/main/backend/assets/DemoVideo.gif)
 
 ## Component Details
 
