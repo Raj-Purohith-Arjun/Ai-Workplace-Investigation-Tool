@@ -4,17 +4,11 @@ import requests
 from sklearn.metrics import classification_report, confusion_matrix, accuracy_score
 from src.utils.logger_config import logger
 from openai import OpenAI
+import google.generativeai as genai
 from transformers import Pipeline
 from datetime import datetime
 from dotenv import load_dotenv
 load_dotenv()
-
-# Optional import for Gemini
-try:
-    import google.generativeai as genai
-    GEMINI_AVAILABLE = True
-except ImportError:
-    GEMINI_AVAILABLE = False
 
 class LLM_RAG_Classifier:
     """Simple LLM classifier for violation detection using RAG"""
@@ -28,39 +22,50 @@ class LLM_RAG_Classifier:
         self.model_init()
 
     def model_init(self):
+        """Initialize LLM client based on available API keys"""
         if os.environ.get("OPENAI_API_KEY"):
             self.client = OpenAI(api_key=os.environ.get("OPENAI_API_KEY"))
             self.MODEL = "gpt-4o"
             self.api_type = "openai"
             logger.info("Using OpenAI GPT API")
+
         elif os.environ.get("XAI_API_KEY"):
             GROK_API_KEY = os.environ.get("XAI_API_KEY")
             self.client = OpenAI(api_key=GROK_API_KEY, base_url="https://api.x.ai/v1")
             self.MODEL = "grok-4-fast"
             self.api_type = "openai"  # Grok uses OpenAI-compatible API
             logger.info("Using Grok API")
+
         elif os.environ.get("GEMINI_API_KEY"):
-            if not GEMINI_AVAILABLE:
-                raise ImportError("google-generativeai package not installed. Install with: pip install google-generativeai")
             genai.configure(api_key=os.environ.get("GEMINI_API_KEY"))
-            
             # Use latest stable model - allow override via environment variable
-            model_name = os.environ.get("GEMINI_MODEL", "gemini-flash-latest")
+            model_name = "gemini-flash-latest"
             self.client = genai.GenerativeModel(model_name)
             self.MODEL = model_name
             self.api_type = "gemini"
             logger.info(f"Using Google Gemini API with model: {model_name}")
-            
+
+        elif os.environ.get("HF_ENDPOINT_URL") and os.environ.get("HF_API_TOKEN"):
+            logger.info(f"Using Hugging Face Inference Endpoint: {os.environ.get('HF_ENDPOINT_URL')}")
+            self.client = OpenAI(
+                base_url=os.environ.get("HF_ENDPOINT_URL"),
+                api_key=os.environ.get("HF_API_TOKEN")
+            )
+            # The model name is required by the API
+            self.MODEL = "adarsh-k-tiwari/saulm-7b-grace" 
+            self.api_type = "huggingface"
+
         elif os.environ.get("AZURE_ML_ENDPOINT_URL") and os.environ.get("AZURE_ML_API_KEY"):
             self.endpoint_url = os.environ.get("AZURE_ML_ENDPOINT_URL")
             self.api_key = os.environ.get("AZURE_ML_API_KEY")
-            self.client = requests.Session() # Use a requests session
+            self.client = requests.Session()
             self.api_type = "azure_ml"
             self.MODEL = "saulm-7b-azure"
             logger.info(f"Using custom Azure ML Endpoint: {self.endpoint_url}")
         
         else:
             raise ValueError("No API key found. Set OPENAI_API_KEY, XAI_API_KEY, GEMINI_API_KEY, or (AZURE_ML_ENDPOINT_URL and AZURE_ML_API_KEY) in environment")
+    
     def load_context(self, context_path:str) -> str:
         """
         Load raw scenarios from JSON
@@ -173,7 +178,7 @@ CRITICAL: Only return chunk_id and reason. We will automatically get all other i
         # Handle different API types
         if self.api_type == "gemini":
             # Gemini API format
-            full_prompt = f"{SYSTEM_PROMPT}\n\n{QUERY}"
+            full_prompt = f"{SYSTEM_PROMPT}\n\n{QUERY}" + "\nLet's think step by step."
             response = self.client.generate_content(
                 full_prompt,
                 generation_config={
@@ -182,11 +187,9 @@ CRITICAL: Only return chunk_id and reason. We will automatically get all other i
             )
             content = response.text
 
-        # <--- NEW: Add block for Azure ML --->
         elif self.api_type == "azure_ml":
-            # Your SaulM-7B model expects a single, fully-formatted prompt.
             # We combine the system rules and the RAG context JSON here.
-            full_prompt = f"{SYSTEM_PROMPT}\n\n{QUERY}"
+            full_prompt = f"{SYSTEM_PROMPT}\n\n{QUERY}" + "\nLet's think step by step."
             
             # This is the payload your *new* score.py will expect
             payload = {
@@ -218,7 +221,23 @@ CRITICAL: Only return chunk_id and reason. We will automatically get all other i
                 if e.response:
                     logger.error(f"Response body: {e.response.text}")
                 raise
-        # <--- END NEW SECTION --->
+        
+        elif self.api_type == "huggingface":
+            full_prompt = f"{SYSTEM_PROMPT}\n\n{QUERY}" + "\nLet's think step by step."
+            
+            logger.info("Sending request to Hugging Face Endpoint...")
+            
+            # Use the OpenAI-compatible client, just like the playground
+            response = self.client.chat.completions.create(
+                model=self.MODEL,
+                messages=[
+                    # The HF/llama.cpp server just needs one 'user' message
+                    {"role": "user", "content": full_prompt}
+                ],
+                max_tokens=8192,
+                temperature=0.2
+            )
+            content = response.choices[0].message.content
 
         else:
             # OpenAI-compatible API (OpenAI and Grok)
